@@ -1,0 +1,22 @@
+{
+  "name": "또똣모먼트 - 온라인 필사관",
+  "short_name": "또똣모먼트",
+  "description": "같은 하늘 아래, 따로 또 같이 머무는 곳.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FAF6F0",
+  "theme_color": "#FAF6F0",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
