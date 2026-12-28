@@ -1,7 +1,7 @@
 <!doctype html>
-2  <html lang="ko">
-3  <head>           ← 여기예요!
-4  <meta charset="utf-8">
+<html lang="ko">
+<head>
+<meta charset="utf-8">
 <link rel="manifest" href="manifest.json">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -10,15 +10,16 @@
 
 <!--
   ============================================================
-  또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v5.7.1
+  또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v5.8
   "설정은 숨기고, 오직 머뭄만!" — 실사 사진풍 파노라마 제주 창가
-  · v5.7.1: 모바일 마무리 패치 — ⋯ 작은 설정 드로어를 브랜드 카드 아래로(겹침 0) · 청보리(wM) 세로 모바일 크롭 기준점 오른쪽(≈67%, 붉은 지붕·노란 차·큰 나무) + window_M/S 에셋 `?v=571` 캐시 버스터 · 쉐어 테이블 모바일 `4 내 자리` 알약 ↔ `5` 원 겹침 해소 · 모바일 토스트 폭 축소(max 250px)·브랜드 카드 아래 배치 · 드로어/서랍/문장 카드 opacity 180ms 전환 · 키보드 열림(`kb-open`) 시 문장 수집/마음 정리 카드 컴팩트 · 마음 정리 카드·내 마음 서랍 모달의 백업 문구·버튼을 `⋯ → 작은 설정` 하단으로 이동
-  · v5.7: 입장 영상 버퍼링 시 `문을 여는 중…` 은은한 유리 알약 안내 · 랜덤 제주·필사 별칭 144가지(형용사 12 × 명사 12 · 기기 localStorage ddoddot_nick_v1 · ⋯ 작은 설정 `내 별칭 · 다시 뽑기` · presence nick · 쉐어 테이블 다른 자리 별칭 라벨) · 밭담(wS) 창밖 초지에 작은 제주 들꽃(흰 개망초·노란 들꽃) + 닫힘/열림 4.417초 단방향 루프 영상 교체
-  · v5.6: 명칭 4곳 정리(늦은 오후 · 밭담 · 청보리 · 실내 버들나무) · 창가 커튼 살랑임 2단계(닫힘=은은·열림=활짝, 핑퐁 제거 → 정방향+xfade 자연 루프) · 야외 버들나무·유채꽃밭·쉐어 테이블 파도 5초 영상 · 청보리 닫힘 사진에 가까운 나뭇가지 일치 · 추천 문장 가로 페이저·대괄호 제거 · 마음 정리 서랍 전용 화면 · 토스트/드로어 겹침 0 · 입장 영상 미리 준비
+  · v5.8: PWA 복구(icon-192/512·sw.js) · footer © 2026 무늬셜 All rights reserved. · v5.8 · '공간 설정'→'공간 설정' · '마음 챙김'→'마음 챙김' · '비 오는 날'·'반딧불' · 모바일 좌상단 3줄(현재/오늘 다녀간 인원/내 별칭) · 모바일 좌우 드래그 패닝 · 추천/문장·위로/한 줄 정사각 입체 버튼 · 첫 방문 튜토리얼 · 입장문 실시간 인원 · 감귤 열매 문장 제거 · 시트 00:03 수정분 반영
+  · v5.7.1: 모바일 마무리 패치 — ⋯ 공간 설정 드로어를 브랜드 카드 아래로(겹침 0) · 청보리(wM) 세로 모바일 크롭 기준점 오른쪽(≈67%, 붉은 지붕·노란 차·큰 나무) + window_M/S 에셋 `?v=58` 캐시 버스터 · 쉐어 테이블 모바일 `4 내 자리` 알약 ↔ `5` 원 겹침 해소 · 모바일 토스트 폭 축소(max 250px)·브랜드 카드 아래 배치 · 드로어/서랍/문장 카드 opacity 180ms 전환 · 키보드 열림(`kb-open`) 시 문장 수집/마음 챙김 카드 컴팩트 · 마음 챙김 카드·내 마음 서랍 모달의 백업 문구·버튼을 `⋯ → 공간 설정` 하단으로 이동
+  · v5.7: 입장 영상 버퍼링 시 `문을 여는 중…` 은은한 유리 알약 안내 · 랜덤 제주·필사 별칭 144가지(형용사 12 × 명사 12 · 기기 localStorage ddoddot_nick_v1 · ⋯ 공간 설정 `내 별칭 · 다시 뽑기` · presence nick · 쉐어 테이블 다른 자리 별칭 라벨) · 밭담(wS) 창밖 초지에 작은 제주 들꽃(흰 개망초·노란 들꽃) + 닫힘/열림 4.417초 단방향 루프 영상 교체
+  · v5.6: 명칭 4곳 정리(늦은 오후 · 밭담 · 청보리 · 실내 버들나무) · 창가 커튼 살랑임 2단계(닫힘=은은·열림=활짝, 핑퐁 제거 → 정방향+xfade 자연 루프) · 야외 버들나무·유채꽃밭·쉐어 테이블 파도 5초 영상 · 청보리 닫힘 사진에 가까운 나뭇가지 일치 · 추천 문장 가로 페이저·대괄호 제거 · 마음 챙김 서랍 전용 화면 · 토스트/드로어 겹침 0 · 입장 영상 미리 준비
   · v5.5: 창문 열림 = 실사 커튼 살랑임 5초 루프 영상(window_W/N/E/S_open.mp4) · `📖 문장 수집` 단일 코너(내 문장 적기 + 출처(선택) + [추천 문장 받기]) · 2개 탭 삭제
     · Firebase 익명 숫자 통계(글 내용 0글자) · 필사카드 PNG 요일 추가 + 모바일 공유/길게 저장 · 하단 바 컴팩트 · ⋯ 말풍선 위치 보정
   · v5.4: 공간 3단 선택(실내(창가) · 야외 · 쉐어 테이블) · sideWriter 사람 실루엣/가짜 스팟 불빛 제거 → 전체 프레임 색온도·밝기 조명
-    · 2D CSS 커튼 전 기기 제거 · 비 오는 제주/반딧불이 창문 유리 안쪽 마스킹 · 내 마음 서랍 1개 통합 + 기기 저장 안내 + 내보내기/불러오기
+    · 2D CSS 커튼 전 기기 제거 · 비 오는 날/반딧불이 창문 유리 안쪽 마스킹 · 내 마음 서랍 1개 통합 + 기기 저장 안내 + 내보내기/불러오기
   · v5.3: 입장 영상 마지막 프레임 = 감귤 밭(W) 배경 100% 일치(무점프) · 5개 창가 테마 5초 살랑임 영상 항상 재생
     (창문 닫힘=영상 계속 + 커튼 정지 / 열림=영상 계속 + 커튼만 추가 살랑임) · 하단 카드 2단계(4개 마음 칩 → 문장·마음 서랍·공감 하트 + ← 다시 고르기)
     · 바로 앉기 = 안내·토스트 없이 하단 카드 즉시 접기 · 좌상단 1줄 정체성 "따로 또 같이, 온라인 필사관"
@@ -42,7 +43,7 @@
 <meta name="theme-color" content="#FAF6F0">
 <link rel="preload" as="image" href="assets/window_W.jpg">
 <link rel="preload" as="image" href="assets/entrance_door.jpg">
-<title>또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v5.7.1</title>
+<title>또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v5.8</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600;700&display=swap">
@@ -523,7 +524,7 @@ body.wx-rain .art-slide.active { filter: saturate(.9) brightness(.97) contrast(.
 /* v5.2 : 노을 — 아침햇살과 한눈에 구분되는 따뜻한 골든 피치·살구빛 공기 (어둡고 탁하지 않게) */
 body.wx-sunset .art-slide.active { filter: saturate(1.12) brightness(0.99) sepia(0.08); }
 body.wx-night .art-slide.active { filter: saturate(.9) brightness(.9) contrast(1.03); }
-/* v5.4 : 밤·반딧불 — 기본 화면은 은은한 밤 밝기. 조명 ON(1~3단계)은 가짜 스팟 불빛·사람 그림자 없이
+/* v5.4 : 반딧불 — 기본 화면은 은은한 밤 밝기. 조명 ON(1~3단계)은 가짜 스팟 불빛·사람 그림자 없이
  *        전체 프레임 색온도·밝기 + 부드러운 앰버 틴트로만 따뜻하게 밝힌다. */
 
 .art-wash {
@@ -565,7 +566,7 @@ body.lamp-on-3 .lamp-tint { opacity: .56; }
 body.lamp-on-1 .art-frame { filter: brightness(1.015) saturate(1.03) sepia(.06); }
 body.lamp-on-2 .art-frame { filter: brightness(1.035) saturate(1.05) sepia(.12) hue-rotate(-5deg); }
 body.lamp-on-3 .art-frame { filter: brightness(1.055) saturate(1.04) sepia(.17) hue-rotate(-8deg); }
-/* 밤·반딧불 — 조명을 켜면 밤 오버레이가 옅어지며 실내 전체가 더 밝고 따뜻해진다 */
+/* 반딧불 — 조명을 켜면 밤 오버레이가 옅어지며 실내 전체가 더 밝고 따뜻해진다 */
 body.wx-night.lamp-on-1 .art-frame { filter: brightness(1.10) saturate(1.04) sepia(.08); }
 body.wx-night.lamp-on-2 .art-frame { filter: brightness(1.20) saturate(1.08) sepia(.15) hue-rotate(-5deg); }
 body.wx-night.lamp-on-3 .art-frame { filter: brightness(1.32) saturate(1.06) sepia(.20) hue-rotate(-8deg); }
@@ -1273,7 +1274,8 @@ body.window-open .art-video.art-video-open.playing { opacity: 1; transition: opa
  * v5.3 — 5개 창가 영상 늘 살랑임 · 하단 카드 2단계 · 좌상단 1줄 정체성
  * ============================================================ */
 /* 봄 청보리·당근밭(wM): 닫힘 = 닫힌 창짝 사진 / 열림 = 열린 창짝 영상 (영상 자체는 늘 재생 중) */
-body:not(.window-open) .art-slide[data-scene="wM"] .art-video { opacity: 0 !important; }
+body:not(.window-open) .art-slide[data-scene="wM"] #videoM { opacity: 0 !important; }
+body.window-open .art-slide[data-scene="wM"] #videoMClosed { opacity: 0 !important; }
 
 /* 하단 문장 카드 2단계 — 1단계: 4개 마음 칩만 / 2단계: 오늘의 문장 + 마음 서랍 + 공감 하트 */
 .card { position: relative; }
@@ -1450,13 +1452,13 @@ body.card-step1 .mood-caption { font-size: 12px; }
 .preview-save-guide span { display: block; margin-top: 2px; font-weight: 500; font-size: 11.5px; color: #8a7768; }
 
 /* ============================================================
- * v5.6 — 명칭 정리 · 커튼 2단계/자연 루프 · 인라인 테마 · 토스트/드로어 겹침 0 · 추천 페이저 · 마음 정리 서랍 전용
+ * v5.6 — 명칭 정리 · 커튼 2단계/자연 루프 · 인라인 테마 · 토스트/드로어 겹침 0 · 추천 페이저 · 마음 챙김 서랍 전용
  * ============================================================ */
-/* 문장 수집·마음 정리 한 줄 안내 — 같은 굵기(600)로 통일 */
+/* 문장 수집·마음 챙김 한 줄 안내 — 같은 굵기(600)로 통일 */
 .custom-head .hint, #settleHint { font-weight: 600; }
-/* 🫧 마음 정리 — 상단 `← 다시 고르기`가 있으므로 중복되는 3칩 행은 숨김 */
+/* 🫧 마음 챙김 — 상단 `← 다시 고르기`가 있으므로 중복되는 3칩 행은 숨김 */
 body.mood-settle #panelToday .mood-gate { display: none !important; }
-/* v5.6 : 문장 수집·마음 정리 화면에서 MOODS note 문구가 중복 노출되지 않게 숨김 */
+/* v5.6 : 문장 수집·마음 챙김 화면에서 MOODS note 문구가 중복 노출되지 않게 숨김 */
 #moodNote { display: none !important; }
 .settle-head { align-items: center; margin-bottom: 5px; }
 .comfort-box { margin-bottom: 6px; }
@@ -1480,7 +1482,7 @@ body.drawer-open #cardReopen { opacity: 0; visibility: hidden; pointer-events: n
 /* 좌상단 제작 스토리 드롭다운 — 브랜드 카드와 정확히 같은 가로폭 (JS positionBrandStory가 동일 px로 맞춤) */
 .brand-story { max-width: 100vw; }
 
-/* 🫧 마음 정리 — 오늘의 한 문장 카드 없이 내 마음 서랍 입력만 깔끔하게 */
+/* 🫧 마음 챙김 — 오늘의 한 문장 카드 없이 내 마음 서랍 입력만 깔끔하게 */
 body.mood-settle #panelToday > .sent-meta,
 body.mood-settle #panelToday > .sent-text,
 body.mood-settle #panelToday > .sent-src,
@@ -1632,12 +1634,12 @@ body[data-art-scene="wS"] .steam-box i:nth-child(4) { left: 39%; width: 13%; }
 
 /* ============================================================
  * v5.7.1 — 모바일 마무리 패치
- *  1) ⋯ 작은 설정 드로어: 모바일에서 브랜드 카드 하단 +10px 아래 배치 · 남은 높이만큼 스크롤
+ *  1) ⋯ 공간 설정 드로어: 모바일에서 브랜드 카드 하단 +10px 아래 배치 · 남은 높이만큼 스크롤
  *  2) 청보리(wM) 세로 모바일 크롭 기준점 오른쪽(≈67%) — layoutFrame JS
  *  3) 쉐어 테이블 모바일 `N 내 자리` 알약 컴팩트 + 좌우 미세 조정(--mine-dx, JS)으로 옆 번호 원과 ≥8px
  *  4) 모바일 토스트 폭 축소(min(250px, 74vw)) · 브랜드 카드 아래(겹침 0)
  *  5) 드로어·서랍·문장 카드 opacity 180ms 전환 · 키보드 열림(body.kb-open) 컴팩트 카드
- *  6) 마음 정리 카드·내 마음 서랍 모달의 백업 문구/버튼 → ⋯ 작은 설정 하단(.dd-backup)
+ *  6) 마음 챙김 카드·내 마음 서랍 모달의 백업 문구/버튼 → ⋯ 공간 설정 하단(.dd-backup)
  * ============================================================ */
 @keyframes ddFadeIn571 { from { opacity: 0; } to { opacity: 1; } }
 @keyframes ddFadeOut571 { from { opacity: 1; } to { opacity: 0; } }
@@ -1671,7 +1673,7 @@ body.card-collapsed .card-reopen:active { transform: translate(-50%, 0); }
 .reco-pill:hover { background: #F3DFD7; }
 .reco-pill[aria-expanded="true"] { background: #EFD2C7; border-color: #C99C8C; color: #4A322C; }
 
-/* --- ⋯ 작은 설정 하단 백업 안내 + 내보내기/불러오기 --- */
+/* --- ⋯ 공간 설정 하단 백업 안내 + 내보내기/불러오기 --- */
 .dd-backup { padding-top: 10px; }
 .dd-backup-note { margin: 0 1px 7px; font-size: 11px; line-height: 1.45; color: #8a7666; word-break: keep-all; letter-spacing: -.005em; }
 .dd-backup-row { display: flex; gap: 6px; }
@@ -1703,7 +1705,7 @@ body.card-collapsed .card-reopen:active { transform: translate(-50%, 0); }
   .seat-btn.mine:active { transform: translate(calc(-50% + var(--mine-dx, 0px)), -50%) scale(.94); }
 }
 
-/* --- 키보드 열림(body.kb-open) — 문장 수집/마음 정리 카드 상단 여백·설명 패딩 최소화 --- */
+/* --- 키보드 열림(body.kb-open) — 문장 수집/마음 챙김 카드 상단 여백·설명 패딩 최소화 --- */
 body.kb-open .card-wrap { bottom: var(--kb-inset, 0px); padding: 0 8px calc(4px + var(--safe-b)); }
 body.kb-open .card { max-height: calc(var(--kb-h, 100dvh) - 10px); padding: 5px 10px 6px; border-radius: 16px; }
 body.kb-open .card-head { margin-bottom: 2px; }
@@ -1734,6 +1736,190 @@ body.kb-open .drawer-foot { margin-top: 0; min-height: 0; }
 body.kb-open .drawer-foot .cnt { font-size: 9.5px; }
 body.kb-open .wrap-note-box { margin-top: 6px; }
 body.kb-open .ver-badge { display: none; }
+
+/* ============================================================
+ * v5.8 — footer · 공간 설정 · 모바일 3줄 · 정사각 입체 버튼 · 첫 방문 튜토리얼 · 패닝 · PWA
+ * ============================================================ */
+/* 1) 맨 아래 footer — © 2026 무늬셜. All rights reserved. · v5.8 */
+.site-foot {
+  position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(5px + var(--safe-b)); z-index: 11;
+  max-width: calc(100vw - 96px); pointer-events: none; text-align: center;
+  padding: 2px 11px; border-radius: 999px;
+  background: rgba(250,246,240,.74); border: 1px solid rgba(141,110,99,.18);
+  backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+  color: #6b5a4d; font: 600 11px/1.35 var(--sans); letter-spacing: -.005em; white-space: nowrap;
+  overflow: hidden; text-overflow: ellipsis;
+}
+.card-wrap { padding-bottom: calc(28px + var(--safe-b)); }
+@media (min-width: 1060px) { .card-wrap { padding: 0 10px calc(30px + var(--safe-b)); } }
+.card-reopen { bottom: calc(32px + var(--safe-b)); }
+.toast.at-bottom { bottom: calc(42px + var(--safe-b)); }
+.ver-badge { bottom: calc(7px + var(--safe-b)); right: 10px; }
+
+/* 2) 공간 설정(구 작은 설정) — 드로어 위치·높이를 배지 실측값(--dd-below-top / --dd-drawer-maxh)에 맞춤(모든 폭) */
+.dd-drawer, body.drawer-open .dd-drawer {
+  top: var(--dd-below-top, calc(66px + var(--safe-t)));
+  max-height: var(--dd-drawer-maxh, calc(100dvh - 88px - var(--safe-t)));
+}
+.v4-banner { top: var(--dd-banner-top, calc(14px + var(--safe-t))); }
+.toast { top: var(--dd-top-clear, calc(12px + var(--safe-t))); }
+.dd-pwa-note { margin: 4px 2px 6px; font-size: 11px; line-height: 1.45; color: #7c6a5a; word-break: keep-all; }
+
+/* 3) 모바일 좌상단 3줄 — 현재 N명 / 오늘 다녀간 인원 : N명 / 내 별칭 : OOO (모두 >= 11px) */
+.presence-visits { white-space: nowrap; }
+@media (min-width: 641px) { .presence-visits::before { content: "· "; color: #8aa08a; } }
+@media (max-width: 640px) {
+  .brand-badge { max-width: calc(100vw - 140px); padding: 7px 10px 8px 10px; }
+  .brand-badge .brand-title { font-size: 19px; }
+  .brand-identity { display: block; font-size: 11px; line-height: 1.32; margin-top: 2px; white-space: normal; overflow: visible; text-overflow: clip; word-break: keep-all; }
+  .brand-badge .presence { display: block; margin-top: 3px; font-size: 11.5px; line-height: 1.35; white-space: normal; overflow: visible; }
+  .brand-badge .presence .pulse { display: inline-block; vertical-align: middle; margin-right: 4px; width: 6px; height: 6px; }
+  .presence-more { display: none; }
+  .presence-visits { display: block; padding-left: 11px; font-size: 11.5px; white-space: nowrap; }
+  .my-nick { margin-top: 1px; font-size: 11.5px; line-height: 1.35; white-space: nowrap; }
+  .my-nick::before { font-size: 10.5px; }
+}
+
+/* 4) 모바일 1단계 — '지금 마음이 닿는 곳' 3개 카드를 현재 칸만큼 크게 (글자 키움) */
+@media (max-width: 640px) {
+  body.card-step1 .card { width: 100%; max-width: calc(100vw - 16px); padding: 8px 10px 9px; }
+  body.card-step1 .mood-gate { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; padding-right: 0; align-items: stretch; }
+  body.card-step1 .mood-gate .mood-caption { grid-column: 1 / -1; font-size: 12px; padding-right: 34px; }
+  body.card-step1 .mood-chip {
+    min-height: 48px; padding: 7px 4px; font-size: 13px; font-weight: 700; border-radius: 14px;
+    white-space: normal; line-height: 1.25; display: inline-flex; align-items: center; justify-content: center; text-align: center;
+  }
+}
+
+/* 5) 문장 수집 · 마음 챙김 — 입력칸 + 같은 높이의 둥근 정사각 입체 버튼 (추천/문장 · 위로/한 줄) */
+.custom-input-row { display: flex; align-items: stretch; gap: 6px; }
+.custom-input-row .custom-input { flex: 1 1 auto; min-width: 0; width: auto; }
+.reco-pill.reco-square {
+  flex: 0 0 62px; width: 62px; min-width: 56px; align-self: stretch; min-height: 60px;
+  display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 0;
+  padding: 4px 2px; border-radius: 15px; border: 1px solid #D2AE9E; color: #5C413A;
+  background: linear-gradient(180deg, #fdf2ec 0%, #f6e1d8 55%, #efd2c6 100%);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.85), 0 3px 0 #cfa593, 0 6px 12px rgba(120,84,64,.18);
+  font: 800 13px/1.22 var(--sans); letter-spacing: -.03em; white-space: nowrap;
+  transition: transform .1s ease, box-shadow .12s ease, background .2s, border-color .2s;
+}
+.reco-pill.reco-square > span { display: block; }
+.reco-pill.reco-square:hover { background: linear-gradient(180deg, #fff7f2 0%, #f9e8e0 55%, #f3dad0 100%); }
+.reco-pill.reco-square:active { transform: translateY(2px); box-shadow: inset 0 1px 0 rgba(255,255,255,.8), 0 1px 0 #cfa593, 0 2px 6px rgba(120,84,64,.16); }
+.reco-pill.reco-square[aria-expanded="true"] { background: linear-gradient(180deg, #f3d6c9 0%, #e9c3b4 100%); border-color: #C2927F; color: #4A322C; box-shadow: inset 0 2px 3px rgba(120,84,64,.22), 0 1px 0 #cfa593; }
+@media (min-width: 1060px) { .reco-pill.reco-square { flex-basis: 76px; width: 76px; font-size: 14px; } }
+body.kb-open .reco-pill.reco-square { font-size: 12px; padding: 2px; flex-basis: 56px; width: 56px; min-height: 46px; }
+
+/* 5b) 추천 문장 카드 클릭 유도 — '눌러서 담기 ↗' + hover/active */
+.reco-text { position: relative; border-radius: 10px; padding: 6px 8px 7px; margin: -4px -6px 0; transition: background .18s, box-shadow .18s, transform .1s; }
+.reco-text:hover { background: rgba(255,246,232,.96); box-shadow: inset 0 0 0 1px rgba(201,160,118,.55); }
+.reco-text:active { transform: scale(.992); }
+.reco-tap { display: inline-block; float: right; margin-top: 5px; padding: 2px 8px; border-radius: 999px; background: rgba(242,160,61,.18); color: #8a5a22; font: 700 11px var(--sans); letter-spacing: -.01em; }
+.reco-text:hover .reco-tap { background: rgba(242,160,61,.32); }
+.reco-text::after { content: ""; display: block; clear: both; }
+
+/* 6) 완료 카드 축소 · 감귤 열매 문장 제거 */
+#doneReward, .cs-reward { display: none !important; }
+#panelDone .done-head h2 { font-size: 16px; }
+#panelDone .done-body { gap: 9px; }
+#panelDone .preview-wrap { width: 94px; }
+#panelDone .done-text { font-size: 13px; max-height: 4.4em; }
+#panelDone .done-src { font-size: 11px; margin: 1px 0 5px; }
+#panelDone .done-actions { gap: 4px; }
+#panelDone .done-actions .btn { font-size: 11.5px; padding: 7px 11px; }
+@media (max-width: 640px) {
+  #panelDone .preview-wrap { width: 82px; }
+  #panelDone .done-actions .btn { font-size: 11px; padding: 6px 9px; }
+}
+
+/* 7) 제작 스토리 줄간격 축소 (#3) */
+.brand-story-line { line-height: 1.58; }
+.brand-story-line + .brand-story-line { margin-top: 3px; }
+@media (max-width: 640px) {
+  .brand-story-line { line-height: 1.5; }
+  .brand-story-line + .brand-story-line { margin-top: 2px; }
+}
+
+/* 8) 쉐어 테이블 별칭 두 줄 (형용사 / 명사) */
+.seat-other-nick {
+  white-space: normal; overflow: visible; text-overflow: clip; text-align: center;
+  width: max-content; max-width: 6.2em; line-height: 1.22; padding: 3px 7px;
+}
+.seat-other-nick .nk-a, .seat-other-nick .nk-b { display: block; white-space: nowrap; }
+
+/* 9) 입장문 실시간 인원 · 가상 공간/AI 안내 · 편지 안내 */
+.dd-gate-live {
+  margin: 14px 0 0; display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 999px;
+  background: rgba(255,253,249,.78); border: 1px solid rgba(141,110,99,.2);
+  font: 700 12.5px var(--sans); color: #3d5340; letter-spacing: -.01em;
+}
+.dd-gate-live-dot { width: 7px; height: 7px; border-radius: 50%; background: #7ec37f; box-shadow: 0 0 0 3px rgba(126,195,127,.2); animation: pulse 2.8s infinite; }
+.dd-gate-ai { margin: 10px 0 0; font-size: 11px; line-height: 1.5; color: #8a7768; word-break: keep-all; letter-spacing: -.005em; }
+.letter-ai { margin: 0 0 12px; font-size: 11.5px; line-height: 1.5; color: #8a7768; word-break: keep-all; }
+
+/* 10) 첫 방문 팝업 + 무음 자동 가이드 투어 */
+.tour-ask { position: fixed; inset: 0; z-index: 70; display: flex; align-items: center; justify-content: center; padding: 18px; background: rgba(30,22,14,.5); backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px); }
+.tour-ask[hidden] { display: none !important; }
+.tour-ask-card { width: min(100%, 360px); background: rgba(250,246,240,.98); border: 1px solid rgba(141,110,99,.3); border-radius: 22px; padding: 22px 20px 20px; text-align: center; box-shadow: 0 24px 60px rgba(20,12,6,.42); }
+.tour-ask-mark { font-size: 30px; line-height: 1; margin-bottom: 6px; }
+.tour-ask-title { margin: 0 0 6px; font-family: var(--serif); font-size: 19px; font-weight: 700; color: #3A2E2B; }
+.tour-ask-desc { margin: 0 0 16px; font-size: 12.5px; line-height: 1.55; color: #6b5a4d; word-break: keep-all; }
+.tour-ask-actions { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+.tour-ask-actions .btn { flex: 1 1 0; min-width: 120px; min-height: 44px; font-size: 14px; }
+.tour { position: fixed; inset: 0; z-index: 69; pointer-events: none; }
+.tour[hidden] { display: none !important; }
+.tour-spot { position: fixed; border-radius: 14px; box-shadow: 0 0 0 3px rgba(255,214,150,.95), 0 0 0 9999px rgba(24,16,8,.5); transition: left .35s ease, top .35s ease, width .35s ease, height .35s ease; pointer-events: none; }
+.tour-bubble { position: fixed; pointer-events: auto; width: min(272px, calc(100vw - 24px)); padding: 12px 14px 10px; border-radius: 16px; background: rgba(255,250,240,.98); border: 1px solid rgba(201,160,118,.6); box-shadow: 0 14px 34px rgba(30,20,10,.34); color: #3A2E2B; }
+.tour-hello { margin: 0 0 5px; font: 700 12.5px/1.4 var(--serif); color: #5a4334; letter-spacing: -.01em; }
+.tour-text { margin: 0 0 8px; font: 600 13px/1.55 var(--sans); color: #3A2E2B; word-break: keep-all; }
+.tour-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.tour-step { font: 700 11px var(--sans); color: #8a7768; }
+.tour-close { border: 1px solid rgba(141,110,99,.32); background: rgba(255,253,249,.9); color: #4a3a30; font: 700 12px var(--sans); padding: 7px 12px; border-radius: 999px; cursor: pointer; min-height: 34px; }
+.tour-close:active { transform: scale(.97); }
+
+/* 10b) 쉐어 테이블 자리 바 — 모바일 3줄 배지 아래로 (겹침 0) · '내 자리' 글자 11px */
+@media (max-width: 640px) {
+  body.space-share .seat-bar:not([hidden]) { top: var(--dd-below-top, calc(104px + var(--safe-t))); max-width: calc(100vw - 16px); }
+}
+.seat-chip.mine::after { font-size: 11px; }
+
+/* 11) 모바일 좌우 드래그 패닝 (#5) — 빈 배경 터치만 (버튼·카드는 JS에서 제외) */
+.art-stage.panning { cursor: grabbing; }
+@media (pointer: coarse), (max-width: 640px) {
+  .art-stage { touch-action: none; }
+}
+
+/* 12) 모바일 작은 글자 보정 (>= 11px) */
+.shelf-note { font-size: 11.5px; }
+.shelf-btn { font-size: 11.5px; }
+@media (max-width: 640px) {
+  .shelf-note { font-size: 11px; }
+  .shelf-btn { font-size: 11px; }
+  .dd-pwa-note { font-size: 11px; }
+}
+
+/* 13) 글자 크기 전수 점검(v5.8) — 화면에 보이는 글자는 11px 이상으로 */
+.mini { font-size: 11px; }
+.arch-meta { font-size: 11px; }
+.arch-src { font-size: 11px; }
+.reco-src { font-size: 11px; }
+.reco-idx { font-size: 11px; }
+.reco-tip { font-size: 11px; }
+.custom-src-label { font-size: 11px; }
+.cnt { font-size: 11px; }
+.dd-ver-badge { font-size: 11px; }
+.ver-badge { font-size: 11px; }
+.card-back { font-size: 11.5px; }
+.card-head .tool { font-size: 11.5px; }
+.seat-btn .seat-mine, .seat-btn.mine .seat-mine { font-size: 11px; }
+.seat-other-nick .nk-a, .seat-other-nick .nk-b { font-size: 11px; }
+.site-foot { max-width: calc(100vw - 112px); }
+@media (max-width: 640px) {
+  .tool { font-size: 11.5px !important; }
+  body.kb-open .tool, body.kb-open .card-back { font-size: 11px; }
+  body.kb-open .reco-tip { font-size: 11px; }
+  body.kb-open .drawer-foot .cnt { font-size: 11px; }
+}
 </style>
 </head>
 <body class="wx-morning space-study wdir-W">
@@ -1789,6 +1975,9 @@ body.kb-open .ver-badge { display: none; }
         <p class="dd-return-note">이 기기의 문은 이미 열려 있어요. 천천히 들어오세요.</p>
         <button id="ddReturnBtn" class="dd-gate-btn" type="button">문 열고 들어가기</button>
       </div>
+      <!-- v5.8 : 입장문 앞 실시간 인원(읽기 전용 presence) + 가상 공간·AI 제작 안내 -->
+      <p class="dd-gate-live" id="ddGateLive" aria-live="polite"><i class="dd-gate-live-dot" aria-hidden="true"></i><span id="ddGateLiveText">최대 70명 동시 입장 · 지금 인원 확인 중…</span></p>
+      <p class="dd-gate-ai">제주의 풍경을 모티브로 만든 가상의 공간이며, 일부 영상·음악은 AI로 제작했어요.</p>
     </div>
   </div>
   <div class="dd-gate-flash" aria-hidden="true"></div>
@@ -1819,18 +2008,19 @@ body.kb-open .ver-badge { display: none; }
           <video id="videoEOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_E.jpg" data-src="assets/window_E_open.mp4" aria-hidden="true" tabindex="-1"></video>
         </div>
         <div class="art-slide" data-scene="wS">
-          <!-- v5.7.1 : 에셋 URL에 `?v=571` 캐시 버스터 — 옛 v4/v5 캐시 이미지·영상이 남지 않게 -->
-          <img src="assets/window_S.jpg?v=571" alt="" decoding="async" draggable="false">
-          <video id="videoS" class="art-video" muted loop playsinline preload="none" poster="assets/window_S.jpg?v=571" data-src="assets/window_S.mp4?v=571" aria-hidden="true" tabindex="-1"></video>
-          <video id="videoSOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_S.jpg?v=571" data-src="assets/window_S_open.mp4?v=571" aria-hidden="true" tabindex="-1"></video>
+          <!-- v5.7.1 : 에셋 URL에 `?v=58` 캐시 버스터 — 옛 v4/v5 캐시 이미지·영상이 남지 않게 -->
+          <img src="assets/window_S.jpg?v=58" alt="" decoding="async" draggable="false">
+          <video id="videoS" class="art-video" muted loop playsinline preload="none" poster="assets/window_S.jpg?v=58" data-src="assets/window_S.mp4?v=58" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoSOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_S.jpg?v=58" data-src="assets/window_S_open.mp4?v=58" aria-hidden="true" tabindex="-1"></video>
         </div>
         <div class="art-slide" data-scene="wM">
-          <!-- v5.7.1 : `?v=571` 캐시 버스터 — 사용자 폰이 옛(v4/v5 나무 없는) 정지 이미지를 캐시로 보여 주던 문제 해결 -->
-          <img class="wm-img wm-closed" src="assets/window_M_closed.jpg?v=571" alt="" decoding="async" draggable="false">
-          <img class="wm-img wm-open" src="assets/window_M.jpg?v=571" alt="" decoding="async" draggable="false">
-          <video id="videoM" class="art-video" muted loop playsinline preload="none" poster="assets/window_M.jpg?v=571" data-src="assets/window_M.mp4?v=571" aria-hidden="true" tabindex="-1"></video>
+          <!-- v5.8 : 닫힘 = window_M_closed.jpg + window_M_closed.mp4(바깥 풍경이 계속 살아 움직임) / 열림 = window_M.jpg + window_M.mp4 -->
+          <img class="wm-img wm-closed" src="assets/window_M_closed.jpg?v=58" alt="" decoding="async" draggable="false">
+          <video id="videoMClosed" class="art-video wm-video-closed" muted loop playsinline preload="none" poster="assets/window_M_closed.jpg?v=58" data-src="assets/window_M_closed.mp4?v=58" aria-hidden="true" tabindex="-1"></video>
+          <img class="wm-img wm-open" src="assets/window_M.jpg?v=58" alt="" decoding="async" draggable="false">
+          <video id="videoM" class="art-video wm-video-open" muted loop playsinline preload="none" poster="assets/window_M.jpg?v=58" data-src="assets/window_M.mp4?v=58" aria-hidden="true" tabindex="-1"></video>
         </div>
-        <div class="art-slide" data-scene="share"><img src="assets/window_share.jpg" alt="" decoding="async" draggable="false"><video id="videoShare" class="art-video" muted loop playsinline preload="none" poster="assets/window_share.jpg" data-src="assets/window_share.mp4" aria-hidden="true" tabindex="-1"></video></div>
+        <div class="art-slide" data-scene="share"><img src="assets/window_share.jpg" alt="" decoding="async" draggable="false"><video id="videoShare" class="art-video" muted loop playsinline preload="none" poster="assets/window_share.jpg" data-src="assets/window_share.mp4" aria-hidden="true" tabindex="-1"></video><video id="videoShareOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_share.jpg" data-src="assets/window_share_open.mp4?v=58" aria-hidden="true" tabindex="-1"></video></div>
         <div class="art-slide" data-scene="willow"><img src="assets/outdoor_willow.jpg" alt="" decoding="async" draggable="false"><video id="videoWillow" class="art-video" muted loop playsinline preload="none" poster="assets/outdoor_willow.jpg" data-src="assets/outdoor_willow.mp4" aria-hidden="true" tabindex="-1"></video></div>
         <div class="art-slide" data-scene="canola"><img src="assets/outdoor_canola.jpg" alt="" decoding="async" draggable="false"><video id="videoCanola" class="art-video" muted loop playsinline preload="none" poster="assets/outdoor_canola.jpg" data-src="assets/outdoor_canola.mp4" aria-hidden="true" tabindex="-1"></video></div>
         <div id="seatLayer" class="seat-layer" hidden aria-label="쉐어 테이블 자리 선택">
@@ -1856,7 +2046,6 @@ body.kb-open .ver-badge { display: none; }
     <!-- v5.4 : 조명 ON 전체 프레임 앰버 틴트 (가짜 스팟 불빛·사람 실루엣·2D CSS 커튼은 완전 삭제) -->
     <div id="lampTint" class="lamp-tint" aria-hidden="true"></div>
     <canvas id="fxCanvas" class="fx-canvas" aria-hidden="true"></canvas>
-    <div id="csReward" class="cs-reward"></div>
   </div>
   <div class="vignette" aria-hidden="true"></div>
   <div id="veil" class="veil" aria-hidden="true"></div>
@@ -1871,8 +2060,8 @@ body.kb-open .ver-badge { display: none; }
         <span class="brand-caret" aria-hidden="true">▾</span>
       </div>
       <p class="brand-identity">또똣 = 제주어로 ‘따뜻함’ · 따로 또 같이, 온라인 필사관</p>
-      <div class="presence" id="presence"><i class="pulse" aria-hidden="true"></i><span id="presenceText">현재 1명</span><span id="presenceMore" class="presence-more"> · 혼자 조용히 머무는 중</span></div>
-      <div class="my-nick" id="myNickLine" aria-live="polite"><span>내 별칭: <b id="myNickText">…</b></span></div>
+      <div class="presence" id="presence"><i class="pulse" aria-hidden="true"></i><span class="presence-now" id="presenceText">현재 1명</span><span id="presenceMore" class="presence-more"> · 혼자 조용히 머무는 중</span><span class="presence-visits" id="presenceVisits">오늘 다녀간 인원 : 1명</span></div>
+      <div class="my-nick" id="myNickLine" aria-live="polite"><span>내 별칭 : <b id="myNickText">…</b></span></div>
     </div>
     <div class="top-controls">
       <span id="timerChip" class="timer-chip" hidden aria-live="off">⏱ 00:00</span>
@@ -1883,7 +2072,7 @@ body.kb-open .ver-badge { display: none; }
 
   <!-- v5.4 : 좌상단 `또똣모먼트` 클릭 → 아래로 펼쳐지는 제작 스토리 (10초 뒤 자동으로 스르륵 접힘 · 다시 누르면 즉시 접힘) -->
   <div id="brandStory" class="brand-story" role="region" aria-label="또똣모먼트 제작 스토리" aria-hidden="true">
-    <p class="brand-story-line">나란히 앉아 여유롭게 창밖을 내다보던 시간조차 내기 힘든 요즘이에요. 멀리서도 손끝으로 온기를 나누며 함께 필사할 수 있는 작은 공간을 열었어요.</p>
+    <p class="brand-story-line">나란히 앉아 여유롭게 창밖을 내다보던 시간조차 내기 힘든 요즘이에요. 그래서 멀리서도 손끝으로 온기를 나누며 함께 필사할 수 있는 작은 공간을 열었어요.</p>
     <p class="brand-story-line">마음이 복잡한 날, 언제든 이곳에 들러 편안하게 쉬어 가세요.</p>
   </div>
 
@@ -1892,8 +2081,8 @@ body.kb-open .ver-badge { display: none; }
 
   <!-- v5.6 안내 배너 (새 버전 첫 접속 시에만 · 닫으면 기억) -->
   <div id="v4Banner" class="v4-banner" hidden role="status">
-    <span class="v4-banner-txt">🌼 또똣모먼트 v5.7.1 — 모바일에서도 설정·토스트·쉐어 테이블이 겹치지 않고, 청보리 창가엔 오른쪽 큰 나무가 함께 보여요!</span>
-    <button id="v4BannerClose" class="v4-banner-close" type="button" aria-label="v5.7.1 안내 닫기">✕</button>
+    <span class="v4-banner-txt">🌼 또똣모먼트 v5.8 — 모바일에서 배경을 좌우로 끌어 보고, 처음 오신 분은 간단한 안내로 공간을 둘러볼 수 있어요!</span>
+    <button id="v4BannerClose" class="v4-banner-close" type="button" aria-label="v5.8 안내 닫기">✕</button>
   </div>
 
   <!-- v5.2 : 첫 입장 직후 ⋯ 버튼 옆 작은 온보딩 말풍선 (누르거나 6.5초 뒤 사라짐) -->
@@ -1901,10 +2090,10 @@ body.kb-open .ver-badge { display: none; }
     <span>공간·창가 테마는 여기에서 바꿀 수 있어요</span>
   </button>
 
-  <!-- ⋯ 하나로 모은 작은 설정 드로어 -->
-  <aside id="ddDrawer" class="dd-drawer" hidden aria-label="작은 설정">
+  <!-- ⋯ 하나로 모은 공간 설정 드로어 -->
+  <aside id="ddDrawer" class="dd-drawer" hidden aria-label="공간 설정">
     <div class="dd-drawer-head">
-      <strong>⋯ 작은 설정</strong>
+      <strong>⋯ 공간 설정</strong>
       <button id="drawerClose" class="dd-drawer-close" type="button" aria-label="설정 닫기">✕</button>
     </div>
     <div class="dd-drawer-body">
@@ -1953,9 +2142,9 @@ body.kb-open .ver-badge { display: none; }
         <div class="dd-acc-body">
           <div class="dd-radio-grid" role="radiogroup" aria-label="날씨와 시간대">
             <label class="dd-radio"><input type="radio" name="dd-wx" value="morning" checked><span>아침 햇살</span></label>
-            <label class="dd-radio"><input type="radio" name="dd-wx" value="rain"><span>비 오는 제주</span></label>
+            <label class="dd-radio"><input type="radio" name="dd-wx" value="rain"><span>비 오는 날</span></label>
             <label class="dd-radio"><input type="radio" name="dd-wx" value="sunset"><span>늦은 오후</span></label>
-            <label class="dd-radio"><input type="radio" name="dd-wx" value="night"><span>밤·반딧불</span></label>
+            <label class="dd-radio"><input type="radio" name="dd-wx" value="night"><span>반딧불</span></label>
           </div>
           <!-- v5.4 : 접속한 도시의 실제 시각·일출/일몰 기준 자동 시간대 (직접 고르면 수동이 우선) -->
           <p class="dd-sub-note" id="wxAutoNote">🕒 자동 시간대 — 오늘의 일출·일몰을 계산 중이에요…</p>
@@ -2027,7 +2216,7 @@ body.kb-open .ver-badge { display: none; }
         </div>
       </details>
       <details class="dd-acc" id="accTimer">
-        <summary>⏳ 머물 시간 <span class="dd-acc-sum" id="sumStay">오늘 0분</span></summary>
+        <summary>⏳ 머물 시간</summary>
         <div class="dd-acc-body">
           <div class="dd-timer-presets" role="group" aria-label="타이머 시간 선택">
             <button class="dd-mini" type="button" data-min="15">15분</button>
@@ -2056,23 +2245,13 @@ body.kb-open .ver-badge { display: none; }
           </div>
         </div>
       </details>
-      <!-- v5.7 : 내 별칭 확인 · 다시 뽑기 (작은 설정 하단) -->
-      <section class="dd-sec dd-nick-row" id="ddNickRow">
-        <div class="dd-nick-now">내 별칭: <b id="drawerNickText">…</b></div>
-      </section>
       <section class="dd-sec dd-quick">
         <button class="dd-link" id="drawerLetterBtn" type="button">💌 운영자의 작은 편지</button>
         <button class="dd-link" id="drawerArchiveBtn" type="button">🗄 내 마음 서랍</button>
-        <span class="dd-ver-badge">v5.7.1</span>
+        <span class="dd-ver-badge">v5.8</span>
       </section>
-      <!-- v5.7.1 : 백업 안내 + 내보내기/불러오기 — 마음 정리 카드·내 마음 서랍 모달에서 이리로 옮였다 -->
-      <section class="dd-sec dd-backup" id="ddBackupSec">
-        <p class="dd-backup-note" id="shelfNotice">이 기기에만 저장돼요. 기기를 옮길 땐 미리 백업해 주세요.</p>
-        <div class="dd-backup-row">
-          <button class="dd-link" id="shelfExportBtn" type="button">⬇ 내보내기</button>
-          <button class="dd-link" id="shelfImportBtn" type="button">⬆ 불러오기</button>
-        </div>
-      </section>
+      <!-- v5.8 : #27 전체 화면(PWA) — 홈 화면에 추가 안내 한 줄 -->
+      <p class="dd-pwa-note">📲 크롬·사파리에서 열어 ‘홈 화면에 추가’하면 주소창 없이 전체 화면 앱처럼 열려요.</p>
     </div>
   </aside>
 
@@ -2094,7 +2273,7 @@ body.kb-open .ver-badge { display: none; }
           <span class="mood-caption">지금 마음이 닿는 곳</span>
           <button class="mood-chip" type="button" data-mood="spacing" aria-pressed="false">🍃 멍 때리기</button>
           <button class="mood-chip" type="button" data-mood="collect" aria-pressed="false">📖 문장 수집</button>
-          <button class="mood-chip" type="button" data-mood="settle" aria-pressed="false">🫧 마음 정리</button>
+          <button class="mood-chip" type="button" data-mood="settle" aria-pressed="false">🫧 마음 챙김</button>
         </div>
         <div class="sent-meta">
           <span id="slotLabel" class="slot-label">🌤️ 아침에 건네는 문장</span>
@@ -2121,20 +2300,23 @@ body.kb-open .ver-badge { display: none; }
       <div id="panelCustom" class="panel" hidden>
         <div class="custom-head">
           <p class="hint" id="customHint">오늘 필사하며 마음에 와닿은 문장을 적어 보세요.</p>
-          <button class="reco-pill" id="recoToggle" type="button" aria-expanded="false" aria-controls="recoBox">추천 문장 받기</button>
         </div>
         <div class="reco-box" id="recoBox" hidden>
-          <button class="reco-text" id="recoText" type="button" aria-label="추천 문장을 입력칸에 담기"><span id="recoSent"></span><span class="reco-src" id="recoSrc"></span></button>
+          <button class="reco-text" id="recoText" type="button" aria-label="추천 문장을 입력칸에 담기"><span id="recoSent"></span><span class="reco-src" id="recoSrc"></span><span class="reco-tap">눌러서 담기 ↗</span></button>
           <div class="reco-foot">
             <p class="reco-tip">문장을 누르면 문장과 출처가 입력칸에 담겨요 — 따라 쓰거나 바로 저장해 보세요.</p>
             <div class="reco-nav">
               <button id="recoPrev" type="button" aria-label="이전 추천 문장">‹</button>
-              <span class="reco-idx" id="recoIdx">1 / 6</span>
+              <span class="reco-idx" id="recoIdx">1 / 5</span>
               <button id="recoNext" type="button" aria-label="다음 추천 문장">›</button>
             </div>
           </div>
         </div>
-        <textarea id="customText" class="custom-input" rows="2" maxlength="140" placeholder="한 문장만 적어도 괜찮아요"></textarea>
+        <!-- v5.8 : 입력칸 가로를 살짝 줄이고 옆에 같은 높이의 둥근 정사각 입체 버튼(추천 / 문장) -->
+        <div class="custom-input-row">
+          <textarea id="customText" class="custom-input" rows="2" maxlength="140" placeholder="한 문장만 적어도 괜찮아요"></textarea>
+          <button class="reco-pill reco-square" id="recoToggle" type="button" aria-expanded="false" aria-controls="recoBox" aria-label="추천 문장 받기"><span>추천</span> <span>문장</span></button>
+        </div>
         <label class="custom-src-row">
           <span class="custom-src-label">출처 (선택)</span>
           <input id="customSrc" class="custom-src-input" type="text" maxlength="60" placeholder="책 제목 · 작가 등" autocomplete="off" spellcheck="false">
@@ -2173,7 +2355,7 @@ body.kb-open .ver-badge { display: none; }
       <div id="panelDone" class="panel" hidden>
         <div class="done-head">
           <h2 id="doneTitle">🌿 필사 완료!</h2>
-          <p id="doneReward" class="done-reward"></p>
+          <p id="doneReward" class="done-reward" hidden></p>
         </div>
         <div class="done-body">
           <button type="button" class="preview-wrap" id="previewWrap" aria-label="필사 카드 미리보기 크게 보기">
@@ -2183,8 +2365,8 @@ body.kb-open .ver-badge { display: none; }
             <p class="done-text" id="doneText"></p>
             <p class="done-src" id="doneSrc"></p>
             <div class="done-actions">
-              <button class="btn primary" id="saveCardBtn" type="button">📷 필사 카드 PNG 저장</button>
-              <button class="btn ghost" id="doneArchiveBtn" type="button">🗄 내 마음 서랍 보기</button>
+              <button class="btn primary" id="saveCardBtn" type="button">📷 이미지 저장</button>
+              <button class="btn ghost" id="doneArchiveBtn" type="button">🗄 내 마음 서랍</button>
               <button class="btn ghost" id="nextBtn" type="button">✍️ 다음 문장</button>
             </div>
           </div>
@@ -2194,10 +2376,9 @@ body.kb-open .ver-badge { display: none; }
       <!-- v5.4 : 내 마음 서랍 — 감정 칩 없이 '지금 드는 생각 한 줄'만 담는다 (localStorage · 이 기기에만 · 공개 없음 · 누를 때마다 시각과 함께 누적) -->
       <div class="drawer-box" id="drawerBox" hidden>
         <!-- v5.7.1 : 문장 수집과 레이아웃 대칭 — `🗄 내 마음 서랍` 타이틀·`이 기기에만` 문구 제거, 안내 한 줄 + `위로 한 줄 받기` + 입력 -->
-        <!-- v5.6 : 마음 정리 — 한 줄 안내 옆 평소 접힘 `위로 한 줄 받기` 알약 (문장 수집의 추천 문장 받기와 대칭 구조) -->
+        <!-- v5.6 : 마음 챙김 — 한 줄 안내 옆 평소 접힘 `위로 한 줄 받기` 알약 (문장 수집의 추천 문장 받기와 대칭 구조) -->
         <div class="custom-head settle-head">
           <p class="hint" id="settleHint">지금 스치는 생각을 한 줄만 적어 보세요.</p>
-          <button class="reco-pill" id="comfortToggle" type="button" aria-expanded="false" aria-controls="comfortBox">위로 한 줄 받기</button>
         </div>
         <div class="reco-box comfort-box" id="comfortBox" hidden>
           <button class="reco-text" id="comfortText" type="button" aria-label="위로 한 줄을 입력칸에 담기"><span id="comfortSent"></span><span class="reco-src" id="comfortSrc"></span></button>
@@ -2205,16 +2386,22 @@ body.kb-open .ver-badge { display: none; }
             <p class="reco-tip">문장을 누르면 서랍 입력칸에 담겨요.</p>
             <div class="reco-nav">
               <button id="comfortPrev" type="button" aria-label="이전 위로 문장">‹</button>
-              <span class="reco-idx" id="comfortIdx">1 / 6</span>
+              <span class="reco-idx" id="comfortIdx">1 / 7</span>
               <button id="comfortNext" type="button" aria-label="다음 위로 문장">›</button>
             </div>
           </div>
         </div>
-        <div class="drawer-input-row">
-          <input id="drawerNote" class="drawer-input" type="text" maxlength="120" placeholder="지금 드는 생각 한 줄 (나만 보기)…" aria-label="지금 드는 생각 한 줄">
-          <button class="mini drawer-save" id="drawerSaveBtn" type="button">🖊 서랍에 담기</button>
+        <!-- v5.8 : 문장 수집과 입력칸 규격 완전 통일(custom-input) + 옆에 정사각 입체 버튼(위로 / 한 줄) -->
+        <div class="custom-input-row">
+          <textarea id="drawerNote" class="custom-input" rows="2" maxlength="140" placeholder="이 기기에만 저장돼요. 한 줄만 적어도 괜찮아요." aria-label="마음 한 줄"></textarea>
+          <button class="reco-pill reco-square" id="comfortToggle" type="button" aria-expanded="false" aria-controls="comfortBox" aria-label="위로 한 줄 받기"><span>위로</span> <span>한 줄</span></button>
         </div>
-        <div class="drawer-foot"><span id="drawerSavedNote" class="cnt"></span></div>
+        <div class="custom-foot drawer-foot">
+          <span id="drawerCharCount" class="cnt">0 / 140</span>
+          <div class="panel-actions">
+            <button class="drawer-save btn primary" id="drawerSaveBtn" type="button">🖊 서랍에 담기</button>
+          </div>
+        </div>
       </div>
     </section>
   </main>
@@ -2232,10 +2419,17 @@ body.kb-open .ver-badge { display: none; }
         <button id="archClose" class="sheet-close" type="button" aria-label="내 마음 서랍 닫기">✕</button>
       </div>
       <div class="sheet-seg" role="tablist" aria-label="내 마음 서랍 보기">
-        <button id="segArchive" class="seg-btn active" type="button" role="tab" aria-selected="true">✍️ 필사한 문장 <span id="archSegCount" class="cnt">0</span></button>
-        <button id="segDrawer" class="seg-btn" type="button" role="tab" aria-selected="false">🕊 오늘의 한 줄 <span id="drawerCount" class="cnt">0</span></button>
+        <button id="segArchive" class="seg-btn active" type="button" role="tab" aria-selected="true">✍️ 수집한 문장 <span id="archSegCount" class="cnt">0</span></button>
+        <button id="segDrawer" class="seg-btn" type="button" role="tab" aria-selected="false">🕊 마음 한 줄 <span id="drawerCount" class="cnt">0</span></button>
       </div>
-      <!-- v5.7.1 : 백업 문구·내보내기/불러오기 버튼은 ⋯ 작은 설정 하단으로 이동 -->
+      <!-- v5.8 : #4 기기 백업 안내 + 내보내기/불러오기 — '공간 설정 > 내 마음 서랍' 안으로 -->
+      <div class="shelf-bar" id="shelfBar">
+        <p class="shelf-note" id="shelfNotice">이 기기에만 저장돼요. 기기를 옮길 땐 미리 백업해 주세요.</p>
+        <div class="shelf-backup">
+          <button class="mini shelf-btn" id="shelfExportBtn" type="button">⬇ 내보내기</button>
+          <button class="mini shelf-btn" id="shelfImportBtn" type="button">⬆ 불러오기</button>
+        </div>
+      </div>
       <div id="drawerStaySummary" class="drawer-stay-summary" hidden></div>
       <div id="archList" class="arch-list"></div>
       <div id="drawerList" class="arch-list" hidden></div>
@@ -2253,6 +2447,8 @@ body.kb-open .ver-badge { display: none; }
       </div>
       <div class="letter-body">
         <p class="letter-line season" id="letterSeason"></p>
+        <!-- v5.8 : #6 가상 공간 · AI 제작 안내 1줄 -->
+        <p class="letter-ai">제주의 풍경을 모티브로 만든 가상의 공간이며, 일부 영상·음악은 AI로 제작했어요.</p>
         <p class="letter-sign">— 또똣모먼트 운영자 드림</p>
       </div>
     </section>
@@ -2301,7 +2497,7 @@ body.kb-open .ver-badge { display: none; }
   <div id="petalLayer" class="petal-layer" aria-hidden="true"></div>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <div class="ver-badge" aria-hidden="true">v5.7.1</div>
+  <div class="ver-badge" aria-hidden="true">v5.8</div>
   <!-- v5 : 쉐어 테이블 모바일 자리 표시줄 (데스크톱·태블릿은 사진 위 자리 버튼 사용) -->
   <div id="seatBar" class="seat-bar" hidden role="group" aria-label="쉐어 테이블 자리 선택">
     <span class="seat-bar-label">🪑 자리</span>
@@ -2311,6 +2507,35 @@ body.kb-open .ver-badge { display: none; }
     <button class="seat-chip" type="button" data-seat="4" aria-label="4번 자리" aria-pressed="false">4</button>
     <button class="seat-chip" type="button" data-seat="5" aria-label="5번 자리" aria-pressed="false">5</button>
     <button class="seat-chip" type="button" data-seat="6" aria-label="6번 자리" aria-pressed="false">6</button>
+  </div>
+
+  <!-- v5.8 : #1 맨 아래 footer — © 2026 무늬셜. All rights reserved. · v5.8 -->
+  <footer id="siteFoot" class="site-foot" aria-label="저작권 및 버전">
+    <span class="site-foot-copy">© 2026 무늬셜. All rights reserved. · v5.8</span>
+  </footer>
+
+  <!-- v5.8 : #26 첫 방문 안내 팝업 + 무음 자동 가이드 투어 -->
+  <div id="tourAsk" class="tour-ask" hidden role="dialog" aria-modal="true" aria-labelledby="tourAskTitle">
+    <div class="tour-ask-card">
+      <div class="tour-ask-mark" aria-hidden="true">🍊</div>
+      <h2 id="tourAskTitle" class="tour-ask-title">이곳에 처음 오셨나요?</h2>
+      <p class="tour-ask-desc">처음이시면 버튼과 공간을 하나씩 짧게 짚어 드릴게요. 소리는 나지 않아요.</p>
+      <div class="tour-ask-actions">
+        <button id="tourYes" class="btn primary" type="button">처음 왔어요</button>
+        <button id="tourNo" class="btn ghost" type="button">재방문이에요</button>
+      </div>
+    </div>
+  </div>
+  <div id="tour" class="tour" hidden aria-live="polite">
+    <div class="tour-spot" id="tourSpot" aria-hidden="true"></div>
+    <div class="tour-bubble" id="tourBubble">
+      <p class="tour-hello" id="tourHello">낯선 곳이라고 긴장하지 말아요.</p>
+      <p class="tour-text" id="tourText"></p>
+      <div class="tour-foot">
+        <span class="tour-step" id="tourStep">1 / 5</span>
+        <button class="tour-close" id="tourClose" type="button">설명 끄기</button>
+      </div>
+    </div>
   </div>
 </div>
 
@@ -2331,9 +2556,9 @@ const SLOTS = [
 
 const WEATHERS = {
   morning: { label: '아침 햇살',   emoji: '☀️',  cardLabel: '아침 햇살' },
-  rain:    { label: '비 오는 제주', emoji: '🌧️',  cardLabel: '비 오는 제주' },
+  rain:    { label: '비 오는 날', emoji: '🌧️',  cardLabel: '비 오는 날' },
   sunset:  { label: '늦은 오후',    emoji: '🌇',  cardLabel: '늦은 오후' },
-  night:   { label: '밤·반딧불',   emoji: '🌙',  cardLabel: '밤 · 반딧불' }
+  night:   { label: '반딧불',   emoji: '🌙',  cardLabel: '반딧불' }
 };
 
 const SPACES = {
@@ -2494,16 +2719,16 @@ const SENTENCES = {
 
 /* ============================================================
  * v2 : 1초 ‘지금 마음이 닿는 곳’ 입구 — SMART 목표 틀 없이 톡 누르는 가벼운 칩
- *  · 멍 때리기 / 문장 수집 / 마음 정리 → 그 결에 맞는 따뜻한 한 문장 자동 추천
+ *  · 멍 때리기 / 문장 수집 / 마음 챙김 → 그 결에 맞는 따뜻한 한 문장 자동 추천
  *  · 그냥 바로 앉기(idle) → 마음 결 고르지 않고 지금 시간대의 문장으로
  * ============================================================ */
 const MOODS = [
   { id: 'spacing', label: '멍 때리기', emoji: '🍃', note: '잠시 창밖만 바라보기' },
   { id: 'collect', label: '문장 수집', emoji: '📖', note: '마음에 와닿은 문장 적기' },
-  { id: 'settle',  label: '마음 정리', emoji: '🫧', note: '지금 스치는 생각 한 줄 적기' }
+  { id: 'settle',  label: '마음 챙김', emoji: '🫧', note: '지금 스치는 생각 한 줄 적기' }
 ];
 const SETTLE_HINT = '지금 스치는 생각을 한 줄만 적어 보세요.';
-const SETTLE_PLACEHOLDER = '한 줄만 적어도 괜찮아요';
+const SETTLE_PLACEHOLDER = '이 기기에만 저장돼요. 한 줄만 적어도 괜찮아요.';
 const DRAWER_PLACEHOLDER = '지금 드는 생각 한 줄 (나만 보기)…';
 /* v5.5 : 📖 문장 수집 — 내 문장 적기 고정 문구 */
 const CUSTOM_HINT = '오늘 필사하며 마음에 와닿은 문장을 적어 보세요.';
@@ -2525,8 +2750,7 @@ const MOOD_SENTENCES = {
     { t: '산에는 꽃 피네 꽃이 피네 갈 봄 여름 없이 꽃이 피네', src: '김소월 「산유화」' },
     { t: '죽는 날까지 하늘을 우러러 한 점 부끄럼이 없기를', src: '윤동주 「서시」' },
     { t: '모란이 피기까지는 나는 아직 나의 봄을 기다리고 있을 테요', src: '김영랑 「모란이 피기까지는」' },
-    { t: '넓은 벌 동쪽 끝으로 옛이야기 지줄대는 실개천이 휘돌아 나가고', src: '정지용 「향수」' },
-    { t: '좋은 문장은 오래 곁에 두고 천천히 읽을 때 제 빛을 냅니다.', src: '또똣모먼트' }
+    { t: '넓은 벌 동쪽 끝으로 옛이야기 지줄대는 실개천이 휘돌아 나가고', src: '정지용 「향수」' }
   ],
   settle: [
     { t: '지금 드는 마음을 있는 그대로 적어 두면, 마음은 한 뼘 가벼워집니다.', src: '또똣모먼트' },
@@ -2534,7 +2758,8 @@ const MOOD_SENTENCES = {
     { t: '오늘의 걱정은 오늘 안에 접어 두어도 괜찮아요.', src: '또똣모먼트' },
     { t: '서두르지 않아도 괜찮아요. 글씨 하나에 마음 하나씩, 오늘은 그렇게 흘러가요.', src: '또똣모먼트' },
     { t: '적지 않은 말들은 바람이 대신 데려가 줄게요.', src: '또똣모먼트' },
-    { t: '한 글자 적을 때마다 마음의 먼지가 한 겹씩 내려앉습니다.', src: '또똣모먼트' }
+    { t: '한 글자 적을 때마다 마음의 먼지가 한 겹씩 내려앉습니다.', src: '또똣모먼트' },
+    { t: '좋은 문장은 오래 곁에 두고 천천히 읽을 때 제 빛을 냅니다.', src: '또똣모먼트' }
   ]
 };
 
@@ -3383,7 +3608,7 @@ const LAMP_LEVELS = [
 /* 좌표는 사진(1344×756) 안의 비율(0~1)
  *  steam  : 찻잔 윗면(김 줄기 시작점)
  *  lamp   : 스탠드 위치(직접 터치로 조명 ON/OFF) — 야외에는 스탠드가 없어 null
- *  glass  : v5.4 — 비 오는 제주 빗줄기 · 밤 반딧불이를 '창문 유리 안쪽'으로만 클리핑하는 영역
+ *  glass  : v5.4 — 비 오는 날 빗줄기 · 밤 반딧불이를 '창문 유리 안쪽'으로만 클리핑하는 영역
  *           rects: [[x0,y0,x1,y1], ...] (유리창), holes: [[x0,y0,x1,y1], ...] (실내 물체 가림), r: 모서리 둥글기(프레임 높이 대비 비율)
  *           null 이면 야외 — 기존처럼 화면 전체 배경에 표시 */
 const ART_SCENES = {
@@ -3418,7 +3643,7 @@ const ART_SCENES = {
 
 
 /* ---------- 캔버스 파티클 (먼지 · 빗줄기 · 반딧불 · 바람결) ----------
- * v5.4 : 비 오는 제주 빗줄기 · 밤 반딧불이는 실내 창가에서 '창문 유리 영역' 안쪽에만 그린다.
+ * v5.4 : 비 오는 날 빗줄기 · 밤 반딧불이는 실내 창가에서 '창문 유리 영역' 안쪽에만 그린다.
  *        (야외 · glass:null 장면은 기존처럼 화면 전체 배경) */
 function createArtFX(canvas) {
   const ctx = canvas.getContext('2d');
@@ -3664,6 +3889,8 @@ function createArtStage() {
   let curKey = 'wW';
   let switchTimer = 0;
   let started = false;
+  /* v5.8 : #5 모바일 좌우 드래그 패닝 — layoutFrame 이 계산한 기준 left(panBaseLeft) + panX */
+  let panBaseLeft = 0, panMin = 0, panMax = 0, panX = 0, panW = 0, panViewW = 0;
 
   /* v5.3 : 5개 창가 테마(W·N·E·S·M) 5초 살랑임 루프 영상 — 창문 열림/닫힘과 관계없이 늘 재생.
    *   · 지연 로딩: 지금 보고 있는 테마 1개의 영상만 src 를 붙여 재생하고, 테마를 옮기면 이전 영상은 pause().
@@ -3672,7 +3899,11 @@ function createArtStage() {
   const windowVideoMap = { wW: $('videoW'), wN: $('videoN'), wE: $('videoE'), wS: $('videoS'), wM: $('videoM'), share: $('videoShare'), willow: $('videoWillow'), canola: $('videoCanola') };
   /* v5.5 : 창문 열림 전용 실사 커튼 살랑임 5초 루프 영상 (W·N·E·S) — 닫힘은 기존 영상(커튼 정지) 그대로,
    *        열림이면 이 영상이 기존 영상 위에 부드럽게 올라온다. wM은 기존 창짝 사진·영상 전환 유지 */
-  const windowOpenVideoMap = { wW: $('videoWOpen'), wN: $('videoNOpen'), wE: $('videoEOpen'), wS: $('videoSOpen') };
+  /* v5.8 : #9 쉐어 테이블 창문 열림 커튼 영상(window_share_open.mp4) 추가 */
+  const windowOpenVideoMap = { wW: $('videoWOpen'), wN: $('videoNOpen'), wE: $('videoEOpen'), wS: $('videoSOpen'), share: $('videoShareOpen') };
+  /* v5.8 : #7 청보리(wM) 닫힘 전용 — 바깥 풍경이 살아 움직이는 window_M_closed.mp4 */
+  const wmClosedVideo = $('videoMClosed');
+  const wmClosedFailed = {};
   const windowVideoFailed = {};
   const windowOpenFailed = {};
   const windowVideoKeys = Object.keys(windowVideoMap);
@@ -3688,6 +3919,12 @@ function createArtStage() {
     v.addEventListener('pause', function () { v.classList.remove('playing'); });
     v.addEventListener('error', function () { windowOpenFailed[key] = true; v.classList.remove('playing'); });
   });
+  /* v5.8 : 청보리(wM) 닫힘 전용 영상 — 닫혀 있을 때만 재생(열리면 window_M.mp4가 이어서 보임) */
+  if (wmClosedVideo) {
+    wmClosedVideo.addEventListener('playing', function () { if (curKey === 'wM' && !S.windowOpen) wmClosedVideo.classList.add('playing'); });
+    wmClosedVideo.addEventListener('pause', function () { wmClosedVideo.classList.remove('playing'); });
+    wmClosedVideo.addEventListener('error', function () { wmClosedFailed.fail = true; wmClosedVideo.classList.remove('playing'); });
+  }
   function arrayForEach(obj, fn) { const ks = Object.keys(obj); for (let i = 0; i < ks.length; i++) fn(obj[ks[i]], ks[i]); }
   function syncOpenVideo(sceneId) {
     const ks = Object.keys(windowOpenVideoMap);
@@ -3721,6 +3958,32 @@ function createArtStage() {
           /* 닫힘: 페이드아웃(.65s) 뒤 처음 자세로 되돌려 둔다 */
           setTimeout(function () { if (!S.windowOpen && curKey === key) { try { v.currentTime = 0; } catch (e) {} } }, 700);
         }
+      }
+    }
+    /* v5.8 : #7 청보리(wM) 창문 닫힘 — window_M_closed.mp4 계속 재생 (window_M.mp4도 계속 살아 있게 두고 화면만 가림) */
+    if (wmClosedVideo) {
+      const wantClosed = (sceneId === 'wM' && !S.windowOpen);
+      if (wantClosed) {
+        if (wmClosedFailed.fail) { wmClosedVideo.classList.remove('playing'); }
+        else {
+          if (!wmClosedVideo.getAttribute('src')) {
+            wmClosedVideo.setAttribute('src', wmClosedVideo.getAttribute('data-src') || 'assets/window_M_closed.mp4');
+            try { wmClosedVideo.load(); } catch (e) {}
+          }
+          wmClosedVideo.muted = true;
+          try { wmClosedVideo.setAttribute('muted', ''); } catch (e) {}
+          let p = null;
+          try { p = wmClosedVideo.play(); } catch (e) { p = null; }
+          if (p && typeof p.then === 'function') {
+            p.then(function () { if (curKey === 'wM' && !S.windowOpen) wmClosedVideo.classList.add('playing'); })
+              .catch(function () { wmClosedVideo.classList.remove('playing'); });
+          } else if (p) {
+            if (curKey === 'wM' && !S.windowOpen) wmClosedVideo.classList.add('playing');
+          } else { wmClosedVideo.classList.remove('playing'); }
+        }
+      } else {
+        try { wmClosedVideo.pause(); } catch (e) {}
+        wmClosedVideo.classList.remove('playing');
       }
     }
   }
@@ -3786,6 +4049,7 @@ function createArtStage() {
     document.body.setAttribute('data-art-scene', id);
     document.body.classList.remove('scene-study', 'scene-willow', 'scene-canola', 'scene-share');
     document.body.classList.add('scene-' + meta.space);
+    panX = 0;   /* v5.8 : 테마가 바뀌면 좌우 패닝 위치 초기화 */
     if (layoutW) layoutFrame(layoutW, layoutH);
     syncWindowVideo(id);
     syncFxGlass();
@@ -3886,6 +4150,7 @@ function createArtStage() {
       const fhT = fwT * ART_IH / ART_IW;
       frame.style.width = fwT.toFixed(1) + 'px';
       frame.style.height = fhT.toFixed(1) + 'px';
+      panBaseLeft = (w - fwT) / 2; panW = fwT; panViewW = w; panMin = 0; panMax = 0; panX = 0;
       frame.style.left = ((w - fwT) / 2).toFixed(1) + 'px';
       const screenTop = h * 0.56 - 0.7765 * fhT * PAR;
       const topT = h / 2 + (screenTop - h / 2) / PAR;
@@ -3907,10 +4172,21 @@ function createArtStage() {
         left = w / 2 - WM_PORTRAIT_ANCHOR * fw;
       }
     } catch (e) {}
-    frame.style.left = left.toFixed(1) + 'px';
+    /* v5.8 : #5 프레임이 화면보다 넓으면 좌우로 끌어 가려진 배경까지 볼 수 있게 pan 범위 계산 */
+    panBaseLeft = left; panW = fw; panViewW = w;
+    if (fw > w + 1) { panMin = Math.min(0, (w - fw) - left); panMax = Math.max(0, -left); }
+    else { panMin = 0; panMax = 0; }
+    panX = clampN(panX, panMin, panMax);
+    frame.style.left = (left + panX).toFixed(1) + 'px';
     frame.style.top = ((h - fh) / 2).toFixed(1) + 'px';
     syncFxGlass();
     try { syncMineSeatOffset(); } catch (e) {}
+  }
+  function applyPanLeft() { frame.style.left = (panBaseLeft + panX).toFixed(1) + 'px'; }
+  function setPanX(v) { panX = clampN(Number(v) || 0, panMin, panMax); applyPanLeft(); return panX; }
+  function getPan() {
+    return { x: Math.round(panX * 10) / 10, min: Math.round(panMin * 10) / 10, max: Math.round(panMax * 10) / 10,
+      can: (panMax - panMin) > 8, baseLeft: Math.round(panBaseLeft * 10) / 10, frameW: Math.round(panW), viewW: Math.round(panViewW) };
   }
   function resize(w, h) {
     w = w || window.innerWidth; h = h || window.innerHeight;
@@ -3938,9 +4214,10 @@ function createArtStage() {
     setWeather: setWeather, setSpace: setSpace, setWindowDir: setWindowDir,
     setWindowOpen: setWindowOpen, setLampLevel: setLampLevel, getLampLevel: function () { return S.lampLevel; },
     hitLampAt: hitLampAt, projectLampAnchor: projectLampAnchor, lampScreenPoint: lampScreenPoint,
+    setPanX: setPanX, getPan: getPan, panBy: function (dx) { return setPanX(panX + (Number(dx) || 0)); },
     setReward: function () {},
     getState: function () {
-      return { space: S.space, windowDir: S.windowDir, weather: S.weather, lampLevel: S.lampLevel, windowOpen: S.windowOpen, switching: S.switching, scene: S.scene, fx: fx.getState() };
+      return { space: S.space, windowDir: S.windowDir, weather: S.weather, lampLevel: S.lampLevel, windowOpen: S.windowOpen, switching: S.switching, scene: S.scene, fx: fx.getState(), pan: getPan() };
     }
   };
 }
@@ -3969,7 +4246,7 @@ window.DDODDOT_FIREBASE_CONFIG = window.DDODDOT_FIREBASE_CONFIG || {
 };
 
 const ROOM = { NAME: 'main', MAX_SEATED: 70, MAX_QUEUE: 10, STALE_MS: 10 * 60 * 1000, HEARTBEAT_MS: 20000, SDK: 'https://www.gstatic.com/firebasejs/10.12.0/' };
-const ROOM_BASE_TITLE = '또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v5.7.1';
+const ROOM_BASE_TITLE = '또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v5.8';
 const ROOM_READY_TITLE = '🟢 입장 가능! — 또똣모먼트';
 
 /* v5.5 : 익명 기기 키 — Firebase 익명 UID를 SHA-256 해시해 앞 16자리만 쓴다 (원본 UID·글 내용은 통계에 저장하지 않음) */
@@ -4028,6 +4305,7 @@ class CoPresence {
     this._devKey = null; this._devKeyP = null;
     this._statsVisitSent = false; this._statsSpaceKey = ''; this._statsDate = '';
     this._statsLog = [];
+    this._visitKey = '';      /* v5.8 : 오늘 다녀간 인원 표시(hearts/{date}/{uid} 의 v) 중복 방지 */
   }
   cfg() {
     const c = window.DDODDOT_FIREBASE_CONFIG;
@@ -4096,6 +4374,7 @@ class CoPresence {
       if (this.timer) clearInterval(this.timer);
       this.timer = setInterval(() => this._heartbeat(), ROOM.HEARTBEAT_MS);
       try { this._recordVisit(); } catch (e) {}
+      try { this._markTodayVisit(); } catch (e) {}
     }
   }
   _subscribeHearts(dateKey) {
@@ -4114,7 +4393,7 @@ class CoPresence {
     } catch (e) { this._warn('hearts subscribe', e); }
   }
   onDateRollover() {
-    if (this.mode === 'live' && this.uid) this._subscribeHearts(todayKeyOf());
+    if (this.mode === 'live' && this.uid) { this._subscribeHearts(todayKeyOf()); try { this._markTodayVisit(); } catch (e) {} }
   }
   _sumHearts() {
     let sum = 0;
@@ -4214,6 +4493,24 @@ class CoPresence {
       if (!dev || this.mode !== 'live' || !this.dbMod) return;
       this._statsWrite('stats/daily/' + date + '/hearts/' + dev, { ts: this.dbMod.serverTimestamp(), count: count });
     }).catch(() => {});
+  }
+
+  /* ---------- v5.8 : 오늘 다녀간 인원 — 공개 읽기/쓰기 가능한 rooms/main/hearts/{date}/{uid} 에 내 방문 표시(v)만 update
+   *   · 공감 하트 합계(_sumHearts)는 count 만 합산하므로 영향 0 · 글 내용 0글자 · 새 규칙 게시 불필요 ---------- */
+  _markTodayVisit() {
+    if (this.mode !== 'live' || !this.uid || !this.db || !this.dbMod) return;
+    const date = todayKeyOf();
+    if (this._visitKey === date) return;
+    this._visitKey = date;
+    try {
+      const ref = this.dbMod.ref(this.db, 'rooms/' + ROOM.NAME + '/hearts/' + date + '/' + this.uid);
+      this.dbMod.update(ref, { v: this.dbMod.serverTimestamp() }).catch((e) => this._warn('visit mark', e));
+    } catch (e) { this._warn('visit mark', e); }
+  }
+  visitCount() {
+    if (this.sim) return Math.max(this.count(), this.sim.visitors == null ? 0 : this.sim.visitors);
+    if (this.mode === 'live' || (this.heartsMap && Object.keys(this.heartsMap).length)) return Math.max(1, Object.keys(this.heartsMap || {}).length);
+    return 1;
   }
 
   /* ---------- 신선도: ts(대기열은 hb)가 10분 이상 지난 유령 세션은 카운트에서 제외 ---------- */
@@ -4442,6 +4739,7 @@ class CoPresence {
       qOthers: Math.max(0, cfg.queueTotal == null ? (cfg.queueAhead || 0) : cfg.queueTotal),
       meQueued: !!cfg.meQueued,
       forceSeated: false,
+      visitors: (cfg.visitors == null ? null : Math.max(0, cfg.visitors)),
       otherSeats: Array.isArray(cfg.otherSeats) ? cfg.otherSeats.slice() : []
     };
     this._applySim(); this.emit();
@@ -4494,7 +4792,7 @@ class CoPresence {
       mode: this.mode, status: this.status, uid: this.uid, live: this.live, count: this.count(),
       myQueuePos: this.myQueuePos, myQueued: !!this.myQueued, claimed: !!this._hasMyPresence,
       sim: this.sim ? Object.assign({}, this.sim) : null, others: this.others.slice(), otherSeats: this.otherSeats(), otherSeatSpots: this.otherSeatSpots(), nick: getMyNick(),
-      todayHearts: this.todayHearts, heartsForDisplay: this.heartsForDisplay(),
+      todayHearts: this.todayHearts, heartsForDisplay: this.heartsForDisplay(), visitCount: this.visitCount(),
       stats: { state: this.statsState, blocked: !!this._statsBlocked, dev: this._devKey || '', visitSent: !!this._statsVisitSent, spaceKey: this._statsSpaceKey || '', log: this._statsLog.slice(-12) },
       overlayVisible: !!(ov && !ov.hidden), overlayTitle: t ? t.textContent || '' : '',
       overlayDesc: (d && !d.hidden) ? d.textContent || '' : '',
@@ -4537,10 +4835,10 @@ const LS_KEYS = {
   heartDay: 'ddoddot_heart_day_v1'
 };
 const SEEN_VERSION_KEY = 'pilssa_seen_version';
-const APP_VERSION = 'v5.7.1';
+const APP_VERSION = 'v5.8';
 const SEAT_KEY = 'ddoddot_seat_v1';
 const WIND_RESET_KEY = 'ddoddot_wind_off_v52';
-const LAMP_HINT_KEY = 'ddoddot_lamp_hint_v54';
+const LAMP_HINT_KEY = 'ddoddot_lamp_hint_v58';
 /* ============================================================
  * v5.7 : 랜덤 제주·필사 별칭 (형용사 12 × 명사 12 = 144가지)
  *   · 개인정보·로·인 0 — v5.7.1 : 탭을 새로 열어 방문할 때마다 새 별칭 (sessionStorage ddoddot_nick_session_v1)
@@ -4578,7 +4876,6 @@ function getMyNick() {
 function renderMyNick() {
   const n = getMyNick();
   const t = document.getElementById('myNickText'); if (t) t.textContent = n;
-  const d = document.getElementById('drawerNickText'); if (d) d.textContent = n;
   return n;
 }
 function rerollMyNick() {
@@ -4605,7 +4902,7 @@ function defaultWeatherForHour(h) {
  *   · GPS 권한·외부 API 없음 — 기기 시간대(Intl.DateTimeFormat().resolvedOptions().timeZone)를
  *     대표 위경도로 매핑(예: Asia/Seoul → 제주 33.50, 126.53)하고,
  *     순수 JS NOAA 약식 일출·일몰 계산식(적위·균시차)으로 오늘의 일출·일몰 시각을 구한다.
- *   · 구간: 일출 ~ 일몰-35분 = 밝은 낮/오후(morning) / 일몰-35분 ~ 일몰+25분 = 노을(sunset) / 일몰+25분 ~ 일출 = 밤·반딧불(night)
+ *   · 구간: 일출 ~ 일몰-35분 = 밝은 낮/오후(morning) / 일몰-35분 ~ 일몰+25분 = 노을(sunset) / 일몰+25분 ~ 일출 = 반딧불(night)
  *   · ⋯ → 날씨/시간대에서 직접 고르면 수동 선택이 자동보다 우선한다.
  * ============================================================ */
 const TZ_COORDS = {
@@ -4664,7 +4961,7 @@ function autoWeatherInfo(date) {
   const nowMin = d.getHours() * 60 + d.getMinutes();
   let wx = 'night';
   if (st && st.sunrise < st.sunset) {
-    /* 일출 ~ 일몰-35분 = 낮 / 일몰-35분 ~ 일몰+25분 = 노을 / 그 외(일몰+25분 ~ 일출) = 밤·반딧불 */
+    /* 일출 ~ 일몰-35분 = 낮 / 일몰-35분 ~ 일몰+25분 = 노을 / 그 외(일몰+25분 ~ 일출) = 반딧불 */
     if (nowMin >= st.sunrise && nowMin < st.sunset - 35) wx = 'morning';
     else if (nowMin >= st.sunset - 35 && nowMin < st.sunset + 25) wx = 'sunset';
     else wx = 'night';
@@ -4958,6 +5255,9 @@ function renderPresence() {
   if (el) el.textContent = '현재 ' + n + '명';
   const more = $('presenceMore');
   if (more) more.textContent = n > 1 ? ' · 함께 조용히 머무는 중' : ' · 혼자 조용히 머무는 중';
+  /* v5.8 : #12 모바일 좌상단 3줄 — 현재 N명 / 오늘 다녀간 인원 : N명 / 내 별칭 : OOO */
+  const pv = $('presenceVisits');
+  if (pv) pv.textContent = '오늘 다녀간 인원 : ' + coPresence.visitCount() + '명';
   renderMyNick();
   try { syncMobileTopSpacing(); } catch (e) {}
   document.body.classList.toggle('multi-presence', n > 1);
@@ -5002,9 +5302,15 @@ function renderOtherSeats() {
     const left = btn ? btn.style.left : '50%';
     const top = btn ? btn.style.top : '50%';
     const below = (seat === 2 || seat === 3 || seat === 5); /* v5.7-2 : 바로 위 의자와 겹胅지 않게 별칭을 빛 점 아래로 */
+    /* v5.8 : #10 별칭은 형용사 / 명사 두 줄로 나뉘어 깔끔하게 */
+    function nickHtml(nk) {
+      const parts = String(nk || '').trim().split(/\s+/).filter(function (x) { return !!x; });
+      if (parts.length <= 1) return '<span class="seat-other-nick"><span class="nk-a">' + escNick(nk) + '</span></span>';
+      return '<span class="seat-other-nick"><span class="nk-a">' + escNick(parts[0]) + '</span><span class="nk-b">' + escNick(parts.slice(1).join(' ')) + '</span></span>';
+    }
     html += '<div class="seat-other' + (below ? ' nick-below' : '') + '" data-seat="' + seat + '" data-nick="' + escNick(nick) + '" style="left:' + left + ';top:' + top + '" aria-hidden="true">' +
       '<span class="seat-other-halo"></span><span class="seat-other-dot"></span>' +
-      (nick ? '<span class="seat-other-nick">' + escNick(nick) + '</span>' : '') + '</div>';
+      (nick ? nickHtml(nick) : '') + '</div>';
   }
   layer.innerHTML = html;
   layer.hidden = false;
@@ -5061,7 +5367,7 @@ function positionDrawerHint() {
 }
 function showDrawerHint() {
   const hint = $('drawerHint'); if (!hint) return;
-  try { const b = $('v4Banner'); if (b && !b.hidden) { b.hidden = true; writeSeenVersion(); } } catch (e) {}
+  try { const b = $('v4Banner'); if (b && !b.hidden) { b.hidden = true; writeSeenVersion(); try { syncMobileTopSpacing(); } catch (e) {} } } catch (e) {}
   positionDrawerHint();
   hint.hidden = false;
   hint.classList.remove('fading');
@@ -5107,6 +5413,7 @@ function syncToastPlacement() {
     el.classList.add('at-bottom');
   }
 }
+function isMobileLayout() { try { return !!(window.matchMedia && window.matchMedia('(max-width: 640px)').matches); } catch (e) { return false; } }
 function toast(msg, ms) {
   const el = $('toast'); if (!el) return;
   el.textContent = msg; el.classList.add('show');
@@ -5118,15 +5425,12 @@ function toast(msg, ms) {
  * v5.7.1 : 모바일 상단 실측 배치 + 키보드 열림 감지 + 쉐어 테이블 내 자리 알약 회피
  * ============================================================ */
 /* 모바일(≤640px)에서 브랜드 카드(내 별칭 줄 포함) 하단을 실측해
- *   - ⋯ 작은 설정 드로어 top = 브랜드 카드 하단 + 10px, max-height = 남은 화면(하단 토스트 자리 포함)
+ *   - ⋯ 공간 설정 드로어 top = 브랜드 카드 하단 + 10px, max-height = 남은 화면(하단 토스트 자리 포함)
  *   - 토스트·버전 안내 배너 top = 브랜드 카드·우상단 알약 하단 + 8px (겹침 0) */
 function syncMobileTopSpacing() {
+  /* v5.8 : 모든 폭에서 배지 실측 — 드로어(공간 설정)·안내 배너·토스트가 겹치지 않게 (모바일 3줄 배지 대응) */
   const root = document.documentElement;
   const mq = window.matchMedia && window.matchMedia('(max-width: 640px)').matches;
-  if (!mq) {
-    root.style.removeProperty('--dd-below-top'); root.style.removeProperty('--dd-drawer-maxh'); root.style.removeProperty('--dd-top-clear');
-    return;
-  }
   const badge = $('brandBadge');
   if (!badge) return;
   const br = badge.getBoundingClientRect();
@@ -5138,11 +5442,18 @@ function syncMobileTopSpacing() {
   if (controls) { const cr = controls.getBoundingClientRect(); if (cr.width) clear = Math.max(clear, cr.bottom); }
   const hint = $('drawerHint');
   if (hint && !hint.hidden && !hint.classList.contains('fading')) { const hr = hint.getBoundingClientRect(); if (hr.width) clear = Math.max(clear, hr.bottom); }
-  root.style.setProperty('--dd-top-clear', Math.round(clear + 8) + 'px');
+  const baseClear = Math.round(clear + 8);
+  root.style.setProperty('--dd-banner-top', baseClear + 'px');
+  let toastTop = baseClear;
+  const banner = $('v4Banner');
+  if (banner && !banner.hidden) { const bn = banner.getBoundingClientRect(); if (bn.width) toastTop = Math.max(toastTop, Math.round(bn.bottom + 6)); }
+  const seatBarEl = $('seatBar');
+  if (seatBarEl && seatBarEl.getClientRects().length) { const sb = seatBarEl.getBoundingClientRect(); if (sb.width) toastTop = Math.max(toastTop, Math.round(sb.bottom + 6)); }
+  root.style.setProperty('--dd-top-clear', toastTop + 'px');
   const kbOpen = document.body.classList.contains('kb-open');
   const vh = (kbOpen && window.visualViewport) ? window.visualViewport.height : window.innerHeight;
-  const bottomReserve = kbOpen ? 12 : 86; /* 닫힘 드로어에서 토스트는 화면 하단에 놓이므로 그 자리를 비워 둔다 */
-  root.style.setProperty('--dd-drawer-maxh', Math.max(220, Math.round(vh - top - bottomReserve)) + 'px');
+  const bottomReserve = mq ? (kbOpen ? 12 : 86) : 16; /* 닫힘 드로어에서 토스트는 화면 하단에 놓이므로 그 자리를 비워 둔다 */
+  root.style.setProperty('--dd-drawer-maxh', Math.max(200, Math.round(vh - top - bottomReserve)) + 'px');
 }
 
 const KB_SHRINK_PX = 160;
@@ -5271,7 +5582,6 @@ function updateStayUI() {
   for (const id in map) { const el = $(id); if (el) el.textContent = map[id]; }
   const ds = $('drawerStaySummary');
   if (ds) ds.textContent = '🌿 오늘 머문 시간 ' + formatStay(s.todaySec) + ' · 전체 누적 시간 ' + formatStay(s.totalSec) + (state.entered ? ' · 이번 방문 ' + formatStay(s.sessionSec) : '');
-  const st = $('sumStay'); if (st) st.textContent = '오늘 ' + formatStay(s.todaySec);
 }
 
 /* v5.1 : 접힌 아코디언 요약에 현재 설정값을 한 줄로 보여 준다 */
@@ -5288,7 +5598,6 @@ function updateDrawerSums() {
   const sm = $('sumMood'); if (sm) sm.textContent = (state.windowOpen ? '창문 열림' : '창문 닫힘') + (state.focus ? ' · 집중 블러' : '');
   const sl = $('sumLamp'); if (sl && LAMP_LEVELS[state.lampLevel]) sl.textContent = LAMP_LEVELS[state.lampLevel].name;
   const sb = $('sumBowl'); if (sb) sb.textContent = state.bowlMin ? (state.bowlMin + '분마다') : '끔';
-  const st = $('sumStay'); if (st) st.textContent = '오늘 ' + formatStay(state.stay.todaySec);
   const sd = $('sumSound'); if (sd) {
     const names = [];
     if (state.sound.pianoOn && state.sound.bgm !== 'off') names.push(state.sound.track === 'meditation' ? '치유 명상' : '펠트 피아노');
@@ -5360,8 +5669,8 @@ function saveWrapNote() {
   if (!note) { toast('오늘의 한 줄을 먼저 적어 주세요'); if (inp) inp.focus(); return; }
   const item = {
     id: 'd' + Date.now().toString(36) + Math.floor(Math.random() * 46656).toString(36),
-    dateISO: new Date().toISOString(), text: '오늘 머문 한 줄', src: '또똣모먼트', feels: [], note: note,
-    space: state.space, windowDir: state.windowDir || null
+    dateISO: new Date().toISOString(), text: '', src: '', feels: [], note: note,
+    space: state.space, windowDir: state.windowDir || null, kind: '마음 한 줄'
   };
   state.drawer.unshift(item);
   if (state.drawer.length > 300) state.drawer.length = 300;
@@ -5369,7 +5678,7 @@ function saveWrapNote() {
   const wc = $('wrapCard'); if (wc) wc.hidden = true;
   const nb = $('wrapNoteBox'); if (nb) nb.hidden = true;
   if (inp) inp.value = '';
-  toast('🖊 오늘의 한 줄을 마음 서랍에 조용히 담았어요 (나만 보기)', 2200);
+  toast('🫧 마음 한 줄 +1 · 내 마음 서랍에 담았어요 (나만 보기)', 2200);
 }
 function tickSecond() {
   if (state.entered) accrueStay();
@@ -5443,7 +5752,7 @@ function setMasterSound(on, opts) {
     bgm.pause();
   }
   syncSoundUI(); savePrefs();
-  if (!opts.silent) toast(state.sound.master ? '🔊 소리를 켰어요' : '🔇 소리를 껐어요', 1400);
+  if (!opts.silent) toast(state.sound.master ? '🔊 소리 On' : '🔇 소리 Off', 1400);
 }
 function setPianoOn(on) {
   state.sound.pianoOn = !!on;
@@ -5460,7 +5769,7 @@ function setBgmTrack(track, opts) {
   if (!BGM_TRACKS[track]) track = 'piano';
   const wasMaster = state.sound.master;
   bgm.switchTrack(track);
-  if (!opts.silent) toast(track === 'meditation' ? '🎐 순수 치유 명상 음악으로 바꿨어요' : '🎹 따뜻한 펠트 피아노로 바꿨어요', 1700);
+  if (!opts.silent) toast(track === 'meditation' ? '🎐 치유 명상 음악' : '🎹 따뜻한 피아노곡', 1700);
   return wasMaster;
 }
 function syncDrawerUI() {
@@ -5481,22 +5790,16 @@ function syncDrawerUI() {
  * 공간 · 날씨 · 창 · 조명 · 집중 UI
  * ============================================================ */
 function updateStatUI() {
+  /* v5.8 : #11 감귤 열매 문장·카운트 표시 제거 — 숫자 기록(state.rewards)은 백업 호환용으로만 유지 */
   const ac = $('archCount'); if (ac) ac.textContent = String(state.archive.length + state.drawer.length);
-  const sp = SPACES[state.space];
-  const n = state.rewards[state.space] || 0;
-  const rw = $('csReward');
-  if (rw) {
-    if (n > 0) { rw.textContent = sp.reward.emoji + ' ' + sp.reward.name + ' ×' + n; rw.classList.add('show'); }
-    else rw.classList.remove('show');
-  }
 }
 function syncFallback() { updateStatUI(); }
 
 function currentList() {
   const bySpace = SENTENCES[state.space] || SENTENCES.study;
   const base = bySpace[state.slot] || bySpace.morning;
-  /* v5.4 : 문장 수집 — 이 공간·시간대의 오늘의 문장 + 수집 문장을 한 풀에서 랜덤으로 */
-  if (state.mood === 'collect' && typeof MOOD_SENTENCES !== 'undefined' && MOOD_SENTENCES.collect) return base.concat(MOOD_SENTENCES.collect);
+  /* v5.8 : 문장 수집 = 유명 작가·시 구절만(또똣모먼트 자체 글 0) · 마음 챙김 = 또똣모먼트 위로 문장 전용 */
+  if (state.mood === 'collect' && typeof MOOD_SENTENCES !== 'undefined' && MOOD_SENTENCES.collect) return MOOD_SENTENCES.collect;
   if (state.mood === 'settle' && typeof MOOD_SENTENCES !== 'undefined' && MOOD_SENTENCES.settle) return MOOD_SENTENCES.settle;
   if (state.mood && state.mood !== 'spacing' && typeof MOOD_SENTENCES !== 'undefined' && MOOD_SENTENCES[state.mood]) return MOOD_SENTENCES[state.mood];
   return base;
@@ -5539,7 +5842,7 @@ function renderToday() {
  *   2단계 (칩 1개 선택 후) — 같은 카드에서 오늘의 문장 + 마음 서랍 + 공감 하트 + '← 다시 고르기'
  * ============================================================ */
 function syncDrawerBox() {
-  /* v5.5 : `내 마음 서랍` 한 줄 입력 박스는 `🫧 마음 정리`를 눌렀을 때만 표시 (문장 수집·필사 완료 등에서는 절대 노출 X) */
+  /* v5.5 : `내 마음 서랍` 한 줄 입력 박스는 `🫧 마음 챙김`를 눌렀을 때만 표시 (문장 수집·필사 완료 등에서는 절대 노출 X) */
   const box = $('drawerBox'); if (!box) return;
   const show = (state.tab === 'today' && state.cardStep === 2 && state.mood === 'settle');
   box.hidden = !show;
@@ -5548,7 +5851,7 @@ function applyCardStepUI() {
   const step = state.cardStep === 2 ? 2 : 1;
   document.body.classList.toggle('card-step1', step === 1);
   document.body.classList.toggle('card-step2', step === 2);
-  /* v5.6 : 🫧 마음 정리 — 오늘의 한 문장 카드 없이 내 마음 서랍 입력만 보여 준다 */
+  /* v5.6 : 🫧 마음 챙김 — 오늘의 한 문장 카드 없이 내 마음 서랍 입력만 보여 준다 */
   document.body.classList.toggle('mood-settle', step === 2 && state.mood === 'settle');
   const cardEl = $('card'); if (cardEl) cardEl.setAttribute('data-step', String(step));
   syncDrawerBox();
@@ -5576,6 +5879,11 @@ let recoIdx = 0;
 function updateCustomCount() {
   const ct = $('customText'), cc = $('customCount');
   if (ct && cc) cc.textContent = Array.from(ct.value).length + ' / 140';
+}
+/* v5.8 : 마음 챙김 입력칸 글자 수 — 문장 수집(0 / 140)과 대칭 */
+function updateDrawerCharCount() {
+  const dn = $('drawerNote'), dc = $('drawerCharCount');
+  if (dn && dc) dc.textContent = Array.from(dn.value || '').length + ' / 140';
 }
 /* v5.6 : 추천 풀 완전 분리 — `추천 문장 받기`는 유명 작가·시 구절 등 문학 문장만(자체 문구 `또똣모먼트` 제외) */
 function recoList() {
@@ -5605,10 +5913,18 @@ function renderReco() {
   const sr = $('recoSrc'); if (sr) sr.textContent = s.src ? '— ' + s.src : '';
   const ix = $('recoIdx'); if (ix) ix.textContent = (recoIdx + 1) + ' / ' + n;
 }
+/* v5.8 : #13 모바일 정사각 입체 버튼 — 두 줄 `추천 / 문장` (열리면 `추천 / 닫기`) */
+function setRecoBtn(open) {
+  const btn = $('recoToggle'); if (!btn) return;
+  btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  btn.classList.toggle('is-open', !!open);
+  btn.innerHTML = open ? '<span>추천</span> <span>닫기</span>' : '<span>추천</span> <span>문장</span>';
+  btn.setAttribute('aria-label', open ? '추천 문장 닫기' : '추천 문장 받기');
+}
 function resetRecoState(pickRandom) {
-  const box = $('recoBox'), btn = $('recoToggle');
+  const box = $('recoBox');
   if (box) box.hidden = true;
-  if (btn) { btn.setAttribute('aria-expanded', 'false'); btn.textContent = RECO_LABEL_OPEN; }
+  setRecoBtn(false);
   const list = recoList();
   recoIdx = (pickRandom && list.length) ? Math.floor(Math.random() * list.length) : 0;
   renderReco();
@@ -5618,9 +5934,7 @@ function toggleReco() {
   if (!box || !btn) return;
   const open = box.hidden;
   box.hidden = !open;
-  btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-  /* v5.6 : 대괄호 제거 — 평소 `추천 문장 받기` / 열려 있으면 `추천 문장 닫기` */
-  btn.textContent = open ? RECO_LABEL_CLOSE : RECO_LABEL_OPEN;
+  setRecoBtn(open);
   if (open) renderReco();
 }
 function copyRecoToInput() {
@@ -5633,7 +5947,7 @@ function copyRecoToInput() {
   if (ct) { try { ct.focus(); } catch (e) {} }
   toast('✍️ 추천 문장과 출처를 입력칸에 담았어요 — 따라 쓰거나 바로 저장해 보세요.', 1900);
 }
-/* v5.6 : 🫧 마음 정리 `위로 한 줄 받기` — 자체 위로 문장(또똣모먼트)만 모은 풀 · 평소 접힘 · 가로 페이저 ‹ 1 / N › */
+/* v5.6 : 🫧 마음 챙김 `위로 한 줄 받기` — 자체 위로 문장(또똣모먼트)만 모은 풀 · 평소 접힘 · 가로 페이저 ‹ 1 / N › */
 let comfortIdx = 0;
 const COMFORT_LABEL_OPEN = '위로 한 줄 받기';
 const COMFORT_LABEL_CLOSE = '닫기';
@@ -5649,10 +5963,18 @@ function renderComfort() {
   const sr = $('comfortSrc'); if (sr) sr.textContent = s.src ? '— ' + s.src : '';
   const ix = $('comfortIdx'); if (ix) ix.textContent = (comfortIdx + 1) + ' / ' + n;
 }
+/* v5.8 : #13 마음 챙김 정사각 입체 버튼 — 두 줄 `위로 / 한 줄` (열리면 `위로 / 닫기`) */
+function setComfortBtn(open) {
+  const btn = $('comfortToggle'); if (!btn) return;
+  btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  btn.classList.toggle('is-open', !!open);
+  btn.innerHTML = open ? '<span>위로</span> <span>닫기</span>' : '<span>위로</span> <span>한 줄</span>';
+  btn.setAttribute('aria-label', open ? '위로 한 줄 닫기' : '위로 한 줄 받기');
+}
 function resetComfortState(pickRandom) {
-  const box = $('comfortBox'), btn = $('comfortToggle');
+  const box = $('comfortBox');
   if (box) box.hidden = true;
-  if (btn) { btn.setAttribute('aria-expanded', 'false'); btn.textContent = COMFORT_LABEL_OPEN; }
+  setComfortBtn(false);
   const list = comfortList();
   comfortIdx = (pickRandom && list.length) ? Math.floor(Math.random() * list.length) : 0;
   renderComfort();
@@ -5662,8 +5984,7 @@ function toggleComfort() {
   if (!box || !btn) return;
   const open = box.hidden;
   box.hidden = !open;
-  btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-  btn.textContent = open ? COMFORT_LABEL_CLOSE : COMFORT_LABEL_OPEN;
+  setComfortBtn(open);
   if (open) renderComfort();
 }
 function copyComfortToInput() {
@@ -5673,16 +5994,19 @@ function copyComfortToInput() {
   if (note) { note.value = s.t; try { note.focus(); } catch (e) {} }
   toast('🫧 위로 한 줄을 입력칸에 담았어요 — 편한 대로 고쳐 적어도 괜찮아요.', 1900);
 }
-function setMood(id) {
+function setMood(id, opts) {
+  opts = opts || {};
+  /* v5.8 : #15 모바일은 글쓰기칸이 올라오므로 중복 토스트(팝업) 없음 — PC만 기존 토스트 유지 */
+  const noToast = !!opts.silent || isMobileLayout();
   if (id === 'spacing' || id === 'idle') {
-    /* v5.4 : 🍃 멍 때리기(=기존 바로 앉기 통합) — 별도 문장·토스트·전환 문구 없이 팝업 즉시 접힘.
-     *        하단 `지금 마음이 닿는 곳 ▴` 알약을 누르면 항상 1단계(3개 칩) 화면만 다시 열린다. */
+    /* v5.8 : 🍃 멍 때리기 — `아무 생각하지 말고 편안히 쉬고 계세요.` 팝업(토스트) + 카드 즉시 접힘 */
     state.mood = null; state.manualPaged = false;
     state.cardStep = 1;
     state.sentIdx = dailyIndexFor(currentList());
     renderToday();
     applyCardStepUI();
     setCardCollapsed(true, { silent: true });
+    if (!opts.silent) toast('아무 생각하지 말고 편안히 쉬고 계세요.', 2200);
     return;
   }
   if (id === 'collect') {
@@ -5697,12 +6021,12 @@ function setMood(id) {
     const cs = $('customSrc'); if (cs) cs.value = '';
     updateCustomCount();
     const cardEl = $('card'); if (cardEl) cardEl.scrollTop = 0;
-    setTimeout(function () { try { if (state.tab === 'custom' && state.mood === 'collect' && ct) ct.focus(); } catch (e) {} }, 160);
-    toast('📖 문장 수집 — ' + CUSTOM_HINT, 1900);
+    if (!opts.noFocus) setTimeout(function () { try { if (state.tab === 'custom' && state.mood === 'collect' && ct) ct.focus(); } catch (e) {} }, 160);
+    if (!noToast) toast('📖 문장 수집 — ' + CUSTOM_HINT, 1900);
     return;
   }
   if (id === 'settle') {
-    /* v5.5 : 🫧 마음 정리 — 이때만 내 마음 서랍 한 줄 입력칸이 열리고(포커스) 담으면 날짜·시각과 함께 누적 */
+    /* v5.5 : 🫧 마음 챙김 — 이때만 마음 한 줄 입력칸이 열리고(포커스) 담으면 날짜·시각과 함께 누적 */
     state.cardStep = 2; state.mood = 'settle'; state.manualPaged = false;
     state.sentIdx = dailyIndexFor(currentList());
     state.drawerTodayKey = '';
@@ -5712,12 +6036,11 @@ function setMood(id) {
     const noteEl = $('drawerNote');
     if (noteEl) {
       noteEl.value = '';
-      setTimeout(function () { try { noteEl.focus(); } catch (e) {} }, 140);
+      updateDrawerCharCount();
+      if (!opts.noFocus) setTimeout(function () { try { noteEl.focus(); } catch (e) {} }, 140);
     }
-    const saved = $('drawerSavedNote');
-    if (saved) saved.textContent = '';
     resetComfortState(true);
-    toast('🫧 마음 정리 — ' + SETTLE_HINT, 1900);
+    if (!noToast) toast('🫧 마음 챙김 — ' + SETTLE_HINT, 1900);
     return;
   }
 }
@@ -5731,6 +6054,8 @@ function tapHeart() {
   renderToday();
   const hb = $('heartBtn');
   if (hb) { hb.classList.remove('pop'); void hb.offsetWidth; hb.classList.add('pop'); }
+  /* v5.8 : #11 문장 저장·마음 한 줄·공감 하트 모두 같은 '+1' 따뜻한 반응 */
+  toast('♡ 조용한 공감 +1 · 이 문장에 마음이 닿았어요', 1700);
 }
 
 /* ============================================================
@@ -5786,6 +6111,7 @@ function applySeatUI() {
   }
   renderOtherSeats();
   try { syncMineSeatOffset(); } catch (e) {}
+  try { syncMobileTopSpacing(); } catch (e) {}
 }
 function syncSeatLayerUI() {
   const on = (state.space === 'share');
@@ -5793,6 +6119,7 @@ function syncSeatLayerUI() {
   if (layer) layer.hidden = !on;
   if (bar) bar.hidden = !on;
   applySeatUI();
+  try { syncMobileTopSpacing(); } catch (e) {}
 }
 function chooseSeat(n, opts) {
   opts = opts || {};
@@ -5904,8 +6231,8 @@ function setWeather(wx, opts) {
   updateDrawerSums();
   updateWxAutoNote();
   if (!opts.silent) {
-    const txt = wx === 'rain' ? '비 오는 제주 — 창밖에 빗줄기가 내려요'
-      : wx === 'night' ? '밤·반딧불 — 창밖에 반딧불이 떠다녀요'
+    const txt = wx === 'rain' ? '비 오는 날 — 창밖에 빗줄기가 내려요'
+      : wx === 'night' ? '반딧불 — 창밖에 반딧불이 떠다녀요'
       : wx === 'sunset' ? '늦은 오후 — 햇살이 살구빛으로 번지며 바다가 물들어요'
       : '아침 햇살 — 창가로 햇살이 들어와요';
     toast(WEATHERS[wx].emoji + ' ' + txt);
@@ -5946,7 +6273,7 @@ function updateWxAutoNote() {
   const loc = info.tz === 'Asia/Seoul' ? '제주' : (info.tz || '기기 시간대');
   const sr = info.sunrise != null ? fmtHM(info.sunrise) : '—';
   const ss = info.sunset != null ? fmtHM(info.sunset) : '—';
-  el.textContent = '🕒 자동(' + loc + ' 기준) · 오늘 일출 ' + sr + ' · 일몰 ' + ss + ' · 일몰 35분 전부터 늦은 오후, 일몰 25분 후부터 밤·반딧불'
+  el.textContent = '🕒 자동(' + loc + ' 기준) · 오늘 일출 ' + sr + ' · 일몰 ' + ss + ' · 일몰 35분 전부터 늦은 오후, 일몰 25분 후부터 반딧불'
     + (state.weatherManual ? ' · 지금은 직접 고른 시간대가 적용 중이에요' : '');
 }
 function setAutoWeather(opts) {
@@ -6049,7 +6376,7 @@ function setCardCollapsed(collapsed, opts) {
  * 탭 · 따라 쓰기
  * ============================================================ */
 function setTab(name) {
-  /* v5.5 : `오늘의 문장 / 내 문장` 탭 삭제 — 내부 패널 전환만 담당 (`today` = 마음 정리·오늘의 문장, `custom` = 📖 문장 수집 내 문장 적기) */
+  /* v5.5 : `오늘의 문장 / 내 문장` 탭 삭제 — 내부 패널 전환만 담당 (`today` = 마음 챙김·오늘의 문장, `custom` = 📖 문장 수집 내 문장 적기) */
   state.tab = name;
   $('panelToday').hidden = name !== 'today';
   $('panelCustom').hidden = name !== 'custom';
@@ -6190,7 +6517,8 @@ function completeTranscription(mode) {
       resetDrawerBox();
       state.drawerTodayKey = '';
       spawnPetals();
-      toast(SPACES[space].reward.toast + ' · 내 마음 서랍에 담았어요', 2600);
+      /* v5.8 : #11 감귤 열매 문장 제거 — 수집·마음 한 줄·공감 모두 같은 '+1' 반응 */
+      toast('🌿 수집한 문장 +1 · 내 마음 서랍에 담았어요', 2600);
       try { coPresence.recordCompletion(space); } catch (e) {}
     } finally {
       state.completing = false;
@@ -6200,9 +6528,9 @@ function completeTranscription(mode) {
   ensureCardFonts(target).then(finish, finish);
 }
 function renderDone(entry, canvas) {
-  const sp = SPACES[entry.space] || SPACES.study;
   $('doneTitle').textContent = '🌿 필사 완료!';
-  $('doneReward').textContent = sp.reward.emoji + ' ' + sp.reward.doneMsg + ' (' + sp.reward.name + ' ' + entry.rewardNo + '번째)';
+  /* v5.8 : #11 '감귤나무에 노란 열매가 N개 열렸어요' 문장 삭제 · 완료 카드 축소 */
+  const dr = $('doneReward'); if (dr) { dr.textContent = ''; dr.hidden = true; }
   $('doneText').textContent = entry.text;
   $('doneSrc').textContent = '— ' + (entry.src || (entry.kind === 'custom' ? '내 문장' : '또똣모먼트')) + ' · ' + fmtDateShort(entry.dateISO);
   let url = '';
@@ -6233,53 +6561,44 @@ function updateShelfCounts() {
   const ac = $('archCount'); if (ac) ac.textContent = String(state.archive.length + state.drawer.length);
   const dc = $('drawerCount'); if (dc) dc.textContent = String(state.drawer.length);
   const asc = $('archSegCount'); if (asc) asc.textContent = String(state.archive.length);
-  const as = $('archSummary'); if (as) as.textContent = '필사 ' + state.archive.length + '편 · 오늘의 한 줄 ' + state.drawer.length + '개';
+  const as = $('archSummary'); if (as) as.textContent = '수집한 문장 ' + state.archive.length + '편 · 마음 한 줄 ' + state.drawer.length + '개';
 }
 function updateDrawerCount() { updateShelfCounts(); }
 function resetDrawerBox() {
   state.drawerFeels = []; state.drawerEntryIdForDone = null;
   const note = $('drawerNote'); if (note) note.value = '';
   applyMoodNotePlaceholder();
-  /* v5.5 : 긴 안내문 완전 삭제 — 기기 저장 안내는 박스 아래 1줄(SHELF_SHORT_NOTICE)만 */
-  const saved = $('drawerSavedNote');
-  if (saved) saved.textContent = '';
+  updateDrawerCharCount();
 }
 function saveDrawerEntry() {
-  /* 2단계 '오늘의 문장'에서는 지금 보고 있는 문장이 서랍의 주인이 된다 (필사 완료 화면에서는 방금 필사한 문장) */
-  let entry = state.lastDone;
-  if (state.tab === 'today') {
-    const list = currentList(); const s = list[state.sentIdx % list.length] || null;
-    if (s) entry = { text: s.t, src: s.src, space: state.space, windowDir: state.space === 'study' ? state.windowDir : null };
-  }
-  if (!entry) { toast('필사를 마친 뒤에 담을 수 있어요'); return; }
   const noteEl = $('drawerNote');
   const note = ((noteEl && noteEl.value) || '').trim();
   if (!note) {
-    toast('지금 드는 생각 한 줄을 먼저 적어 주세요');
+    toast('마음 한 줄을 먼저 적어 주세요');
     if (noteEl) noteEl.focus();
     return;
   }
-  /* v5.4 : 감정 칩 없이 한 줄 메모만 — 같은 날 여러 번 담아도 덮어쓰지 않고 시각과 함께 전부 누적 저장 */
+  /* v5.8 : #18 사용자가 직접 적은 한 줄만 저장 — 또똣모먼트 문장을 따라붙이지 않는다 (text/src 비움)
+   *        #20 담았다는 안내는 카드 안 고정 문구 없이 토스트로만 잠시 표시 */
   const item = {
     id: 'd' + Date.now().toString(36) + Math.floor(Math.random() * 46656).toString(36),
-    dateISO: new Date().toISOString(), text: entry.text, src: entry.src, feels: [],
-    note: note, space: entry.space, windowDir: entry.windowDir || null
+    dateISO: new Date().toISOString(), text: '', src: '', feels: [],
+    note: note, space: state.space, windowDir: state.windowDir || null, kind: '마음 한 줄'
   };
   state.drawer.unshift(item);
   if (state.drawer.length > 300) state.drawer.length = 300;
   store.set(LS_KEYS.drawer, state.drawer);
   updateShelfCounts(); updateStatUI();
   if (noteEl) noteEl.value = '';
-  const saved = $('drawerSavedNote');
-  if (saved) saved.textContent = '🖊 ' + fmtDateShort(item.dateISO) + ' · 내 마음 서랍에 담았어요 (이 기기에만 저장).';
-  toast('🖊 내 마음 서랍에 조용히 담았어요 (나만 보기)', 2200);
+  updateDrawerCharCount();
+  toast('🫧 마음 한 줄 +1 · 내 마음 서랍에 담았어요 (나만 보기)', 2200);
 }
 function renderDrawerList() {
   const list = $('drawerList'); if (!list) return;
   list.innerHTML = '';
   if (!state.drawer.length) {
     const emp = document.createElement('div'); emp.className = 'arch-empty';
-    emp.textContent = '아직 오늘의 한 줄이 없어요.\n필사를 마친 뒤 지금 드는 생각 한 줄을 적어 담아 보세요. 이 서랍은 이 기기의 나만 봅니다.';
+    emp.textContent = '아직 마음 한 줄이 없어요.\n지금 스치는 생각을 한 줄 적어 담아 보세요. 이 서랍은 이 기기의 나만 봅니다.';
     emp.style.whiteSpace = 'pre-line'; list.appendChild(emp);
     updateShelfCounts();
     return;
@@ -6290,7 +6609,7 @@ function renderDrawerList() {
     const main = document.createElement('div'); main.className = 'arch-main';
     const meta = document.createElement('div'); meta.className = 'arch-meta';
     const dateSpan = document.createElement('span'); dateSpan.textContent = fmtDateShort(d.dateISO); meta.appendChild(dateSpan);
-    const own = document.createElement('span'); own.className = 'arch-tag warm'; own.textContent = '🕊 오늘의 한 줄'; meta.appendChild(own);
+    const own = document.createElement('span'); own.className = 'arch-tag warm'; own.textContent = '🕊 마음 한 줄'; meta.appendChild(own);
     main.appendChild(meta);
     if (d.feels && d.feels.length) {
       const fr = document.createElement('div'); fr.className = 'drawer-feels-view';
@@ -6300,8 +6619,11 @@ function renderDrawerList() {
       main.appendChild(fr);
     }
     if (d.note) { const p = document.createElement('p'); p.className = 'arch-note'; p.textContent = d.note; main.appendChild(p); }
-    if (d.text) { const q = document.createElement('p'); q.className = 'arch-text drawer-quote'; q.textContent = '“' + (d.text || '') + '”'; main.appendChild(q); }
-    const src = document.createElement('div'); src.className = 'arch-src'; src.textContent = '— ' + (d.src || '또똣모먼트'); main.appendChild(src);
+    /* v5.8 : 사용자가 직접 적은 한 줄만 저장 — 문장(d.text)이 있는 옛 기록만 인용·출처 표시 */
+    if (d.text) {
+      const q = document.createElement('p'); q.className = 'arch-text drawer-quote'; q.textContent = '“' + (d.text || '') + '”'; main.appendChild(q);
+      const src = document.createElement('div'); src.className = 'arch-src'; src.textContent = '— ' + (d.src || '또똣모먼트'); main.appendChild(src);
+    }
     const acts = document.createElement('div'); acts.className = 'arch-actions';
     const delB = document.createElement('button'); delB.className = 'mini'; delB.type = 'button'; delB.textContent = '🗑 지우기';
     delB.addEventListener('click', function () { item.classList.add('confirming'); });
@@ -6422,7 +6744,7 @@ function importShelfFile(file) {
     catch (e) { toast('알 수 없는 파일이에요 — 내보내기로 받은 JSON 파일을 골라 주세요', 2800); return; }
     try {
       const r = applyImportedShelf(data || {});
-      toast('⬆ 불러오기 완료 — 필사 +' + r.addedA + '편 · 오늘의 한 줄 +' + r.addedD + '개' + (r.rewards ? ' · 보상 기록 반영' : '') + (r.updated ? ' · 겹친 기록 ' + r.updated + '개 최신 정리' : ''), 3200);
+      toast('⬆ 불러오기 완료 — 수집한 문장 +' + r.addedA + '편 · 마음 한 줄 +' + r.addedD + '개' + (r.updated ? ' · 겹친 기록 ' + r.updated + '개 최신 정리' : ''), 3200);
     } catch (e) { toast('알 수 없는 파일이에요 — 내보내기로 받은 JSON 파일을 골라 주세요', 2800); }
   };
   reader.onerror = function () { toast('파일을 읽지 못했어요'); };
@@ -6437,7 +6759,7 @@ function initBanner() {
   const b = $('v4Banner'); if (!b) return;
   if (readSeenVersion() !== APP_VERSION) b.hidden = false;
   const close = $('v4BannerClose');
-  if (close) close.addEventListener('click', function () { b.hidden = true; writeSeenVersion(); });
+  if (close) close.addEventListener('click', function () { b.hidden = true; writeSeenVersion(); try { syncMobileTopSpacing(); } catch (e) {} });
 }
 const LETTER_SEASONS = [
   { from: 3, to: 6, text: '봄볕이 창가에 내려앉는 계절이에요. 유채꽃밭에도 노란 기운이 번지고 있어요.' },
@@ -6478,7 +6800,7 @@ function renderArchive() {
   const list = $('archList'); list.innerHTML = '';
   if (!state.archive.length) {
     const emp = document.createElement('div'); emp.className = 'arch-empty';
-    emp.textContent = '아직 필사한 문장이 없어요.\n오늘의 문장을 천천히 따라 쓰고, 마음에 드는 문장을 이곳에 모아 보세요.';
+    emp.textContent = '아직 수집한 문장이 없어요.\n마음에 드는 문장을 적거나 따라 쓰면 이곳에 모아져요.';
     emp.style.whiteSpace = 'pre-line'; list.appendChild(emp); updateShelfCounts();
     return;
   }
@@ -6493,7 +6815,7 @@ function renderArchive() {
     const kSpan = document.createElement('span'); kSpan.className = 'arch-tag warm'; kSpan.textContent = kindLabelOf(e);
     meta.appendChild(dateSpan); meta.appendChild(spSpan); meta.appendChild(kSpan); main.appendChild(meta);
     const p = document.createElement('p'); p.className = 'arch-text'; p.textContent = e.text; main.appendChild(p);
-    const src = document.createElement('div'); src.className = 'arch-src'; src.textContent = '— ' + (e.src || (e.kind === 'custom' ? '내 문장' : '또똣모먼트')) + (e.rewardNo ? ' · ' + ((SPACES[e.space] || SPACES.study).reward.name) + ' ' + e.rewardNo + '번째' : ''); main.appendChild(src);
+    const src = document.createElement('div'); src.className = 'arch-src'; src.textContent = '— ' + (e.src || (e.kind === 'custom' ? '내 문장' : '또똣모먼트')); main.appendChild(src);
     const acts = document.createElement('div'); acts.className = 'arch-actions';
     const saveB = document.createElement('button'); saveB.className = 'mini'; saveB.type = 'button'; saveB.textContent = '📷 카드 PNG 저장';
     saveB.addEventListener('click', function () {
@@ -6565,8 +6887,8 @@ function initSoundUI() {
       setBgmTrack(r.value);
     });
   });
-  /* v5.4 : 조사 받침 보정 — '🍃 바람'은 '바람을 켰어요/껐어요' (기존 '바람를' 오타 수정) */
-  function bindToggle(id, key, label, particle) {
+  /* v5.8 : 구글 시트 00:03 수정분 — 토스트 `🍃 On/Off`, `🌧️ On/Off`, `🐦 On/Off`, `✏️ On/Off` */
+  function bindToggle(id, key, label) {
     $(id).addEventListener('click', function () {
       wake();
       state.sound[key + 'On'] = !state.sound[key + 'On'];
@@ -6574,14 +6896,13 @@ function initSoundUI() {
       setSwitchEl($(id), state.sound[key + 'On']);
       savePrefs();
       updateDrawerSums();
-      const p = particle || '를';
-      toast(state.sound[key + 'On'] ? (label + p + ' 켰어요') : (label + p + ' 껐어요'), 1400);
+      toast(label + (state.sound[key + 'On'] ? ' On' : ' Off'), 1400);
     });
   }
-  bindToggle('swWind', 'wind', '🍃 바람', '을');
-  bindToggle('swRain', 'rain', '🌧️ 빗소리', '를');
-  bindToggle('swBirds', 'birds', '🐦 잔잔한 제주 새소리', '를');
-  bindToggle('swPencil', 'pencil', '✏️ 사각사각 필사 소리', '를');
+  bindToggle('swWind', 'wind', '🍃');
+  bindToggle('swRain', 'rain', '🌧️');
+  bindToggle('swBirds', 'birds', '🐦');
+  bindToggle('swPencil', 'pencil', '✏️');
   function bindVol(id, valId, key, apply) {
     const inp = $(id), val = $(valId);
     inp.value = String(Math.round(state.sound[key] * 100)); if (val) val.textContent = inp.value;
@@ -6643,7 +6964,7 @@ function initBrandStory() {
     closeBrandStory();
   });
 }
-/* v5.7.1 : ⋯ 작은 설정 드로어 닫기 — 슬라이드 대신 opacity 180ms 페이드 뒤 hidden */
+/* v5.7.1 : ⋯ 공간 설정 드로어 닫기 — 슬라이드 대신 opacity 180ms 페이드 뒤 hidden */
 let ddDrawerCloseTimer = 0;
 function closeDrawerUI() {
   const d = $('ddDrawer'), p = $('drawerPill');
@@ -6669,6 +6990,7 @@ function initDrawerUI() {
     try { syncMobileTopSpacing(); } catch (e) {}
     drawer.hidden = false; pill.setAttribute('aria-expanded', 'true'); document.body.classList.add('drawer-open'); syncDrawerUI();
     const b = $('v4Banner'); if (b && !b.hidden) { b.hidden = true; writeSeenVersion(); }
+    try { syncMobileTopSpacing(); } catch (e) {}
     try { hideDrawerHint(); } catch (e) {}
     try { syncToastPlacement(); } catch (e) {}
   }
@@ -6751,6 +7073,121 @@ function initDrawerUI() {
   initSoundUI();
 }
 
+
+/* ============================================================
+ * v5.8 : #26 첫 방문 안내 — '이곳에 처음 오셨나요?' + 무음 자동 가이드 투어
+ *   · 처음 왔어요 → '낯선 곳이라고 긴장하지 말아요.' 와 함께 버튼·영역 하이라이트 자동 투어
+ *   · 재방문이에요 → 팝업 즉시 닫힘 (다시 안 뜸) · 투어 중 '설명 끄기' 1탭 종료
+ * ============================================================ */
+const TOUR_KEY = 'ddoddot_tour_v58';
+let tourAskTimer = 0, tourTimer = 0, tourStepIdx = -1, tourRunning = false;
+function tourSeen() { try { return !!localStorage.getItem(TOUR_KEY); } catch (e) { return false; } }
+function markTourSeen() { try { localStorage.setItem(TOUR_KEY, '1'); } catch (e) {} }
+function scheduleTourAsk(delay) {
+  if (tourSeen() || tourRunning) return;
+  if (tourAskTimer) clearTimeout(tourAskTimer);
+  tourAskTimer = setTimeout(function () { tourAskTimer = 0; showTourAsk(); }, delay == null ? 3200 : delay);
+}
+function showTourAsk() {
+  if (tourSeen() || tourRunning || !state.entered) return;
+  try { hideDrawerHint(); } catch (e) {}
+  const b = $('v4Banner'); if (b && !b.hidden) { b.hidden = true; writeSeenVersion(); try { syncMobileTopSpacing(); } catch (e) {} }
+  const el = $('tourAsk'); if (!el) return;
+  el.hidden = false;
+  try { window.__DD_TOUR_ASK__ = true; } catch (e) {}
+}
+function closeTourAsk() {
+  const el = $('tourAsk'); if (el) el.hidden = true;
+  try { window.__DD_TOUR_ASK__ = false; } catch (e) {}
+}
+function tourOpenDrawer() {
+  const dr = $('ddDrawer'), pill = $('drawerPill');
+  if (dr && (dr.hidden || dr.classList.contains('dd-closing')) && pill) { try { pill.click(); } catch (e) {} }
+}
+function tourCloseDrawer() {
+  const dr = $('ddDrawer');
+  if (dr && !dr.hidden) { const c = $('drawerClose'); if (c) { try { c.click(); } catch (e) {} } }
+}
+const TOUR_STEPS = [
+  { sel: '#drawerPill', text: '⋯ 공간 설정에서 공간과 창가 테마(감귤 밭·버들나무·밭담·청보리)를 바꿀 수 있어요.', dur: 4400,
+    enter: function () { tourOpenDrawer(); const a = $('accSpace'); if (a) a.open = true; }, exit: function () { tourCloseDrawer(); } },
+  { sel: '#lampHint', lampFallback: true, text: '화면 속 스탠드를 터치하면 불빛을 은은하게 켜고 4단계로 조절할 수 있어요.', dur: 4000,
+    enter: function () { try { setLampLevel(1, { silent: true }); } catch (e) {} }, exit: function () { try { setLampLevel(0, { silent: true }); } catch (e) {} } },
+  { sel: '#soundPill', text: '🔊 소리 버튼과 공간 설정에서 배경음악(피아노·치유 명상)·바람·빗소리·새소리·필사소리·싱잉볼을 조절해요.', dur: 4400,
+    enter: function () { tourOpenDrawer(); const a = $('accSound'); if (a) a.open = true; }, exit: function () { tourCloseDrawer(); const a = $('accSound'); if (a) a.open = false; } },
+  { sel: '.mood-gate', text: '지금 마음이 닿는 곳 — 멍 때리기 · 문장 수집 · 마음 챙김 중 지금 마음에 맞는 곳을 가볍게 골라요.', dur: 4200 },
+  { sel: '#archiveBtn', text: '내 마음 서랍에는 수집한 문장과 마음 한 줄이 이 기기에만 저장돼요. 쉐어 테이블에선 6석 원목 테이블에 함께 앉아요.', dur: 4600,
+    enter: function () { try { setMood('collect', { silent: true, noFocus: true }); } catch (e) {} }, exit: function () { try { setCardStep(1); } catch (e) {} } }
+];
+function tourTargetRect(step) {
+  let el = null;
+  try { el = document.querySelector(step.sel); } catch (e) { el = null; }
+  let r = null;
+  if (el && !el.hidden && el.getClientRects().length) {
+    const b = el.getBoundingClientRect();
+    if (b.width > 0 && b.height > 0) r = { l: b.left, t: b.top, w: b.width, h: b.height };
+  }
+  if (!r && step.lampFallback && api3d && api3d.lampScreenPoint) {
+    try { const p = api3d.lampScreenPoint(); if (p) r = { l: p.x - 34, t: p.y - 44, w: 68, h: 68 }; } catch (e) {}
+  }
+  if (!r) r = { l: window.innerWidth / 2 - 60, t: window.innerHeight / 2 - 30, w: 120, h: 60 };
+  const pad = 6;
+  return { l: r.l - pad, t: r.t - pad, w: r.w + pad * 2, h: r.h + pad * 2 };
+}
+function tourRender(step) {
+  const spot = $('tourSpot'), bubble = $('tourBubble'), txt = $('tourText'), stp = $('tourStep');
+  if (!spot || !bubble) return;
+  const r = tourTargetRect(step);
+  const vw = window.innerWidth, vh = window.innerHeight;
+  const L = Math.max(2, Math.min(Math.max(2, vw - r.w - 2), r.l)), T = Math.max(2, Math.min(Math.max(2, vh - r.h - 2), r.t));
+  spot.style.left = Math.round(L) + 'px'; spot.style.top = Math.round(T) + 'px';
+  spot.style.width = Math.round(r.w) + 'px'; spot.style.height = Math.round(r.h) + 'px';
+  if (txt) txt.textContent = step.text;
+  if (stp) stp.textContent = (tourStepIdx + 1) + ' / ' + TOUR_STEPS.length;
+  const bw = Math.min(272, vw - 24), bh = bubble.offsetHeight || 120;
+  let bl = Math.round(L + r.w / 2 - bw / 2); bl = Math.max(10, Math.min(vw - bw - 10, bl));
+  let bt;
+  if (T + r.h / 2 > vh / 2) bt = T - bh - 12; else bt = T + r.h + 12;
+  if (bt < 10) bt = Math.min(vh - bh - 10, T + r.h + 12);
+  if (bt + bh > vh - 10) bt = Math.max(10, T - bh - 12);
+  bubble.style.left = bl + 'px'; bubble.style.top = Math.round(bt) + 'px';
+}
+function tourRunStep(i) {
+  if (!tourRunning) return;
+  if (tourStepIdx >= 0 && TOUR_STEPS[tourStepIdx] && TOUR_STEPS[tourStepIdx].exit) { try { TOUR_STEPS[tourStepIdx].exit(); } catch (e) {} }
+  if (i >= TOUR_STEPS.length) { endTour(); return; }
+  tourStepIdx = i;
+  const step = TOUR_STEPS[i];
+  if (step.enter) { try { step.enter(); } catch (e) {} }
+  tourRender(step);
+  setTimeout(function () { if (tourRunning && tourStepIdx === i) tourRender(step); }, 80);
+  if (tourTimer) clearTimeout(tourTimer);
+  tourTimer = setTimeout(function () { tourTimer = 0; if (tourRunning && tourStepIdx === i) tourRunStep(i + 1); }, step.dur || 4200);
+}
+function startTour() {
+  closeTourAsk();
+  tourRunning = true; tourStepIdx = -1;
+  try { hideDrawerHint(); } catch (e) {}
+  const ov = $('tour'); if (ov) ov.hidden = false;
+  try { window.__DD_TOUR_RUNNING__ = true; } catch (e) {}
+  tourRunStep(0);
+}
+function endTour() {
+  if (!tourRunning) return;
+  if (tourStepIdx >= 0 && TOUR_STEPS[tourStepIdx] && TOUR_STEPS[tourStepIdx].exit) { try { TOUR_STEPS[tourStepIdx].exit(); } catch (e) {} }
+  tourRunning = false; tourStepIdx = -1;
+  if (tourTimer) { clearTimeout(tourTimer); tourTimer = 0; }
+  const ov = $('tour'); if (ov) ov.hidden = true;
+  markTourSeen();
+  try { window.__DD_TOUR_RUNNING__ = false; } catch (e) {}
+  try { setCardStep(1); } catch (e) {}
+}
+function initTourUI() {
+  const ty = $('tourYes'); if (ty) ty.addEventListener('click', function () { startTour(); });
+  const tn = $('tourNo'); if (tn) tn.addEventListener('click', function () { closeTourAsk(); markTourSeen(); try { hideDrawerHint(); } catch (e) {} });
+  const tc = $('tourClose'); if (tc) tc.addEventListener('click', function (e) { e.stopPropagation(); endTour(); });
+}
+
 /* ============================================================
  * 이벤트 바인딩
  * ============================================================ */
@@ -6800,7 +7237,7 @@ function bindUI() {
   const rPrev = $('recoPrev'); if (rPrev) rPrev.addEventListener('click', function () { recoIdx -= 1; renderReco(); });
   const rNext = $('recoNext'); if (rNext) rNext.addEventListener('click', function () { recoIdx += 1; renderReco(); });
   const rText = $('recoText'); if (rText) rText.addEventListener('click', copyRecoToInput);
-  /* v5.6 : 🫧 마음 정리 `작은 위로` — 접힘 알약 · 이전/다음 · 클릭 시 서랍 입력칸에 담기 */
+  /* v5.6 : 🫧 마음 챙김 `작은 위로` — 접힘 알약 · 이전/다음 · 클릭 시 서랍 입력칸에 담기 */
   const cToggle = $('comfortToggle'); if (cToggle) cToggle.addEventListener('click', toggleComfort);
   const cPrev = $('comfortPrev'); if (cPrev) cPrev.addEventListener('click', function () { comfortIdx -= 1; renderComfort(); });
   const cNext = $('comfortNext'); if (cNext) cNext.addEventListener('click', function () { comfortIdx += 1; renderComfort(); });
@@ -6848,6 +7285,9 @@ function bindUI() {
   ['shelfImportBtn', 'drawerImportBtn'].forEach(function (id) { const b = $(id); if (b) b.addEventListener('click', triggerShelfImport); });
   const impF = $('importFile'); if (impF) impF.addEventListener('change', function () { const f = impF.files && impF.files[0]; if (f) importShelfFile(f); else return; try { impF.value = ''; } catch (e) {} });
   $('drawerSaveBtn').addEventListener('click', saveDrawerEntry);
+  /* v5.8 : 마음 챙김 글자 수 + 첫 방문 안내(투어) 버튼 */
+  const dnInput = $('drawerNote'); if (dnInput) dnInput.addEventListener('input', updateDrawerCharCount);
+  try { initTourUI(); } catch (e) {}
   /* v5.7.1 : `내 별칭 · 다시 뽑기` 버튼 삭제 — 방문(새 탭)마다 새 별칭이 자동 배정되므로 버튼 없음 */
   $('segArchive').addEventListener('click', function () { setArchiveSeg('archive'); });
   $('segDrawer').addEventListener('click', function () { setArchiveSeg('drawer'); });
@@ -6857,6 +7297,8 @@ function bindUI() {
   $('cardReopen').addEventListener('click', function () { setCardStep(1); setCardCollapsed(false); });
 
   bindCanvasTap($('artStage'));
+  /* v5.8 : #5 모바일 빈 배경 좌우 드래그 패닝 */
+  initTouchPan($('artStage'));
 }
 function bindCanvasTap(cv) {
   if (!cv) return;
@@ -6880,6 +7322,41 @@ function bindCanvasTap(cv) {
       cv.style.cursor = h ? 'pointer' : 'default';
     });
   });
+}
+/* v5.8 : #5 모바일 좌우 드래그 패닝 — 빈 배경(버튼·카드·시트·조명 배지 등 제외)에서만, 10px 이상 끌었을 때만 이동(짧은 탭=클릭 유지) */
+function initTouchPan(cv) {
+  if (!cv) return;
+  let active = false, pid = -1, sx = 0, sy = 0, startPan = 0, moved = false;
+  function interactive(t) {
+    return !!(t && t.closest && t.closest('.seat-btn,.seat-chip,.lamp-hint,.card-wrap,.card,.topbar,.brand-badge,.top-controls,.dd-drawer,.modal,.brand-story,.drawer-hint,.card-reopen,.toast,.v4-banner,.tour-ask,.tour-bubble,.tour-close,#ddGate,.walk-in,.brand-story-line'));
+  }
+  function panInfo() { try { return (api3d && api3d.getPan) ? api3d.getPan() : null; } catch (e) { return null; } }
+  cv.addEventListener('pointerdown', function (e) {
+    if (e.pointerType === 'mouse') return;
+    if (interactive(e.target)) return;
+    const p = panInfo(); if (!p || !p.can) return;
+    active = true; pid = e.pointerId; sx = e.clientX; sy = e.clientY; startPan = p.x; moved = false;
+    try { cv.setPointerCapture(e.pointerId); } catch (err) {}
+  });
+  cv.addEventListener('pointermove', function (e) {
+    if (!active || e.pointerId !== pid) return;
+    const dx = e.clientX - sx, dy = e.clientY - sy;
+    if (!moved) {
+      if (Math.abs(dx) < 10) return;                       /* 10px 임계값 — 짧은 탭은 클릭 유지 */
+      if (Math.abs(dx) < Math.abs(dy)) { active = false; return; }
+      moved = true; try { cv.classList.add('panning'); } catch (err) {}
+    }
+    try { e.preventDefault(); } catch (err) {}
+    try { api3d.setPanX(startPan + dx); } catch (err) {}
+  });
+  function endPan(e) {
+    if (!active || (e && e.pointerId !== undefined && e.pointerId !== pid)) return;
+    active = false; pid = -1; moved = false;
+    try { cv.classList.remove('panning'); } catch (err) {}
+  }
+  cv.addEventListener('pointerup', endPan);
+  cv.addEventListener('pointercancel', endPan);
+  cv.addEventListener('lostpointercapture', endPan);
 }
 function focusCardTop() { $('card').scrollTop = 0; }
 
@@ -7056,6 +7533,43 @@ function initGate() {
     return Promise.resolve(ddSha256Hex(text));
   }
 
+  /* v5.8 : #22 입장문 앞 실시간 인원 — 읽기 전용(presence 구독만, 접속 슬롯·presence 쓰기 0). 통과 후 stopGatePeek()로 해제 */
+  let gatePeekOff = null, gatePeekTimer = 0;
+  function stopGatePeek() {
+    if (gatePeekOff) { try { gatePeekOff(); } catch (e) {} gatePeekOff = null; }
+    if (gatePeekTimer) { clearTimeout(gatePeekTimer); gatePeekTimer = 0; }
+  }
+  function startGatePresencePeek() {
+    const txt = $('ddGateLiveText'); if (!txt) return;
+    const MAXS = ROOM.MAX_SEATED;
+    const safeTxt = '최대 ' + MAXS + '명 동시 입장';
+    function setLive(n) { txt.textContent = '현재 ' + n + '명 입장 · ' + safeTxt; try { window.__DD_GATE_LIVE__ = { count: n, max: MAXS, live: true }; } catch (e) {} }
+    function setSafe() { txt.textContent = safeTxt; try { window.__DD_GATE_LIVE__ = { count: null, max: MAXS, live: false }; } catch (e) {} }
+    (async function () {
+      try {
+        const cfg = window.DDODDOT_FIREBASE_CONFIG;
+        if (!cfg || !cfg.databaseURL) { setSafe(); return; }
+        const base = ROOM.SDK;
+        const appMod = await import(base + 'firebase-app.js');
+        const authMod = await import(base + 'firebase-auth.js');
+        const dbMod = await import(base + 'firebase-database.js');
+        const app = (appMod.getApps && appMod.getApps().length) ? appMod.getApp() : appMod.initializeApp(cfg);
+        const auth = authMod.getAuth(app);
+        try { await authMod.signInAnonymously(auth); } catch (e) {}
+        const db = dbMod.getDatabase(app);
+        const ref = dbMod.ref(db, 'rooms/' + ROOM.NAME + '/presence');
+        gatePeekOff = function () { try { dbMod.off(ref); } catch (e) {} };
+        dbMod.onValue(ref, function (snap) {
+          const p = snap.val() || {}; const now = Date.now(); let n = 0;
+          for (const k in p) { const v = p[k]; const ts = Number((v && (v.hb || v.ts)) || 0); if (ts > 0 && (now - ts) < ROOM.STALE_MS) n++; }
+          setLive(Math.max(1, n));
+        }, function () { setSafe(); });
+        gatePeekTimer = setTimeout(function () { if (!window.__DD_GATE_LIVE__) setSafe(); }, 6000);
+      } catch (e) { setSafe(); }
+    })();
+  }
+  startGatePresencePeek();
+
   let passed = false;
   try { passed = localStorage.getItem(KEY) === 'ok'; } catch (e) {}
   let opening = false;
@@ -7108,6 +7622,7 @@ function initGate() {
     removeGateLater(2350);
     /* v5.5 : 환영 토스트가 사라진 뒤 말풍선 표시 (토스트와 겹치지 않게) */
     setTimeout(function () { try { showDrawerHint(); } catch (e) {} }, 3900);
+    try { scheduleTourAsk(4400); } catch (e) {}
   }
   /* POV 영상이 끝났거나 건너뛰기 → 착석한 창가 서재로 부드럽게 페이드 */
   function finishWalk() {
@@ -7126,6 +7641,8 @@ function initGate() {
     setTimeout(function () { if (state.entered) toast('🌿 또똣모먼트에 오신 걸 환영해요', 1800); }, 1050);
     /* v5.5 : 환영 토스트(약 2.85초까지)가 사라진 뒤 ⋯ 말풍선을 띄워 겹치지 않게 */
     setTimeout(function () { try { showDrawerHint(); } catch (e) {} }, 2950);
+    /* v5.8 : #26 첫 방문이면 '이곳에 처음 오셨나요?' 팝업 */
+    try { scheduleTourAsk(3500); } catch (e) {}
   }
   function startWalkIn() {
     walkState = 'walking'; walkStarted = false;
@@ -7144,7 +7661,10 @@ function initGate() {
     /* 영상 뒤에서 창가 서재가 미리 안착해, 영상이 끝나면 바로 고요한 창가가 드러납니다 */
     try { enterSanctuary({ delayWelcome: true, skipDoorSound: true }); } catch (e) { console.error('[pilssa] enter failed', e); }
     gate.classList.add('dd-gate-entering');
+    try { walkInVideo.setAttribute('playsinline', ''); walkInVideo.setAttribute('webkit-playsinline', ''); } catch (e) {}
     walkInVideo.addEventListener('playing', function () { walkStarted = true; hideWalkLoading(); }, { once: true });
+    /* v5.8 : #23 재생이 시작되면 timeupdate 로도 즉시 감지 — 모바일에서 첫 프레임 대기 중 조기 건너뛰기 방지 */
+    walkInVideo.addEventListener('timeupdate', function () { if (!walkStarted && walkInVideo.currentTime > 0.05) { walkStarted = true; hideWalkLoading(); } });
     walkInVideo.addEventListener('ended', finishWalk, { once: true });
     walkInVideo.addEventListener('error', doorFallback, { once: true });
     function tryPlay() {
@@ -7156,9 +7676,10 @@ function initGate() {
       } else if (!p) { doorFallback(); }
     }
     tryPlay();
-    /* v5.6 : 첫 프레임 대기 2200ms → 6000ms — 모바일·카톡 인앱의 버퍼링 지연으로 입장 영상을 통째로 건너뛰지 않게 */
-    walkTimers.push(setTimeout(function () { if (walkState === 'walking' && !walkStarted) doorFallback(); }, 6000));
-    walkTimers.push(setTimeout(function () { if (walkState === 'walking') finishWalk(); }, 12000));
+    /* v5.6 : 첫 프레임 대기 2200ms → 6000ms → v5.8 : 8000ms — 모바일·카톡 인앱 버퍼링 지연으로 동그란 창문(2~4초) 구간을 통째로 건너뛰지 않게 */
+    walkTimers.push(setTimeout(function () { if (walkState === 'walking' && !walkStarted) { tryPlay(); } }, 4200));
+    walkTimers.push(setTimeout(function () { if (walkState === 'walking' && !walkStarted) doorFallback(); }, 8000));
+    walkTimers.push(setTimeout(function () { if (walkState === 'walking') finishWalk(); }, 14000));
   }
   if (walkInSkip) walkInSkip.addEventListener('click', function () { if (walkState === 'walking') finishWalk(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && walkState === 'walking') finishWalk(); });
@@ -7177,10 +7698,11 @@ function initGate() {
   function enterAndOpenDoor() {
     if (opening) return; opening = true;
     try { localStorage.setItem(KEY, 'ok'); } catch (e) {}
+    try { stopGatePeek(); } catch (e) {}
     /* v5.2 : 입장코드를 통과한 이 시점부터만 Firebase 익명 로그인 + 접속 슬롯 등록 (통과 전에는 0) */
     try { coPresence.start(); } catch (e) {}
-    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (walkIn && walkInVideo && !reduce) startWalkIn(); else doorFallback();
+    /* v5.8 : #23 모바일에서도 입장 영상의 동그란 창문 구간(2~4초)이 계속 건너뛰어지지 않게 — 기기 '모션 줄이기' 설정과 무관하게 재생 */
+    if (walkIn && walkInVideo) startWalkIn(); else doorFallback();
   }
   if (passed) {
     try { document.documentElement.classList.add('dd-gate-returning'); } catch (e) {}
@@ -7277,7 +7799,7 @@ window.PilssaDebug = {
       cardBackVisible: !!($('cardBackBtn') && getComputedStyle($('cardBackBtn')).display !== 'none'),
       windowVideos: (function () {
         const out = {};
-        ['videoW', 'videoN', 'videoE', 'videoS', 'videoM', 'videoWOpen', 'videoNOpen', 'videoEOpen', 'videoSOpen', 'videoShare', 'videoWillow', 'videoCanola'].forEach(function (id) {
+        ['videoW', 'videoN', 'videoE', 'videoS', 'videoM', 'videoMClosed', 'videoWOpen', 'videoNOpen', 'videoEOpen', 'videoSOpen', 'videoShare', 'videoShareOpen', 'videoWillow', 'videoCanola'].forEach(function (id) {
           const v = $(id);
           if (!v) { out[id] = null; return; }
           out[id] = {
@@ -7323,6 +7845,11 @@ window.PilssaDebug = {
       })(),
       scene: document.body.getAttribute('data-art-scene'),
       presenceCount: coPresence.count(), presenceText: ($('presenceText') || {}).textContent || '',
+      visitsCount: coPresence.visitCount(), visitsText: ($('presenceVisits') || {}).textContent || '',
+      gateLive: (window.__DD_GATE_LIVE__ || null),
+      gateLiveText: ($('ddGateLiveText') || {}).textContent || '',
+      tour: { askVisible: !!($('tourAsk') && !$('tourAsk').hidden), running: tourRunning, step: tourStepIdx, seen: tourSeen(), hello: ($('tourHello') || {}).textContent || '', text: ($('tourText') || {}).textContent || '', stepLabel: ($('tourStep') || {}).textContent || '', closeVisible: !!($('tourClose') && $('tourClose').getClientRects().length) },
+      pan: (api3d && api3d.getPan) ? api3d.getPan() : null,
       nick: getMyNick(), nickLine: ($('myNickText') || {}).textContent || '', nickDom: ($('myNickLine') || {}).innerText || '', nickStored: (function () { try { return sessionStorage.getItem(NICK_KEY) || ''; } catch (e) { return ''; } })(), drawerNickText: ($('drawerNickText') || {}).textContent || '',
       walkLoading: (function () { const l = $('walkInLoading'); return { present: !!l, visible: !!(l && !l.hidden), show: !!(l && l.classList.contains('show')), fading: !!(l && l.classList.contains('fading')), text: l ? l.innerText : '', opacity: l ? getComputedStyle(l).opacity : null }; })(),
       seatOtherLabels: Array.from(document.querySelectorAll('#seatOther .seat-other-nick')).map(function (e) { return e.textContent; }),
@@ -7432,6 +7959,16 @@ window.PilssaDebug = {
 init();
 
 })();
+</script>
+<!-- v5.8 : PWA — 최소 Service Worker 등록 (HTTPS GitHub Pages 기준) -->
+<script>
+try {
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('./sw.js').catch(function () {});
+    });
+  }
+} catch (e) {}
 </script>
 </body>
 </html>
