@@ -10,8 +10,9 @@
 
 <!--
   ============================================================
-  또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.1
+  또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.1.1
   "설정은 숨기고, 오직 머뭄만!" — 실사 사진풍 파노라마 제주 창가
+  · v6.1.1: ✍️ 손글씨 모바일 사용성 패치 — `✓ 필사 완료` 하단 고정(sticky · 카드가 짧아도 스크롤 없이 항상 보임 · 손글씨 모드 카드 높이 84dvh · 모바일 캔버스/툴바 여백 살짝 타이트) · 모바일 손가락(touch)·마우스 속도 감응 필압 강화(느리면 ×1.40 도톰 ↔ 빠르면 ×0.36 날렵 · EMA 굵기 스무딩 · 빠르게 끝난 획 테이퍼 · 짧은 점 찍기는 둥글게 유지) · S펜 실제 필압 유지 + 스무딩 결합 · sw 캐시 v611
   · v6.1: ✍️ 손글씨 필사(⌨ 자판 / ✍️ 손글씨 전환 탭 · 한지 노트 canvas · 옅은 회갈색 가이드 문장 · 속도/필압 감응 quadraticCurveTo 펜 · 가는/보통 펜 · ↩ 취소 · 지우개 · 모두 지우기 · 가이드 ON/OFF · 투명 PNG handwriting 필드 저장 · 필사 카드 손글씨 합성 · 서랍 손글씨 배지) · 입장문 가상 공간 안내 2줄 분리(모바일 360px에서도 딱 2줄) · sw 캐시 v61
   · v6.0.1: 공간 설정 드로어 슬림화(우상단 ⋯ 아래 · 모바일 min(296px, 100vw-20px) / 전역 min(308px, 100vw-20px) · 우측 정렬) · 창가/실내 복귀 안내 토스트 제거 · 타이머 알림 문구 `정해 둔 시간이 되었어요` · sw 캐시 v601
   · v6.0: 토스트 컴팩트(fit-content · max 250px · `내 마음 서랍에 담았어요`) · 진입 시 자동 키보드 포커스 제거 · `다음 문장` → 항상 문장 수집 · AI·가상 공간 안내 문구 통일 · `마음 챙김`→`마음 한 줄`(위로 한 줄 알약 + 서랍에 담기 버튼 분리) · 추천 카드 우하단 `눌러서 담기 ↗` · 안내 문구 14px · 쉐어 테이블 자리 바 겹침 해소 + `내 별칭 · N번 자리` · 필사카드 날짜 옆 별칭 · 서명 `무늬셜 드림` · 팝업 반투명 통일 · 💌 마음 남기기(익명 피드백 · feedback/{date}/{uid})
@@ -47,7 +48,7 @@
 <meta name="theme-color" content="#FAF6F0">
 <link rel="preload" as="image" href="assets/window_W.jpg">
 <link rel="preload" as="image" href="assets/entrance_door.jpg">
-<title>또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.1</title>
+<title>또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.1.1</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600;700&display=swap">
@@ -302,9 +303,31 @@ body.focus-mode .card { background: rgba(250,246,240,0.94); }
 .hand-row .guide-toggle { margin-left: auto; }
 .hand-row-tools .hand-btn { flex: 1 1 0; }
 #panelWrite.is-hand .progress-row { display: none; }
-#panelWrite.is-hand .write-actions { margin-top: 6px; }
+/* v6.1.1 : ✍️ 손글씨 — `✓ 필사 완료` 를 카드 하단에 고정(sticky) · 짧은 화면(폴드·주소창 있는 모바일)에서도 스크롤 없이 항상 보임 */
+#panelWrite.is-hand .write-actions {
+  position: sticky; bottom: 0; z-index: 4;
+  margin: 6px -12px 0;
+  padding: 7px 12px calc(7px + env(safe-area-inset-bottom, 0px));
+  background: #F4EFEA;
+  border-top: 1px solid rgba(141,110,99,.20);
+  box-shadow: 0 -5px 12px rgba(60,42,26,.06);
+}
 #panelWrite.is-hand .write-actions #clearBtn { display: none; }
 #panelWrite.is-hand .write-actions #finishBtn { flex: 1 1 auto; min-height: 44px; font-size: 13px; }
+/* v6.1.1 : 손글씨 쓰는 동안만 카드를 조금 더 높게 — 짧은 화면에서도 캔버스·툴바·완료 버튼이 한 화면에 */
+#card.hand-open { max-height: 84dvh; }
+@media (max-width: 640px) {
+  /* v6.1.1 : 손글씨 모드에서는 카드 헤더를 접어 높이를 확보(← 돌아가기는 write-meta에 이미 있음) · 카드 윗변은 브랜드 배지 아래에 머문다 */
+  #card.hand-open { max-height: min(84dvh, calc(100dvh - 106px)); }
+  #card.hand-open .card-head { display: none; }
+  #panelWrite.is-hand .write-mode-tabs { margin-bottom: 5px; }
+  #panelWrite.is-hand .hand-stage { height: clamp(160px, 22dvh, 232px); }
+  #panelWrite.is-hand .hand-row { margin-top: 4px; }
+  #panelWrite.is-hand .write-actions { margin: 5px -11px 0; padding: 6px 11px calc(6px + env(safe-area-inset-bottom, 0px)); }
+}
+@media (min-width: 1060px) {
+  #panelWrite.is-hand .write-actions { margin: 6px -17px 0; padding: 7px 17px calc(7px + env(safe-area-inset-bottom, 0px)); }
+}
 @media (max-width: 400px) {
   .hand-lab { display: none; }
   .write-mode-tab { font-size: 12px; }
@@ -2365,8 +2388,8 @@ body.kb-open .topbar { justify-content: flex-end; }
 
   <!-- v5.6 안내 배너 (새 버전 첫 접속 시에만 · 닫으면 기억) -->
   <div id="v4Banner" class="v4-banner" hidden role="status">
-    <span class="v4-banner-txt">🌼 또똣모먼트 v6.1 — 이제 손글씨로 따라 쓰고, 내 손글씨가 담긴 필사 카드를 받아 보세요!</span>
-    <button id="v4BannerClose" class="v4-banner-close" type="button" aria-label="v6.1 안내 닫기">✕</button>
+    <span class="v4-banner-txt">🌼 또똣모먼트 v6.1.1 — 이제 손글씨로 따라 쓰고, 내 손글씨가 담긴 필사 카드를 받아 보세요!</span>
+    <button id="v4BannerClose" class="v4-banner-close" type="button" aria-label="v6.1.1 안내 닫기">✕</button>
   </div>
 
   <!-- v5.2 : 첫 입장 직후 ⋯ 버튼 옆 작은 온보딩 말풍선 (누르거나 6.5초 뒤 사라짐) -->
@@ -2536,7 +2559,7 @@ body.kb-open .topbar { justify-content: flex-end; }
           <button class="dd-link" id="drawerFeedbackBtn" type="button">💌 마음 남기기</button>
         </div>
         <button class="dd-link" id="drawerArchiveBtn" type="button">🗄 내 마음 서랍</button>
-        <span class="dd-ver-badge">v6.1</span>
+        <span class="dd-ver-badge">v6.1.1</span>
       </section>
       <!-- v5.9 : '홈 화면에 추가' 안내 옆 설치 전 서랍 내보내기 (브라우저와 홈 화면 앱 저장소 분리 안내) -->
       <div class="dd-pwa">
@@ -2856,9 +2879,9 @@ body.kb-open .topbar { justify-content: flex-end; }
     <button class="seat-chip" type="button" data-seat="6" aria-label="6번 자리" aria-pressed="false">6</button>
   </div>
 
-  <!-- v6.1 : 맨 아래 footer — © 2026 무늬셜. All rights reserved. · v6.1 -->
+  <!-- v6.1.1 : 맨 아래 footer — © 2026 무늬셜. All rights reserved. · v6.1.1 -->
   <footer id="siteFoot" class="site-foot" aria-label="저작권 및 버전">
-    <span class="site-foot-copy">© 2026 무늬셜. All rights reserved. · v6.1</span>
+    <span class="site-foot-copy">© 2026 무늬셜. All rights reserved. · v6.1.1</span>
   </footer>
 
   <!-- v5.9 : 모바일 ↔ 밀어 보세요 힌트 (첫 방문 팝업·투어와 무관하게 따로 1회 표시) -->
@@ -4714,7 +4737,7 @@ window.DDODDOT_FIREBASE_CONFIG = window.DDODDOT_FIREBASE_CONFIG || {
 };
 
 const ROOM = { NAME: 'main', MAX_SEATED: 70, MAX_QUEUE: 10, STALE_MS: 10 * 60 * 1000, HEARTBEAT_MS: 20000, SDK: 'https://www.gstatic.com/firebasejs/10.12.0/' };
-const ROOM_BASE_TITLE = '또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.1';
+const ROOM_BASE_TITLE = '또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.1.1';
 const ROOM_READY_TITLE = '🟢 입장 가능! — 또똣모먼트';
 
 /* v5.5 : 익명 기기 키 — Firebase 익명 UID를 SHA-256 해시해 앞 16자리만 쓴다 (원본 UID·글 내용은 통계에 저장하지 않음) */
@@ -5335,7 +5358,7 @@ const LS_KEYS = {
   heartDay: 'ddoddot_heart_day_v1'
 };
 const SEEN_VERSION_KEY = 'pilssa_seen_version';
-const APP_VERSION = 'v6.1';
+const APP_VERSION = 'v6.1.1';
 const SEAT_KEY = 'ddoddot_seat_v1';
 const WIND_RESET_KEY = 'ddoddot_wind_off_v52';
 const LAMP_HINT_KEY = 'ddoddot_lamp_hint_v58';
@@ -7055,6 +7078,7 @@ function setTab(name) {
   if (name === 'today') renderToday();
   syncDrawerBox();
   const cardEl = $('card'); if (cardEl) cardEl.scrollTop = 0;
+  if (cardEl) cardEl.classList.toggle('hand-open', name === 'write' && state.writeMode === 'hand');
 }
 function gridCols() {
   const w = $('paper').clientWidth || 340;
@@ -7178,6 +7202,7 @@ function setWriteMode(mode, opts) {
   if (tm) tm.hidden = isHand;
   if (hm) hm.hidden = !isHand;
   if (pw) pw.classList.toggle('is-hand', isHand);
+  const cardEl = $('card'); if (cardEl) cardEl.classList.toggle('hand-open', isHand && state.tab === 'write');
   if (isHand) {
     /* 자판 입력 중이었다면 모바일 키보드를 내린다 */
     try { if (document.activeElement && document.activeElement.id === 'typeInput') document.activeElement.blur(); } catch (e) {}
@@ -7272,15 +7297,65 @@ function handDrawGuide() {
     }
   }
 }
+/* v6.1.1 : 손가락(touch)·마우스 속도 감응 필압
+ *   · v = 이동거리(css px) / 경과(ms) — 천천히(≤0.06px/ms) 쓰면 base×1.40 도톰, 빠르게(≥1.15px/ms) 그으면 base×0.36 날렵
+ *   · 직전 점의 w와 EMA(지수이동평균)로 스무딩해 굵기가 튀지 않고 부드럽게 이어짐
+ *   · S펜·애플펜슬(pointerType=pen · pressure>0)은 기존 실제 필압 공식을 유지하고 EMA 스무딩만 결합 */
+const HAND_SPD_SLOW = 1.40, HAND_SPD_FAST = 0.36;
+const HAND_SPD_V0 = 0.06, HAND_SPD_V1 = 1.15;
+const HAND_W_EMA = 0.34;
+const HAND_TAPER_MIN_LEN = 18, HAND_TAPER_MIN_V = 0.55;
+function handSpeedFactor(v) {
+  let x = (v - HAND_SPD_V0) / (HAND_SPD_V1 - HAND_SPD_V0);
+  x = x < 0 ? 0 : (x > 1 ? 1 : x);
+  const s = x * x * (3 - 2 * x); /* 부드러운 S곡선 — 느림/빠름 사이 자연스럽게 */
+  return HAND_SPD_SLOW - (HAND_SPD_SLOW - HAND_SPD_FAST) * s;
+}
+function handPressureFactor(pressure) {
+  return 0.55 + 0.6 * Math.min(1, Math.max(0, pressure));
+}
+function handStartWidth(penBase, pressure, ptype) {
+  if (ptype === 'pen' && pressure > 0) return penBase * handPressureFactor(pressure);
+  return penBase * 1.05;
+}
 function handStrokeWidth(stroke, prev, x, y, t, pressure, ptype) {
   if (stroke.tool === 'eraser') return HAND_ERASER_W;
   const base = stroke.base || HAND_PEN_THIN;
   const dt = Math.max(1, (t || 0) - (prev.t || 0));
   const dx = x - prev.x, dy = y - prev.y;
   const v = Math.sqrt(dx * dx + dy * dy) / dt; /* css px / ms — 빠를수록 가늘게 */
-  let w = base * (1 - 0.42 * Math.min(1, v / 1.15));
-  if (ptype === 'pen' && pressure > 0) w *= (0.55 + 0.6 * Math.min(1, pressure)); /* 스타일러스 필압 */
-  return Math.max(base * 0.46, Math.min(base * 1.32, w));
+  let target, lo, hi;
+  if (ptype === 'pen' && pressure > 0) {
+    /* 스타일러스 실제 필압 — 기존 공식 유지 */
+    target = Math.max(base * 0.46, Math.min(base * 1.32, base * handPressureFactor(pressure)));
+    lo = base * 0.46; hi = base * 1.32;
+  } else {
+    /* 손가락·마우스 — 속도 기반 굵기(천천히 = 도톰 / 빠르게 = 날렵) */
+    target = base * handSpeedFactor(v);
+    lo = base * 0.34; hi = base * 1.42;
+  }
+  const prevW = (prev && prev.w > 0) ? prev.w : target;
+  const w = prevW + (target - prevW) * HAND_W_EMA; /* 직전 점의 w와 EMA 스무딩 */
+  return Math.max(lo, Math.min(hi, w));
+}
+/* v6.1.1 : 획이 빠른 움직임으로 끝났을 때 마지막 1~2점을 자연스럽게 가늘게(테이퍼)
+ *   · 짧은 점 찍기(자음 점·마침표 등 · 총 길이 18px 미만)와 지우개, S펜 실제 필압 획은 둥글게 그대로 */
+function handTaperStroke(stroke) {
+  if (!stroke || stroke.tool === 'eraser') return;
+  if (stroke.ptype === 'pen') return;
+  const pts = stroke.pts;
+  if (!pts || pts.length < 2) return;
+  if ((stroke.len || 0) < HAND_TAPER_MIN_LEN) return;
+  const n = pts.length;
+  const a = pts[n - 2], b = pts[n - 1];
+  const dt = Math.max(1, (b.t || 0) - (a.t || 0));
+  const dx = b.x - a.x, dy = b.y - a.y;
+  const lastV = Math.sqrt(dx * dx + dy * dy) / dt;
+  if (lastV < HAND_TAPER_MIN_V) return;
+  const base = stroke.base || HAND_PEN_THIN;
+  if (n >= 3) pts[n - 2].w = Math.max(base * 0.24, pts[n - 2].w * 0.74);
+  pts[n - 1].w = Math.max(base * 0.14, pts[n - 1].w * 0.42);
+  stroke.tapered = true;
 }
 function handDrawStroke(ctx, s) {
   const pts = s.pts;
@@ -7346,7 +7421,8 @@ function handPointerDown(e) {
   const base = tool === 'eraser' ? HAND_ERASER_W : (hand.pen === 'bold' ? HAND_PEN_BOLD : HAND_PEN_THIN);
   const p = handPos(e);
   const t = (typeof e.timeStamp === 'number' && e.timeStamp > 0) ? e.timeStamp : performance.now();
-  const stroke = { tool: tool, base: base, pts: [{ x: p.x, y: p.y, w: tool === 'eraser' ? HAND_ERASER_W : base, t: t }] };
+  const w0 = tool === 'eraser' ? HAND_ERASER_W : handStartWidth(base, e.pressure || 0, e.pointerType);
+  const stroke = { tool: tool, base: base, ptype: e.pointerType || 'mouse', len: 0, tapered: false, pts: [{ x: p.x, y: p.y, w: w0, t: t }] };
   hand.cur = stroke;
   hand.strokes.push(stroke);
   handScheduleInk();
@@ -7367,12 +7443,32 @@ function handPointerMove(e) {
     if (dx * dx + dy * dy < 0.09) continue;
     const t = (typeof ev.timeStamp === 'number' && ev.timeStamp > 0) ? ev.timeStamp : performance.now();
     const w = handStrokeWidth(hand.cur, prev, x, y, t, ev.pressure || e.pressure || 0, e.pointerType);
+    hand.cur.len = (hand.cur.len || 0) + Math.sqrt(dx * dx + dy * dy);
     pts.push({ x: x, y: y, w: w, t: t });
   }
   handScheduleInk();
 }
 function handPointerUp(e) {
   if (hand.pointerId !== e.pointerId) return;
+  const stroke = hand.cur;
+  if (stroke) {
+    /* 손을 떼며 마지막으로 이동한 점(pointerup 좌표)이 있으면 반영한 뒤 테이퍼 판단 */
+    try {
+      const r = $('handCanvas').getBoundingClientRect();
+      const pts = stroke.pts, prev = pts[pts.length - 1];
+      const x = e.clientX - r.left, y = e.clientY - r.top;
+      if (e.type === 'pointerup' && isFinite(x) && isFinite(y) && x >= -2 && y >= -2 && x <= hand.cssW + 2 && y <= hand.cssH + 2) {
+        const dx = x - prev.x, dy = y - prev.y, d2 = dx * dx + dy * dy;
+        if (d2 > 0.64 && d2 < 14400) {
+          const t = (typeof e.timeStamp === 'number' && e.timeStamp > 0) ? e.timeStamp : performance.now();
+          const w = handStrokeWidth(stroke, prev, x, y, t, e.pressure || 0, e.pointerType || stroke.ptype);
+          stroke.len = (stroke.len || 0) + Math.sqrt(d2);
+          pts.push({ x: x, y: y, w: w, t: t });
+        }
+      }
+    } catch (err) {}
+    handTaperStroke(stroke);
+  }
   const cv = $('handCanvas');
   try { cv.releasePointerCapture(e.pointerId); } catch (err) {}
   hand.pointerId = null; hand.cur = null;
@@ -7471,7 +7567,9 @@ function handState() {
     canvas: cr ? { w: Math.round(cr.width), h: Math.round(cr.height), l: Math.round(cr.left), r: Math.round(cr.right), t: Math.round(cr.top), b: Math.round(cr.bottom) } : null,
     stageInViewport: !!(sr && cr && cr.top >= 0 && cr.bottom <= window.innerHeight),
     card: cwr ? { t: Math.round(cwr.top), b: Math.round(cwr.bottom), h: Math.round(cwr.height), scrollH: card.scrollHeight, clientH: card.clientHeight, scrollTop: card.scrollTop } : null,
-    finishInViewport: !!(rects.finishBtn && rects.finishBtn.visible && rects.finishBtn.b <= window.innerHeight),
+    finishInViewport: !!(rects.finishBtn && rects.finishBtn.visible && rects.finishBtn.t >= 0 && rects.finishBtn.b <= window.innerHeight),
+    finishInCard: !!(rects.finishBtn && rects.finishBtn.visible && cwr && rects.finishBtn.t >= Math.round(cwr.top) && rects.finishBtn.b <= Math.round(cwr.bottom)),
+    handOpen: !!(card && card.classList.contains('hand-open')),
     rects: rects
   };
 }
@@ -9190,7 +9288,7 @@ window.PilssaDebug = {
   handLastStroke: function () {
     const s = hand.strokes[hand.strokes.length - 1];
     if (!s) return null;
-    return { tool: s.tool, base: s.base, n: s.pts.length, ws: s.pts.map(function (p) { return Math.round(p.w * 100) / 100; }) };
+    return { tool: s.tool, base: s.base, ptype: s.ptype || null, n: s.pts.length, len: Math.round((s.len || 0) * 10) / 10, tapered: !!s.tapered, ws: s.pts.map(function (p) { return Math.round(p.w * 100) / 100; }) };
   },
   archiveInfo: function () {
     return state.archive.map(function (e) { return { id: e.id, text: e.text, kind: e.kind, hand: !!e.handwriting, hwLen: e.handwriting ? String(e.handwriting).length : 0, thumbLen: (e.thumb || '').length }; });

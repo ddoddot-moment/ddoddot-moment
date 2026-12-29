@@ -1,8 +1,8 @@
-# 또똣모먼트 (DDODDOT MOMENT) v6.1
+# 또똣모먼트 (DDODDOT MOMENT) v6.1.1
 
 또똣 = 제주어로 ‘따뜻함’ · 따로 또 같이, 온라인 필사관
 
-고요한 제주 창가의 온라인 필사관 v6.1 — 실사 사진풍 파노라마 창가 원화로 단장한 `index.html` + `assets/` 구성으로, GitHub Pages에서 바로 열립니다.
+고요한 제주 창가의 온라인 필사관 v6.1.1 — 실사 사진풍 파노라마 창가 원화로 단장한 `index.html` + `assets/` 구성으로, GitHub Pages에서 바로 열립니다.
 개인 테스트용 · 검색엔진 노출 방지 설정됨 (`noindex, nofollow` 메타 태그 + `robots.txt` Disallow).
 
 ## 구성
@@ -22,6 +22,14 @@
 - `assets/outdoor_willow.jpg` + `assets/outdoor_willow.mp4`, `assets/outdoor_canola.jpg` + `assets/outdoor_canola.mp4` — 야외 필사 자리 2곳 (**v5.6: 버들가지·유채꽃과 풀잎이 바람에 살랑이는 4.417초 무음 루프 영상** · `오름 정상`은 v5.1에서 제거, `숲속 전망(window_F)`은 v5.2에서 제거)
 - `assets/pilssa-piano-jeju.mp3` — 배경음악 1 `따뜻한 펠트 피아노` (HTML5 `<audio loop>`, 무한 반복 · 기본값)
 - `assets/pilssa-meditation-pure.mp3` — 배경음악 2 `순수 치유 명상` (2분 54초 · 새소리/자연음 없는 순수 치유 명상 · `<audio loop preload="none">`)
+
+## v6.1.1 변경 사항 (✍️ 손글씨 모바일 사용성 패치 — 완료 버튼 하단 고정 · 손가락 필압 강화)
+
+- **`✓ 필사 완료` 하단 고정(sticky)**: `#panelWrite.is-hand .write-actions`를 `position: sticky; bottom: 0`으로 카드 하단에 고정했습니다. 카드 배경과 같은 불투명 `#F4EFEA` · 얇은 상단 구분선(`1px rgba(141,110,99,.20)`) · `env(safe-area-inset-bottom)` 여백 포함 · 카드 좌우 끝까지 이어지는 하단 바. Z폴드8처럼 주소창·상태바로 화면이 짧은 기기(≈420×540 CSS)에서도 손글씨 탭 진입 직후 **스크롤 없이** `✓ 필사 완료`가 완전히 보입니다.
+- **손글씨 모드 카드 높이·여백 정리**: 손글씨 쓰는 동안만 `#card.hand-open`(모바일 ≤640px `max-height: min(84dvh, calc(100dvh - 106px))`)으로 카드를 조금 더 높이고, 모바일 손글씨 모드에서는 카드 헤더(`← 다시 고르기 / 내 마음 서랍 / ▾`)를 접어 높이를 확보합니다(`← 돌아가기`는 `write-meta`에 유지 · 자판 탭에서는 헤더 그대로). 모바일 캔버스 높이 `clamp(160px, 22dvh, 232px)` · 탭·툴바 상하 여백 소폭 축소 — 390×844 · 360×780 · 540×720 · 680×840 · 420×540 모두 캔버스·펜 굵기·도구 줄·완료 버튼이 한 화면에 들어옵니다.
+- **손가락(touch)·마우스 속도 감응 필압 강화**: `v = 이동거리(css px) / 경과(ms)` 기준으로 천천히(≤0.06px/ms) 쓰면 **base × 1.40** 도톰, 빠르게(≥1.15px/ms) 그으면 **base × 0.36** 날렵하게 — 기존(최대 42% 축소)보다 폭이 훨씬 뚜렷합니다. 직전 점의 `w`와 EMA(지수이동평균, α=0.34)로 굵기가 튀지 않고 부드럽게 이어지며, 획이 빠른 움직임(≥0.55px/ms)으로 끝나면 `pointerup`에서 마지막 1~2점을 테이퍼 처리합니다. 짧은 점 찍기(총 길이 18px 미만 · 탭)는 둥글게 그대로 유지.
+- **S펜 등 스타일러스 유지**: `pointerType === 'pen'`이고 `pressure > 0`이면 기존 실제 필압 공식(`base × (0.55 + 0.6 × pressure)`, 0.46~1.32배)을 그대로 쓰고 EMA 스무딩만 결합합니다. 지우개 · 가이드 ON/OFF · 가는/보통 펜 · ↩ 취소 · 모두 지우기 · 투명 PNG 추출 · 필사 카드 손글씨 합성은 그대로입니다.
+- **버전·캐시**: `<title>` · footer `© 2026 무늬셜. All rights reserved. · v6.1.1` · 설정 드로어 배지 `v6.1.1` · `APP_VERSION` · `ROOM_BASE_TITLE` · 안내 배너 · `sw.js` 캐시 키 `ddoddot-moment-v611`.
 
 ## v6.1 변경 사항 (✍️ 손글씨 필사 + 입장문 2줄 안내)
 
