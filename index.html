@@ -10,8 +10,9 @@
 
 <!--
   ============================================================
-  또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.0.1
+  또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.1
   "설정은 숨기고, 오직 머뭄만!" — 실사 사진풍 파노라마 제주 창가
+  · v6.1: ✍️ 손글씨 필사(⌨ 자판 / ✍️ 손글씨 전환 탭 · 한지 노트 canvas · 옅은 회갈색 가이드 문장 · 속도/필압 감응 quadraticCurveTo 펜 · 가는/보통 펜 · ↩ 취소 · 지우개 · 모두 지우기 · 가이드 ON/OFF · 투명 PNG handwriting 필드 저장 · 필사 카드 손글씨 합성 · 서랍 손글씨 배지) · 입장문 가상 공간 안내 2줄 분리(모바일 360px에서도 딱 2줄) · sw 캐시 v61
   · v6.0.1: 공간 설정 드로어 슬림화(우상단 ⋯ 아래 · 모바일 min(296px, 100vw-20px) / 전역 min(308px, 100vw-20px) · 우측 정렬) · 창가/실내 복귀 안내 토스트 제거 · 타이머 알림 문구 `정해 둔 시간이 되었어요` · sw 캐시 v601
   · v6.0: 토스트 컴팩트(fit-content · max 250px · `내 마음 서랍에 담았어요`) · 진입 시 자동 키보드 포커스 제거 · `다음 문장` → 항상 문장 수집 · AI·가상 공간 안내 문구 통일 · `마음 챙김`→`마음 한 줄`(위로 한 줄 알약 + 서랍에 담기 버튼 분리) · 추천 카드 우하단 `눌러서 담기 ↗` · 안내 문구 14px · 쉐어 테이블 자리 바 겹침 해소 + `내 별칭 · N번 자리` · 필사카드 날짜 옆 별칭 · 서명 `무늬셜 드림` · 팝업 반투명 통일 · 💌 마음 남기기(익명 피드백 · feedback/{date}/{uid})
   · v5.9: 시안 3 — 📖 문장 수집 안에 오늘의 문장 + 공감 하트(tapHeart) + 이 문장 따라 쓰기 통합 · 1단계 칩 순서 문장 수집 → 마음 챙김 → 멍 때리기 · Z폴드8 실기기 버그 4건(키보드 kb-open 시 좌상단 브랜드 카드 숨김 · 필사 카드 모달 85dvh·버튼 상시 노출 · 하단 중복 .ver-badge 삭제 · 모바일·폴드 폭 브랜드 카드 소개 줄 숨김) · 초안 자동 저장 + 덮어쓰기 확인 · 첫 방문 투어 3단계(다음/설명 끄기) · 모바일 ↔ 밀어 보세요 힌트 1회 + 배경 미세 넛지 · 공간 설정 설치 전 서랍 내보내기 · ▾/← 다시 고르기 44px 터치 영역
@@ -46,7 +47,7 @@
 <meta name="theme-color" content="#FAF6F0">
 <link rel="preload" as="image" href="assets/window_W.jpg">
 <link rel="preload" as="image" href="assets/entrance_door.jpg">
-<title>또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.0.1</title>
+<title>또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.1</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600;700&display=swap">
@@ -269,6 +270,47 @@ body.focus-mode .card { background: rgba(250,246,240,0.94); }
 .cnt { font-size: 10.5px; color: #8a7666; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .write-actions { display: flex; justify-content: space-between; gap: 6px; margin-top: 8px; }
 
+/* ============================================================
+ * v6.1 : ⌨ 자판 / ✍️ 손글씨 전환 · 한지 노트 캔버스 · 컴팩트 손글씨 툴바 (터치 44px)
+ * ============================================================ */
+.write-mode-tabs { display: flex; gap: 5px; margin: 0 0 7px; }
+.write-mode-tab { flex: 1 1 0; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: 5px; padding: 0 8px;
+  border-radius: 13px; border: 1px solid rgba(141,110,99,.28); background: rgba(255,253,249,.74); color: #6b5a4d;
+  font: 600 12.5px var(--sans); cursor: pointer; white-space: nowrap; transition: background .2s, color .2s, border-color .2s, box-shadow .2s; }
+.write-mode-tab:hover { background: #fffdf9; }
+.write-mode-tab.active { background: linear-gradient(135deg, #6f8f6a, #4F6F52); color: #fbf8f1; border-color: transparent; box-shadow: 0 4px 12px rgba(79,111,82,.28); font-weight: 700; }
+.hand-wrap { position: relative; }
+.hand-stage { position: relative; width: 100%; height: clamp(170px, 23dvh, 232px); border-radius: 13px; overflow: hidden;
+  border: 1px solid rgba(141,110,99,.28); box-shadow: inset 0 1px 7px rgba(120,90,60,.10), 0 2px 8px rgba(90,60,30,.07); background: #fbf5e7; }
+.hand-canvas { position: absolute; left: 0; top: 0; width: 100%; height: 100%; display: block; }
+#handCanvas { touch-action: none; cursor: crosshair; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+#handGuideCanvas { pointer-events: none; }
+.hand-row { display: flex; align-items: center; gap: 5px; margin-top: 6px; }
+.hand-lab { font: 700 11px var(--sans); color: #7f6c5c; white-space: nowrap; margin-right: 1px; }
+.hand-group { display: inline-flex; border-radius: 999px; overflow: hidden; border: 1px solid rgba(141,110,99,.3); background: rgba(255,253,249,.82); }
+.hand-btn { min-height: 44px; min-width: 44px; padding: 0 12px; border-radius: 999px; border: 1px solid rgba(141,110,99,.3);
+  background: rgba(255,253,249,.82); color: #5c4a3e; font: 700 12px var(--sans); cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center; gap: 4px; white-space: nowrap; transition: background .18s, color .18s, border-color .18s; }
+.hand-btn:hover { background: #fffdf9; }
+.hand-btn:active { transform: scale(.97); }
+.hand-btn.on { background: linear-gradient(135deg, #e8c9a2, #d9ae7d); color: #4c331a; border-color: #cfa172; }
+.hand-btn:disabled { opacity: .42; cursor: default; }
+.hand-btn.eraser.on { background: linear-gradient(135deg, #f0c3b2, #e3a994); color: #5b2e1c; border-color: #dd9a80; }
+.hand-group .hand-btn { border: 0; border-radius: 0; padding: 0 13px; background: transparent; }
+.hand-group .hand-btn + .hand-btn { border-left: 1px solid rgba(141,110,99,.22); }
+.hand-group .hand-btn.on { background: linear-gradient(135deg, #e8c9a2, #d9ae7d); }
+.hand-row .guide-toggle { margin-left: auto; }
+.hand-row-tools .hand-btn { flex: 1 1 0; }
+#panelWrite.is-hand .progress-row { display: none; }
+#panelWrite.is-hand .write-actions { margin-top: 6px; }
+#panelWrite.is-hand .write-actions #clearBtn { display: none; }
+#panelWrite.is-hand .write-actions #finishBtn { flex: 1 1 auto; min-height: 44px; font-size: 13px; }
+@media (max-width: 400px) {
+  .hand-lab { display: none; }
+  .write-mode-tab { font-size: 12px; }
+  .hand-btn { font-size: 11.5px; padding: 0 10px; }
+}
+
 .done-head h2 { margin: 0; font-family: var(--serif); font-size: 18px; color: var(--wood-d); }
 .done-reward { margin: 2px 0 8px; font-size: 11.5px; color: #566a50; line-height: 1.4; }
 .done-body { display: flex; gap: 11px; align-items: flex-start; }
@@ -361,6 +403,7 @@ body.focus-mode .card { background: rgba(250,246,240,0.94); }
 .arch-meta { display: flex; flex-wrap: wrap; gap: 3px 6px; font-size: 10px; color: #8a7666; margin-bottom: 3px; align-items: center; }
 .arch-tag { background: rgba(129,199,132,0.2); color: #446747; padding: 1px 6px; border-radius: 999px; font-weight: 600; }
 .arch-tag.warm { background: rgba(242,160,61,0.17); color: #8a5a22; }
+.arch-tag.hand { background: rgba(193,141,96,0.18); color: #6f4524; } /* v6.1 : 손글씨 필사 배지 */
 .arch-text { margin: 0 0 3px; font-family: var(--serif); font-size: 14px; font-weight: 600; line-height: 1.45; color: #42342a; word-break: keep-all; overflow-wrap: anywhere; }
 .arch-src { font-size: 10px; color: #93806f; margin-bottom: 5px; }
 .arch-actions { display: flex; gap: 5px; flex-wrap: wrap; }
@@ -1857,8 +1900,12 @@ body.kb-open .reco-pill.reco-square { font-size: 12px; padding: 2px; flex-basis:
   font: 700 12.5px var(--sans); color: #3d5340; letter-spacing: -.01em;
 }
 .dd-gate-live-dot { width: 7px; height: 7px; border-radius: 50%; background: #7ec37f; box-shadow: 0 0 0 3px rgba(126,195,127,.2); animation: pulse 2.8s infinite; }
-.dd-gate-ai { margin: 10px 0 0; font-size: 11px; line-height: 1.5; color: #8a7768; word-break: keep-all; letter-spacing: -.005em; }
+/* v6.1 : 입장문 맨 아랫줄 가상 공간 안내 — 두 문장을 <br>로 2줄 고정 · 360px에서도 `만들었어요.`가 낱말 단위로 안 쪼개지게 폭에 맞춘 크기 */
+.dd-gate-ai { margin: 10px 0 0; font-size: 10.5px; line-height: 1.55; color: #8a7768; word-break: keep-all; letter-spacing: -.02em; }
+.dd-gate-ai .dd-ai-line { display: inline-block; white-space: nowrap; }
 .letter-ai { margin: 0 0 12px; font-size: 11.5px; line-height: 1.5; color: #8a7768; word-break: keep-all; }
+.letter-ai .dd-ai-line { display: inline-block; white-space: nowrap; }
+@media (max-width: 340px) { .dd-gate-ai { font-size: 9.5px; letter-spacing: -.025em; } }
 
 /* 10) 첫 방문 팝업 + 무음 자동 가이드 투어 */
 .tour-ask { position: fixed; inset: 0; z-index: 70; display: flex; align-items: center; justify-content: center; padding: 18px; background: rgba(30,22,14,.5); backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px); }
@@ -2151,6 +2198,7 @@ body.kb-open .topbar { justify-content: flex-end; }
 
 /* ============================================================
  * v6.0.1 — 공간 설정 드로어 슬림화(우상단 ⋯ 아래 · 모바일 296px / 전역 308px) 내부 정돈
+ * v6.1 — ✍️ 손글씨 필사(한지 캔버스·가이드·필압/속도 펜·툴바·투명 PNG 추출·필사 카드 합성) · 입장문 가상 공간 안내 2줄 고정
  * ============================================================ */
 /* 슬림 폭에서 `배경음악` 2택 라디오가 두 줄로 꺾이지 않게 1열로 쌓는다 (따뜻한 펠트 피아노 / 순수 치유 명상) */
 .dd-bgm-opts { grid-template-columns: 1fr; }
@@ -2211,7 +2259,7 @@ body.kb-open .topbar { justify-content: flex-end; }
       </div>
       <!-- v5.8 : 입장문 앞 실시간 인원(읽기 전용 presence) + 가상 공간·AI 제작 안내 -->
       <p class="dd-gate-live" id="ddGateLive" aria-live="polite"><i class="dd-gate-live-dot" aria-hidden="true"></i><span id="ddGateLiveText">최대 70명 동시 입장 · 지금 인원 확인 중…</span></p>
-      <p class="dd-gate-ai">제주를 모티브로 만든 가상의 공간이에요. 풍경 영상·이미지와 배경음악은 AI로 만들었어요.</p>
+      <p class="dd-gate-ai"><span class="dd-ai-line">제주를 모티브로 만든 가상의 공간이에요.</span><br><span class="dd-ai-line">풍경 영상·이미지와 배경음악은 AI로 만들었어요.</span></p>
     </div>
   </div>
   <div class="dd-gate-flash" aria-hidden="true"></div>
@@ -2317,8 +2365,8 @@ body.kb-open .topbar { justify-content: flex-end; }
 
   <!-- v5.6 안내 배너 (새 버전 첫 접속 시에만 · 닫으면 기억) -->
   <div id="v4Banner" class="v4-banner" hidden role="status">
-    <span class="v4-banner-txt">🌼 또똣모먼트 v6.0.1 — 공간 설정이 슬림해지고, 타이머 알림 문구가 더 편안해졌어요!</span>
-    <button id="v4BannerClose" class="v4-banner-close" type="button" aria-label="v6.0.1 안내 닫기">✕</button>
+    <span class="v4-banner-txt">🌼 또똣모먼트 v6.1 — 이제 손글씨로 따라 쓰고, 내 손글씨가 담긴 필사 카드를 받아 보세요!</span>
+    <button id="v4BannerClose" class="v4-banner-close" type="button" aria-label="v6.1 안내 닫기">✕</button>
   </div>
 
   <!-- v5.2 : 첫 입장 직후 ⋯ 버튼 옆 작은 온보딩 말풍선 (누르거나 6.5초 뒤 사라짐) -->
@@ -2488,7 +2536,7 @@ body.kb-open .topbar { justify-content: flex-end; }
           <button class="dd-link" id="drawerFeedbackBtn" type="button">💌 마음 남기기</button>
         </div>
         <button class="dd-link" id="drawerArchiveBtn" type="button">🗄 내 마음 서랍</button>
-        <span class="dd-ver-badge">v6.0.1</span>
+        <span class="dd-ver-badge">v6.1</span>
       </section>
       <!-- v5.9 : '홈 화면에 추가' 안내 옆 설치 전 서랍 내보내기 (브라우저와 홈 화면 앱 저장소 분리 안내) -->
       <div class="dd-pwa">
@@ -2603,13 +2651,42 @@ body.kb-open .topbar { justify-content: flex-end; }
           <span id="writeLabel" class="write-label"></span>
           <span class="write-tip">서두르지 않아도 돼요</span>
         </div>
-        <div class="paper" id="paper">
-          <div class="guide-grid" id="guideGrid" aria-hidden="true"></div>
-          <textarea id="typeInput" class="type-input" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="필사 입력"></textarea>
+        <!-- v6.1 : ⌨ 자판 / ✍️ 손글씨 전환 탭 -->
+        <div class="write-mode-tabs" role="tablist" aria-label="필사 방식 선택">
+          <button class="write-mode-tab active" id="modeTypeTab" type="button" role="tab" aria-selected="true">⌨ 자판</button>
+          <button class="write-mode-tab" id="modeHandTab" type="button" role="tab" aria-selected="false">✍️ 손글씨</button>
         </div>
-        <div class="progress-row">
-          <div class="progress"><i id="progressFill"></i></div>
-          <span id="progressText" class="cnt">0 / 0 글자</span>
+        <div id="typeMode">
+          <div class="paper" id="paper">
+            <div class="guide-grid" id="guideGrid" aria-hidden="true"></div>
+            <textarea id="typeInput" class="type-input" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="필사 입력"></textarea>
+          </div>
+          <div class="progress-row">
+            <div class="progress"><i id="progressFill"></i></div>
+            <span id="progressText" class="cnt">0 / 0 글자</span>
+          </div>
+        </div>
+        <!-- v6.1 : ✍️ 손글씨 필사 — 한지 노트 캔버스(가이드 문장 위를 손가락·스타일러스 펜으로 따라 쓰기) · 기기 내 100% 처리 -->
+        <div id="handMode" hidden>
+          <div class="hand-wrap">
+            <div class="hand-stage" id="handStage">
+              <canvas id="handGuideCanvas" class="hand-canvas" aria-hidden="true"></canvas>
+              <canvas id="handCanvas" class="hand-canvas" role="img" aria-label="손글씨 필사 캔버스 — 가이드 문장 위를 따라 써 보세요"></canvas>
+            </div>
+          </div>
+          <div class="hand-row hand-row-pen">
+            <span class="hand-lab">펜 굵기</span>
+            <div class="hand-group" role="group" aria-label="펜 굵기">
+              <button class="hand-btn on" id="penThin" type="button" aria-pressed="true">가는 펜</button>
+              <button class="hand-btn" id="penBold" type="button" aria-pressed="false">보통 펜</button>
+            </div>
+            <button class="hand-btn guide-toggle on" id="guideToggle" type="button" aria-pressed="true">가이드 ON</button>
+          </div>
+          <div class="hand-row hand-row-tools" role="toolbar" aria-label="손글씨 도구">
+            <button class="hand-btn" id="handUndo" type="button" disabled>↩ 취소</button>
+            <button class="hand-btn eraser" id="handEraser" type="button" aria-pressed="false">지우개</button>
+            <button class="hand-btn" id="handClearAll" type="button">모두 지우기</button>
+          </div>
         </div>
         <div class="write-actions">
           <button class="btn ghost" id="clearBtn" type="button">↺ 다시 쓰기</button>
@@ -2713,7 +2790,7 @@ body.kb-open .topbar { justify-content: flex-end; }
       <div class="letter-body">
         <p class="letter-line season" id="letterSeason"></p>
         <!-- v6.0 : 가상 공간 · AI 제작 안내 1줄 (전 화면 통일 문구) -->
-        <p class="letter-ai">제주를 모티브로 만든 가상의 공간이에요. 풍경 영상·이미지와 배경음악은 AI로 만들었어요.</p>
+        <p class="letter-ai"><span class="dd-ai-line">제주를 모티브로 만든 가상의 공간이에요.</span><br><span class="dd-ai-line">풍경 영상·이미지와 배경음악은 AI로 만들었어요.</span></p>
         <p class="letter-sign">— 무늬셜 드림</p>
       </div>
     </section>
@@ -2779,9 +2856,9 @@ body.kb-open .topbar { justify-content: flex-end; }
     <button class="seat-chip" type="button" data-seat="6" aria-label="6번 자리" aria-pressed="false">6</button>
   </div>
 
-  <!-- v6.0.1 : 맨 아래 footer — © 2026 무늬셜. All rights reserved. · v6.0.1 -->
+  <!-- v6.1 : 맨 아래 footer — © 2026 무늬셜. All rights reserved. · v6.1 -->
   <footer id="siteFoot" class="site-foot" aria-label="저작권 및 버전">
-    <span class="site-foot-copy">© 2026 무늬셜. All rights reserved. · v6.0.1</span>
+    <span class="site-foot-copy">© 2026 무늬셜. All rights reserved. · v6.1</span>
   </footer>
 
   <!-- v5.9 : 모바일 ↔ 밀어 보세요 힌트 (첫 방문 팝업·투어와 무관하게 따로 1회 표시) -->
@@ -3744,7 +3821,7 @@ function ensureCardFonts(sampleText) {
   });
 }
 
-function renderPilssaCard(entry) {
+function renderPilssaCard(entry, hwImg) {
   const W = 1080, H = 1080;  const cv = document.createElement('canvas');
   cv.width = W; cv.height = H;
   const ctx = cv.getContext('2d');
@@ -3766,7 +3843,8 @@ function renderPilssaCard(entry) {
   ctx.lineWidth = 1.2;
   ctx.beginPath(); ctx.moveTo(112, 178); ctx.lineTo(W - 112, 178); ctx.stroke();
 
-  /* 4) 본문 — 필사한 문장 (넉넉한 여백 · 큰 Noto Serif KR 명조, 가운데 정렬) */
+  /* 4) 본문 — 필사한 문장 (넉넉한 여백 · 큰 Noto Serif KR 명조, 가운데 정렬)
+   *   v6.1 : entry.handwriting(손글씨 투명 PNG)이 준비돼 있으면 인쇄 폰트 대신 사용자의 실제 손글씨 이미지를 본문 영역에 크게 담는다 */
   const text = String(entry.text || '').trim();
   const len = Array.from(text).length;
   let fontSize = 68;
@@ -3776,28 +3854,45 @@ function renderPilssaCard(entry) {
   if (len > 86) fontSize = 41;
   const maxW = 800;
   const hasSrc = !!(entry.src && String(entry.src).trim());
-  ctx.font = `600 ${fontSize}px ${CARD_FONT_SERIF}`;
-  ctx.textAlign = 'center';
-  let lines = wrapKoreanText(ctx, text, maxW);
-  while (lines.length > 7 && fontSize > 34) {
-    fontSize -= 4; ctx.font = `600 ${fontSize}px ${CARD_FONT_SERIF}`;
-    lines = wrapKoreanText(ctx, text, maxW);
-  }
-  const lh = Math.round(fontSize * 1.62);
+  const hasHw = !!(hwImg && (hwImg.naturalWidth || hwImg.width) > 0 && (hwImg.naturalHeight || hwImg.height) > 0);
   /* v6.0 : 상하 여백 균형 — 상단 타이틀(126) ↔ 하단 날짜·별칭 한 줄(984) */
   const bodyTop = 232, bodyBottom = hasSrc ? 792 : 846;
-  const blockH = (lines.length - 1) * lh + fontSize;
-  const centerY = (bodyTop + bodyBottom) / 2;
-  const firstY = centerY - blockH / 2 + fontSize * 0.86;
-  ctx.fillStyle = '#4A3531';
-  lines.forEach((ln, i) => ctx.fillText(ln, W / 2, firstY + i * lh));
-  const lastY = firstY + (lines.length - 1) * lh;
+  let lh = 0, lastY = 0;
+  if (hasHw) {
+    const hwW = hwImg.naturalWidth || hwImg.width, hwH = hwImg.naturalHeight || hwImg.height;
+    const boxW = 800, boxH = bodyBottom - bodyTop - 4;
+    const sc = Math.min(boxW / hwW, boxH / hwH, 1.9);
+    const dw = Math.max(1, hwW * sc), dh = Math.max(1, hwH * sc);
+    const dx = (W - dw) / 2, dy = bodyTop + (boxH - dh) / 2;
+    ctx.save();
+    ctx.imageSmoothingEnabled = true;
+    if ('imageSmoothingQuality' in ctx) ctx.imageSmoothingQuality = 'high';
+    ctx.drawImage(hwImg, dx, dy, dw, dh);
+    ctx.restore();
+    lastY = dy + dh;
+  } else {
+    ctx.font = `600 ${fontSize}px ${CARD_FONT_SERIF}`;
+    ctx.textAlign = 'center';
+    let lines = wrapKoreanText(ctx, text, maxW);
+    while (lines.length > 7 && fontSize > 34) {
+      fontSize -= 4; ctx.font = `600 ${fontSize}px ${CARD_FONT_SERIF}`;
+      lines = wrapKoreanText(ctx, text, maxW);
+    }
+    lh = Math.round(fontSize * 1.62);
+    const blockH = (lines.length - 1) * lh + fontSize;
+    const centerY = (bodyTop + bodyBottom) / 2;
+    const firstY = centerY - blockH / 2 + fontSize * 0.86;
+    ctx.fillStyle = '#4A3531';
+    lines.forEach((ln, i) => ctx.fillText(ln, W / 2, firstY + i * lh));
+    lastY = firstY + (lines.length - 1) * lh;
+  }
 
   /* 5) 출처 — 있을 때만 */
   if (hasSrc) {
     ctx.font = `500 27px ${CARD_FONT_SERIF}`;
     ctx.fillStyle = '#7B625D';
-    const srcY = Math.min(846, lastY + lh * 0.62 + 34);
+    ctx.textAlign = 'center';
+    const srcY = hasHw ? 846 : Math.min(846, lastY + lh * 0.62 + 34);
     ctx.fillText('— ' + String(entry.src).trim(), W / 2, srcY);
   }
 
@@ -4619,7 +4714,7 @@ window.DDODDOT_FIREBASE_CONFIG = window.DDODDOT_FIREBASE_CONFIG || {
 };
 
 const ROOM = { NAME: 'main', MAX_SEATED: 70, MAX_QUEUE: 10, STALE_MS: 10 * 60 * 1000, HEARTBEAT_MS: 20000, SDK: 'https://www.gstatic.com/firebasejs/10.12.0/' };
-const ROOM_BASE_TITLE = '또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.0.1';
+const ROOM_BASE_TITLE = '또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.1';
 const ROOM_READY_TITLE = '🟢 입장 가능! — 또똣모먼트';
 
 /* v5.5 : 익명 기기 키 — Firebase 익명 UID를 SHA-256 해시해 앞 16자리만 쓴다 (원본 UID·글 내용은 통계에 저장하지 않음) */
@@ -5240,7 +5335,7 @@ const LS_KEYS = {
   heartDay: 'ddoddot_heart_day_v1'
 };
 const SEEN_VERSION_KEY = 'pilssa_seen_version';
-const APP_VERSION = 'v6.0.1';
+const APP_VERSION = 'v6.1';
 const SEAT_KEY = 'ddoddot_seat_v1';
 const WIND_RESET_KEY = 'ddoddot_wind_off_v52';
 const LAMP_HINT_KEY = 'ddoddot_lamp_hint_v58';
@@ -5456,6 +5551,7 @@ const state = {
   sentIdx: 0, manualPaged: false,
   tab: 'today', prevTab: 'today',
   target: '', targetSrc: '', targetKind: 'today', targetDirect: false, typedNow: '',
+  writeMode: 'type', /* v6.1 : ⌨ 자판 / ✍️ 손글씨 — 같은 방문 중 고른 방식을 다음 따라 쓰기에도 이어서 */
   customDraft: '',
   completing: false, pendingComplete: null,
   lastDone: null, saveCanvas: null, previewUrl: '',
@@ -5678,10 +5774,31 @@ function saveRewards() { store.set(LS_KEYS.rewards, state.rewards); }
 function saveStay() {
   store.set(LS_KEYS.stay, { date: state.stay.date, todaySec: state.stay.todaySec, totalSec: state.stay.totalSec });
 }
+/* v6.1 : 손글씨 PNG 는 항목당 수십 KB → 서랍 전체 손글씨 용량을 120만 자 이하로 유지(오래된 항목부터 손글씨만 정리, 항목 자체는 남긴다) */
+const ARCHIVE_HW_BUDGET = 1200000;
+function pruneArchiveHandwriting() {
+  let total = 0;
+  for (let i = 0; i < state.archive.length; i++) {
+    const h = state.archive[i] && state.archive[i].handwriting;
+    if (typeof h === 'string') total += h.length;
+  }
+  for (let i = state.archive.length - 1; i >= 1 && total > ARCHIVE_HW_BUDGET; i--) {
+    const e = state.archive[i];
+    if (e && typeof e.handwriting === 'string' && e.handwriting) {
+      total -= e.handwriting.length;
+      delete e.handwriting;
+    }
+  }
+}
 function saveArchive() {
+  pruneArchiveHandwriting();
   let ok = store.set(LS_KEYS.archive, state.archive);
   for (let i = state.archive.length - 1; i >= 0 && !ok; i--) {
     if (state.archive[i].thumb) { state.archive[i].thumb = ''; ok = store.set(LS_KEYS.archive, state.archive); }
+  }
+  /* v6.1 : 그래도 자리가 모자라면 오래된 항목의 손글씨부터 비운다 (인쇄 문장 카드로 대체 · 항목은 보존) */
+  for (let i = state.archive.length - 1; i >= 0 && !ok; i--) {
+    if (state.archive[i].handwriting) { delete state.archive[i].handwriting; ok = store.set(LS_KEYS.archive, state.archive); }
   }
   return ok;
 }
@@ -7028,9 +7145,359 @@ function startWriting(kind, text, src) {
   if (state.pendingComplete) { clearTimeout(state.pendingComplete); state.pendingComplete = null; }
   $('typeInput').value = '';
   $('writeLabel').textContent = (kind === 'today' ? '오늘의 문장' : '내 문장') + (state.targetSrc ? ' — ' + state.targetSrc : '');
+  /* v6.1 : 새 문장을 따라 쓰기 시작하면 손글씨 획은 새로 그린다 */
+  handResetForTarget();
   setTab('write');
   renderGrid();
-  focusTypeInput();
+  if (state.writeMode === 'hand') setWriteMode('hand');
+  else { setWriteMode('type', { noFocus: true }); focusTypeInput(); }
+}
+
+/* ============================================================
+ * v6.1 : ✍️ 손글씨 필사 — 한지 노트 캔버스 위에 손가락·스타일러스 펜으로 따라 쓰기
+ *   · handGuideCanvas = 한지 배경 + 옅은 가이드 문장 · handCanvas = 사용자의 필체 획만 담는 투명 잉크 레이어
+ *   · Pointer Events(pointerdown/move/up/cancel) · 속도/필압 감응 굵기 · quadraticCurveTo 부드러운 곡선
+ *   · 저장·카드 합성 모두 기기 안 캔버스 처리 (Firebase 업로드 0)
+ * ============================================================ */
+const HAND_INK = '#41322b';
+const HAND_PEN_THIN = 2.2, HAND_PEN_BOLD = 3.8;
+const HAND_ERASER_W = 16;
+const hand = {
+  mode: 'type', tool: 'pen', pen: 'thin', guide: true,
+  dpr: 1, cssW: 0, cssH: 0,
+  strokes: [], cur: null, raf: 0, pointerId: null
+};
+function setWriteMode(mode, opts) {
+  opts = opts || {};
+  const isHand = (mode === 'hand');
+  hand.mode = isHand ? 'hand' : 'type';
+  state.writeMode = hand.mode;
+  const tT = $('modeTypeTab'), tH = $('modeHandTab'), tm = $('typeMode'), hm = $('handMode'), pw = $('panelWrite');
+  if (tT) { tT.classList.toggle('active', !isHand); tT.setAttribute('aria-selected', !isHand ? 'true' : 'false'); }
+  if (tH) { tH.classList.toggle('active', isHand); tH.setAttribute('aria-selected', isHand ? 'true' : 'false'); }
+  if (tm) tm.hidden = isHand;
+  if (hm) hm.hidden = !isHand;
+  if (pw) pw.classList.toggle('is-hand', isHand);
+  if (isHand) {
+    /* 자판 입력 중이었다면 모바일 키보드를 내린다 */
+    try { if (document.activeElement && document.activeElement.id === 'typeInput') document.activeElement.blur(); } catch (e) {}
+    handSizeCanvas();
+    if (typeof requestAnimationFrame === 'function') requestAnimationFrame(function () { if (hand.mode === 'hand') handSizeCanvas(); });
+    try {
+      ensureCardFonts(state.target).then(function () { if (hand.mode === 'hand') handDrawGuide(); }, function () { if (hand.mode === 'hand') handDrawGuide(); });
+    } catch (e) {}
+    updateHandUI();
+  } else {
+    if (tT) tT.classList.add('active');
+    updateTyped();
+    if (!opts.noFocus) focusTypeInput();
+  }
+}
+function handResetForTarget() {
+  hand.strokes = []; hand.cur = null; hand.pointerId = null;
+  if (hand.raf) { try { cancelAnimationFrame(hand.raf); } catch (e) {} hand.raf = 0; }
+  handDrawInk();
+  updateHandUI();
+}
+function handSizeCanvas() {
+  const stage = $('handStage'), cv = $('handCanvas'), gc = $('handGuideCanvas');
+  if (!stage || !cv || !gc) return false;
+  const r = stage.getBoundingClientRect();
+  if (!r.width || !r.height) return false;
+  const w = Math.max(60, Math.round(r.width)), h = Math.max(60, Math.round(r.height));
+  const dpr = Math.min(3, Math.max(1, window.devicePixelRatio || 1));
+  const pw = Math.round(w * dpr), ph = Math.round(h * dpr);
+  if (hand.cssW === w && hand.cssH === h && hand.dpr === dpr && cv.width === pw && cv.height === ph) return false;
+  const prevW = hand.cssW, prevH = hand.cssH;
+  hand.cssW = w; hand.cssH = h; hand.dpr = dpr;
+  cv.width = pw; cv.height = ph; gc.width = pw; gc.height = ph;
+  if (prevW && prevH && (prevW !== w || prevH !== h)) {
+    const fx = w / prevW, fy = h / prevH;
+    for (let i = 0; i < hand.strokes.length; i++) {
+      const pts = hand.strokes[i].pts;
+      for (let k = 0; k < pts.length; k++) { pts[k].x *= fx; pts[k].y *= fy; }
+    }
+  }
+  handDrawGuide();
+  handDrawInk();
+  return true;
+}
+function handDrawGuide() {
+  const gc = $('handGuideCanvas');
+  if (!gc || !hand.cssW) return;
+  const ctx = gc.getContext('2d');
+  const W = hand.cssW, H = hand.cssH, dpr = hand.dpr;
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.clearRect(0, 0, W, H);
+  /* 1) 따뜻한 한지/미색 노트 바탕 */
+  const g = ctx.createLinearGradient(0, 0, 0, H);
+  g.addColorStop(0, '#fdf9ee'); g.addColorStop(0.55, '#faf3e3'); g.addColorStop(1, '#f5ecd8');
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  /* 2) 한지 결 — 아주 옅은 섬유 잔결 (고정 시드로 매번 같은 모양) */
+  let seed = 7;
+  const rnd = function () { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+  for (let i = 0; i < 42; i++) {
+    const x = rnd() * W, y = rnd() * H, len = 2 + rnd() * 7;
+    ctx.fillStyle = 'rgba(160,130,90,' + (0.03 + rnd() * 0.04).toFixed(3) + ')';
+    ctx.fillRect(x, y, len, 1);
+  }
+  /* 3) 옅은 회갈색 가이드 문장 — 캔버스 크기에 맞춰 글자 크기를 고른다 */
+  const text = state.target || '';
+  if (!text) return;
+  const padX = 14, padY = 10, maxW = Math.max(40, W - padX * 2);
+  let fs = 26, lines = [], lh = 0;
+  for (; fs >= 12; fs--) {
+    ctx.font = '500 ' + fs + 'px ' + CARD_FONT_SERIF;
+    lines = wrapKoreanText(ctx, text, maxW);
+    lh = Math.round(fs * 1.85);
+    if (lines.length * lh <= H - padY * 2 + 4) break;
+  }
+  fs = Math.max(12, fs); lh = Math.round(fs * 1.85);
+  const totalH = lines.length * lh;
+  const firstBase = Math.max(padY + fs, (H - totalH) / 2 + fs + (lh - fs) / 2);
+  ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i];
+    ctx.font = '500 ' + fs + 'px ' + CARD_FONT_SERIF;
+    const wLine = ctx.measureText(line).width;
+    const x = Math.max(8, (W - wLine) / 2);
+    const by = firstBase + i * lh;
+    if (hand.guide) {
+      ctx.save();
+      ctx.strokeStyle = 'rgba(141,110,99,0.20)'; ctx.lineWidth = 1; ctx.setLineDash([2, 5]);
+      ctx.beginPath(); ctx.moveTo(Math.max(8, x - 4), by + fs * 0.30); ctx.lineTo(Math.min(W - 8, x + wLine + 4), by + fs * 0.30); ctx.stroke();
+      ctx.restore();
+      ctx.fillStyle = 'rgba(116, 99, 84, 0.28)'; /* 옅은 회갈색 — 위를 따라 쓰기 좋게 */
+      ctx.fillText(line, x, by);
+    }
+  }
+}
+function handStrokeWidth(stroke, prev, x, y, t, pressure, ptype) {
+  if (stroke.tool === 'eraser') return HAND_ERASER_W;
+  const base = stroke.base || HAND_PEN_THIN;
+  const dt = Math.max(1, (t || 0) - (prev.t || 0));
+  const dx = x - prev.x, dy = y - prev.y;
+  const v = Math.sqrt(dx * dx + dy * dy) / dt; /* css px / ms — 빠를수록 가늘게 */
+  let w = base * (1 - 0.42 * Math.min(1, v / 1.15));
+  if (ptype === 'pen' && pressure > 0) w *= (0.55 + 0.6 * Math.min(1, pressure)); /* 스타일러스 필압 */
+  return Math.max(base * 0.46, Math.min(base * 1.32, w));
+}
+function handDrawStroke(ctx, s) {
+  const pts = s.pts;
+  if (!pts || !pts.length) return;
+  ctx.save();
+  if (s.tool === 'eraser') { ctx.globalCompositeOperation = 'destination-out'; ctx.strokeStyle = '#000'; ctx.fillStyle = '#000'; }
+  else { ctx.globalCompositeOperation = 'source-over'; ctx.strokeStyle = HAND_INK; ctx.fillStyle = HAND_INK; }
+  ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+  const cap = function (p) { ctx.beginPath(); ctx.arc(p.x, p.y, Math.max(0.55, p.w / 2), 0, Math.PI * 2); ctx.fill(); };
+  if (pts.length === 1) { cap(pts[0]); ctx.restore(); return; }
+  cap(pts[0]);
+  let from = pts[0];
+  for (let i = 1; i < pts.length; i++) {
+    const p = pts[i];
+    const to = (i === pts.length - 1) ? p : { x: (p.x + pts[i + 1].x) / 2, y: (p.y + pts[i + 1].y) / 2 };
+    ctx.beginPath(); ctx.moveTo(from.x, from.y); ctx.quadraticCurveTo(p.x, p.y, to.x, to.y);
+    ctx.lineWidth = Math.max(0.5, p.w); ctx.stroke();
+    from = to;
+  }
+  ctx.restore();
+}
+function handDrawInk() {
+  const cv = $('handCanvas');
+  if (!cv || !hand.cssW) return;
+  const ctx = cv.getContext('2d');
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.clearRect(0, 0, cv.width, cv.height);
+  ctx.setTransform(hand.dpr, 0, 0, hand.dpr, 0, 0);
+  for (let i = 0; i < hand.strokes.length; i++) handDrawStroke(ctx, hand.strokes[i]);
+  updateHandUI();
+}
+function handScheduleInk() {
+  if (hand.raf) return;
+  hand.raf = requestAnimationFrame(function () { hand.raf = 0; handDrawInk(); });
+}
+function handUpdateUI() { updateHandUI(); }
+function updateHandUI() {
+  const undo = $('handUndo'); if (undo) undo.disabled = hand.strokes.length === 0;
+  const er = $('handEraser'); if (er) { er.classList.toggle('on', hand.tool === 'eraser'); er.setAttribute('aria-pressed', hand.tool === 'eraser' ? 'true' : 'false'); }
+  const pt = $('penThin'), pb = $('penBold');
+  /* 지우개를 쓰는 동안에는 펜 굵기 버튼을 활성으로 보이지 않게 한다 */
+  const penOn = hand.tool === 'pen';
+  if (pt) { pt.classList.toggle('on', penOn && hand.pen === 'thin'); pt.setAttribute('aria-pressed', penOn && hand.pen === 'thin' ? 'true' : 'false'); }
+  if (pb) { pb.classList.toggle('on', penOn && hand.pen === 'bold'); pb.setAttribute('aria-pressed', penOn && hand.pen === 'bold' ? 'true' : 'false'); }
+  const gt = $('guideToggle');
+  if (gt) { gt.classList.toggle('on', hand.guide); gt.setAttribute('aria-pressed', hand.guide ? 'true' : 'false'); gt.textContent = hand.guide ? '가이드 ON' : '가이드 OFF'; }
+  const fin = $('finishBtn');
+  if (fin && hand.mode === 'hand') fin.classList.toggle('ready', hand.strokes.some(function (s) { return s.tool === 'pen'; }));
+}
+function handPos(e) {
+  const r = $('handCanvas').getBoundingClientRect();
+  return { x: e.clientX - r.left, y: e.clientY - r.top };
+}
+function handPointerDown(e) {
+  if (hand.mode !== 'hand' || hand.pointerId !== null) return;
+  if (e.pointerType === 'mouse' && e.button > 0) return;
+  e.preventDefault();
+  const cv = $('handCanvas');
+  try { cv.setPointerCapture(e.pointerId); } catch (err) {}
+  handSizeCanvas();
+  hand.pointerId = e.pointerId;
+  const tool = hand.tool;
+  const base = tool === 'eraser' ? HAND_ERASER_W : (hand.pen === 'bold' ? HAND_PEN_BOLD : HAND_PEN_THIN);
+  const p = handPos(e);
+  const t = (typeof e.timeStamp === 'number' && e.timeStamp > 0) ? e.timeStamp : performance.now();
+  const stroke = { tool: tool, base: base, pts: [{ x: p.x, y: p.y, w: tool === 'eraser' ? HAND_ERASER_W : base, t: t }] };
+  hand.cur = stroke;
+  hand.strokes.push(stroke);
+  handScheduleInk();
+}
+function handPointerMove(e) {
+  if (hand.pointerId !== e.pointerId || !hand.cur) return;
+  e.preventDefault();
+  let evs = [];
+  try { if (typeof e.getCoalescedEvents === 'function') evs = e.getCoalescedEvents() || []; } catch (err) { evs = []; }
+  if (!evs.length) evs = [e];
+  const r = $('handCanvas').getBoundingClientRect();
+  const pts = hand.cur.pts;
+  for (let i = 0; i < evs.length; i++) {
+    const ev = evs[i];
+    const x = ev.clientX - r.left, y = ev.clientY - r.top;
+    const prev = pts[pts.length - 1];
+    const dx = x - prev.x, dy = y - prev.y;
+    if (dx * dx + dy * dy < 0.09) continue;
+    const t = (typeof ev.timeStamp === 'number' && ev.timeStamp > 0) ? ev.timeStamp : performance.now();
+    const w = handStrokeWidth(hand.cur, prev, x, y, t, ev.pressure || e.pressure || 0, e.pointerType);
+    pts.push({ x: x, y: y, w: w, t: t });
+  }
+  handScheduleInk();
+}
+function handPointerUp(e) {
+  if (hand.pointerId !== e.pointerId) return;
+  const cv = $('handCanvas');
+  try { cv.releasePointerCapture(e.pointerId); } catch (err) {}
+  hand.pointerId = null; hand.cur = null;
+  handDrawInk();
+}
+function handUndoLast() {
+  if (!hand.strokes.length) return;
+  hand.strokes.pop();
+  handDrawInk();
+}
+function handClearAll(silent) {
+  if (!hand.strokes.length) { handDrawInk(); return; }
+  hand.strokes = []; hand.cur = null; hand.pointerId = null;
+  handDrawInk();
+  if (!silent) toast('✍️ 쓴 글씨를 모두 지웠어요', 1400);
+}
+function handToggleGuide() {
+  hand.guide = !hand.guide;
+  handDrawGuide();
+  updateHandUI();
+  toast('가이드 문장 ' + (hand.guide ? 'ON' : 'OFF'), 1300);
+}
+/* 잉크 레이어(투명)에서 실제로 남아 있는 획의 경계 상자 — 지우개로 다 지운 경우 null */
+function handInkBox() {
+  const cv = $('handCanvas');
+  if (!cv || !cv.width) return null;
+  const ctx = cv.getContext('2d');
+  const W = cv.width, H = cv.height;
+  let data;
+  try { data = ctx.getImageData(0, 0, W, H).data; } catch (e) { return null; }
+  let x0 = W, y0 = H, x1 = -1, y1 = -1;
+  for (let y = 0; y < H; y++) {
+    const row = y * W * 4;
+    for (let x = 0; x < W; x++) {
+      if (data[row + x * 4 + 3] > 16) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+    }
+  }
+  if (x1 < 0) return null;
+  const dpr = hand.dpr || 1;
+  return { x: x0 / dpr, y: y0 / dpr, w: (x1 - x0 + 1) / dpr, h: (y1 - y0 + 1) / dpr };
+}
+/* v6.1 : 손글씨만 투명 PNG(dataURL)로 추출 — 가이드 글씨·한지 배경 제외 · 벡터 획을 넓은 해상도(최대 720px)로 다시 그려 또렷하게
+ *   · 용량이 크면 단계적으로 줄여 dataURL 14만 자 이하로 (localStorage 부담 최소) */
+function extractHandwritingPNG() {
+  const box = handInkBox();
+  if (!box) return '';
+  const pad = 6;
+  const bx = Math.max(0, box.x - pad), by = Math.max(0, box.y - pad);
+  const bw = Math.min(hand.cssW, box.x + box.w + pad) - bx;
+  const bh = Math.min(hand.cssH, box.y + box.h + pad) - by;
+  if (bw <= 0 || bh <= 0) return '';
+  let scale = Math.max(1, Math.min(3.5, 720 / bw));
+  let url = '';
+  for (let attempt = 0; attempt < 5; attempt++) {
+    const ow = Math.max(1, Math.round(bw * scale)), oh = Math.max(1, Math.round(bh * scale));
+    const out = document.createElement('canvas'); out.width = ow; out.height = oh;
+    const ctx = out.getContext('2d');
+    ctx.setTransform(scale, 0, 0, scale, -bx * scale, -by * scale);
+    for (let i = 0; i < hand.strokes.length; i++) handDrawStroke(ctx, hand.strokes[i]);
+    url = out.toDataURL('image/png');
+    if (url.length <= 140000) break;
+    scale *= 0.75;
+  }
+  return url;
+}
+function loadHandwritingImage(entry) {
+  const url = entry && entry.handwriting;
+  if (!url || typeof url !== 'string' || url.indexOf('data:image/') !== 0) return Promise.resolve(null);
+  return new Promise(function (resolve) {
+    try {
+      const img = new Image();
+      img.onload = function () { resolve((img.naturalWidth || img.width) > 0 ? img : null); };
+      img.onerror = function () { resolve(null); };
+      img.src = url;
+      if (img.complete && (img.naturalWidth || img.width) > 0) resolve(img);
+    } catch (e) { resolve(null); }
+  });
+}
+function handState() {
+  const cv = $('handCanvas'), st = $('handStage');
+  const box = handInkBox();
+  const rects = {};
+  ['modeTypeTab', 'modeHandTab', 'penThin', 'penBold', 'guideToggle', 'handUndo', 'handEraser', 'handClearAll', 'finishBtn'].forEach(function (id) {
+    const e = $(id); if (!e) { rects[id] = null; return; }
+    const r = e.getBoundingClientRect();
+    rects[id] = { w: Math.round(r.width), h: Math.round(r.height), l: Math.round(r.left), r: Math.round(r.right), t: Math.round(r.top), b: Math.round(r.bottom), text: (e.textContent || '').trim(), disabled: !!e.disabled, on: e.classList.contains('on'), visible: r.width > 0 && r.height > 0 };
+  });
+  const sr = st ? st.getBoundingClientRect() : null;
+  const cr = cv ? cv.getBoundingClientRect() : null;
+  const card = $('card'); const cwr = card ? card.getBoundingClientRect() : null;
+  return {
+    mode: hand.mode, tool: hand.tool, pen: hand.pen, guide: hand.guide, dpr: hand.dpr, cssW: hand.cssW, cssH: hand.cssH,
+    canvasPx: cv ? { w: cv.width, h: cv.height } : null,
+    strokes: hand.strokes.length, inkBox: box,
+    stage: sr ? { w: Math.round(sr.width), h: Math.round(sr.height), t: Math.round(sr.top), b: Math.round(sr.bottom) } : null,
+    canvas: cr ? { w: Math.round(cr.width), h: Math.round(cr.height), l: Math.round(cr.left), r: Math.round(cr.right), t: Math.round(cr.top), b: Math.round(cr.bottom) } : null,
+    stageInViewport: !!(sr && cr && cr.top >= 0 && cr.bottom <= window.innerHeight),
+    card: cwr ? { t: Math.round(cwr.top), b: Math.round(cwr.bottom), h: Math.round(cwr.height), scrollH: card.scrollHeight, clientH: card.clientHeight, scrollTop: card.scrollTop } : null,
+    finishInViewport: !!(rects.finishBtn && rects.finishBtn.visible && rects.finishBtn.b <= window.innerHeight),
+    rects: rects
+  };
+}
+function bindHandwritingUI() {
+  const cv = $('handCanvas');
+  if (!cv) return;
+  cv.addEventListener('pointerdown', handPointerDown);
+  cv.addEventListener('pointermove', handPointerMove);
+  cv.addEventListener('pointerup', handPointerUp);
+  cv.addEventListener('pointercancel', handPointerUp);
+  cv.addEventListener('lostpointercapture', function (e) { if (hand.pointerId === e.pointerId) { hand.pointerId = null; hand.cur = null; handDrawInk(); } });
+  cv.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+  const tT = $('modeTypeTab'); if (tT) tT.addEventListener('click', function () { setWriteMode('type'); });
+  const tH = $('modeHandTab'); if (tH) tH.addEventListener('click', function () { setWriteMode('hand'); });
+  const pt = $('penThin'); if (pt) pt.addEventListener('click', function () { hand.pen = 'thin'; hand.tool = 'pen'; updateHandUI(); });
+  const pb = $('penBold'); if (pb) pb.addEventListener('click', function () { hand.pen = 'bold'; hand.tool = 'pen'; updateHandUI(); });
+  const er = $('handEraser'); if (er) er.addEventListener('click', function () { hand.tool = (hand.tool === 'eraser') ? 'pen' : 'eraser'; updateHandUI(); });
+  const un = $('handUndo'); if (un) un.addEventListener('click', handUndoLast);
+  const ca = $('handClearAll'); if (ca) ca.addEventListener('click', function () { handClearAll(false); });
+  const gt = $('guideToggle'); if (gt) gt.addEventListener('click', handToggleGuide);
+  updateHandUI();
+  /* 가로/세로 회전·화면 크기 변경 때 캔버스 다시 맞춤 */
+  window.addEventListener('resize', function () { if (state.tab === 'write' && hand.mode === 'hand') handSizeCanvas(); });
+  if (typeof ResizeObserver === 'function') {
+    try { new ResizeObserver(function () { if (state.tab === 'write' && hand.mode === 'hand') handSizeCanvas(); }).observe($('handStage')); } catch (e) {}
+  }
 }
 
 /* ============================================================
@@ -7039,8 +7506,15 @@ function startWriting(kind, text, src) {
 function completeTranscription(mode) {
   if (state.completing) return;
   if (!state.target) return;
+  const isHand = (mode === 'hand');
+  let hwUrl = '';
+  if (isHand) {
+    hwUrl = extractHandwritingPNG();
+    if (!hwUrl) { toast('먼저 글씨를 써 보세요'); return; }
+  }
   const target = state.target, targetSrc = state.targetSrc, targetKind = state.targetKind, direct = (mode === 'direct');
   state.completing = true;
+  let hwImg = null;
   const finish = function () {
     try {
       if (!target) return;
@@ -7057,8 +7531,10 @@ function completeTranscription(mode) {
         windowDir: space === 'study' ? state.windowDir : null, weather: state.weather,
         rewardNo: state.rewards[space], thumb: ''
       };
+      /* v6.1 : 손글씨로 완료한 경우에만 handwriting(투명 PNG dataURL) — 기존 항목에는 없는 선택 필드라 100% 호환 */
+      if (hwUrl) entry.handwriting = hwUrl;
       let canvas = null;
-      try { canvas = renderPilssaCard(entry); entry.thumb = makeCardThumb(canvas, 200); }
+      try { canvas = renderPilssaCard(entry, hwImg); entry.thumb = makeCardThumb(canvas, 200); }
       catch (e) { console.error('[pilssa] card render error', e); }
       state.archive.unshift(entry);
       if (state.archive.length > 300) state.archive.length = 300;
@@ -7087,8 +7563,9 @@ function completeTranscription(mode) {
       state.completing = false;
     }
   };
-  /* v5.5 : 필사 카드 PNG를 웹폰트(Noto Serif KR) 로딩 전에 그리면 '앉'·'흘' 같은 낱글자가 대체 폰트로 깨진다 → 필요한 글꼴 서브셋 로딩을 기다린 뒤 렌더 */
-  ensureCardFonts(target).then(finish, finish);
+  /* v5.5 : 필사 카드 PNG를 웹폰트(Noto Serif KR) 로딩 전에 그리면 '앉'·'흘' 같은 낱글자가 대체 폰트로 깨진다 → 필요한 글꼴 서브셋 로딩을 기다린 뒤 렌더
+   * v6.1 : 손글씨 PNG(dataURL)도 같은 시점에 미리 디코드해 두고 카드에 합성 */
+  Promise.all([ensureCardFonts(target), loadHandwritingImage({ handwriting: hwUrl })]).then(function (res) { hwImg = res[1]; finish(); }, function () { finish(); });
 }
 function renderDone(entry, canvas) {
   $('doneTitle').textContent = '🌿 필사 완료!';
@@ -7448,15 +7925,22 @@ function renderArchive() {
     const dateSpan = document.createElement('span'); dateSpan.textContent = fmtDateShort(e.dateISO);
     const spSpan = document.createElement('span'); spSpan.className = 'arch-tag'; spSpan.textContent = spaceLabelOf(e);
     const kSpan = document.createElement('span'); kSpan.className = 'arch-tag warm'; kSpan.textContent = kindLabelOf(e);
-    meta.appendChild(dateSpan); meta.appendChild(spSpan); meta.appendChild(kSpan); main.appendChild(meta);
+    meta.appendChild(dateSpan); meta.appendChild(spSpan); meta.appendChild(kSpan);
+    if (e.handwriting) {
+      /* v6.1 : 손글씨 배지 + 작은 미리보기(내가 쓴 획 모양) — 기존 항목과 같은 목록에 호환 */
+      const hSpan = document.createElement('span'); hSpan.className = 'arch-tag hand'; hSpan.textContent = '✍️ 손글씨';
+      meta.appendChild(hSpan);
+    }
+    main.appendChild(meta);
     const p = document.createElement('p'); p.className = 'arch-text'; p.textContent = e.text; main.appendChild(p);
     const src = document.createElement('div'); src.className = 'arch-src'; src.textContent = '— ' + (e.src || (e.kind === 'custom' ? '내 문장' : '또똣모먼트')); main.appendChild(src);
     const acts = document.createElement('div'); acts.className = 'arch-actions';
     const saveB = document.createElement('button'); saveB.className = 'mini'; saveB.type = 'button'; saveB.textContent = '📷 카드 PNG 저장';
     saveB.addEventListener('click', function () {
-      ensureCardFonts(e.text).then(function () {
+      /* v6.1 : 손글씨 항목이면 handwriting PNG 를 다시 디코드해 손글씨 필사 카드로 합성 */
+      Promise.all([ensureCardFonts(e.text), loadHandwritingImage(e)]).then(function (res) {
         try {
-          const cv = renderPilssaCard(e);
+          const cv = renderPilssaCard(e, res[1]);
           if (isMobileSaveEnv()) {
             state.lastDone = e; state.saveCanvas = cv;
             try { state.previewUrl = cv.toDataURL('image/png'); } catch (e2) { state.previewUrl = ''; }
@@ -7465,7 +7949,7 @@ function renderArchive() {
             downloadCanvasPng(cv, cardFileName(e)); toast('📷 카드를 저장했어요');
           }
         } catch (err) { toast('카드를 만들지 못했어요'); }
-      });
+      }, function () { toast('카드를 만들지 못했어요'); });
     });
     const delB = document.createElement('button'); delB.className = 'mini'; delB.type = 'button'; delB.textContent = '🗑 지우기';
     delB.addEventListener('click', function () { item.classList.add('confirming'); });
@@ -7995,11 +8479,14 @@ function bindUI() {
     setTab(state.prevTab || 'today');
   });
   $('clearBtn').addEventListener('click', function () {
+    if (hand.mode === 'hand') { handClearAll(false); return; }
     $('typeInput').value = ''; state.typedNow = '';
     if (state.pendingComplete) { clearTimeout(state.pendingComplete); state.pendingComplete = null; }
     updateTyped(); focusTypeInput();
   });
   $('finishBtn').addEventListener('click', function () {
+    /* v6.1 : ✍️ 손글씨 모드에서는 손글씨 획만 투명 PNG 로 추출해 저장 · 획이 비면 `먼저 글씨를 써 보세요` 안내 */
+    if (hand.mode === 'hand') { completeTranscription('hand'); return; }
     const val = normText($('typeInput').value);
     if (val === state.target && state.target.length) completeTranscription('typed');
     else toast('아직 ' + Math.max(0, state.target.length - val.length) + '글자가 남았어요. 천천히 이어서 써 보세요.');
@@ -8051,6 +8538,8 @@ function bindUI() {
   /* v5.4 : 접힌 알약(`지금 마음이 닿는 곳 ▴`)으로 다시 올릴 때는 늘 1단계(3개 칩) 화면만 */
   $('cardReopen').addEventListener('click', function () { setCardStep(1); setCardCollapsed(false); });
 
+  /* v6.1 : ✍️ 손글씨 필사 캔버스·전환 탭·툴바 이벤트 */
+  bindHandwritingUI();
   bindCanvasTap($('artStage'));
   /* v5.8 : #5 모바일 빈 배경 좌우 드래그 패닝 */
   initTouchPan($('artStage'));
@@ -8555,7 +9044,9 @@ window.PilssaDebug = {
       wxAutoNote: ($('wxAutoNote') || {}).textContent || '',
       focus: state.focus, windowOpen: state.windowOpen, lampLevel: state.lampLevel,
       tab: state.tab, sentIdx: state.sentIdx, listLen: cur.length, sentText: curSent ? curSent.t : '', sentSrc: curSent ? curSent.src : '',
-      lastDone: state.lastDone ? { text: state.lastDone.text, src: state.lastDone.src, kind: state.lastDone.kind, direct: !!state.lastDone.direct, id: state.lastDone.id } : null,
+      lastDone: state.lastDone ? { text: state.lastDone.text, src: state.lastDone.src, kind: state.lastDone.kind, direct: !!state.lastDone.direct, id: state.lastDone.id, hasHandwriting: !!state.lastDone.handwriting, hwLen: state.lastDone.handwriting ? String(state.lastDone.handwriting).length : 0 } : null,
+      /* v6.1 : ✍️ 손글씨 필사 상태 */
+      writeMode: hand.mode, write: { mode: hand.mode, tool: hand.tool, pen: hand.pen, guide: hand.guide, strokes: hand.strokes.length, cssW: hand.cssW, cssH: hand.cssH, dpr: hand.dpr },
       mood: state.mood || 'idle', cardCollapsed: !!state.cardCollapsed, moodPlaceholder: ($('drawerNote') || {}).placeholder || '',
       reopenLabel: ($('cardReopen') || {}).innerText || '', moodChips: Array.from(document.querySelectorAll('.mood-chip')).map(function (b) { return b.getAttribute('data-mood'); }),
       cardStep: state.cardStep,
@@ -8692,6 +9183,29 @@ window.PilssaDebug = {
       artTransform: pEl ? getComputedStyle(pEl).transform : null,
       gatePresent: !!$('ddGate')
     };
+  },
+  /* v6.1 : ✍️ 손글씨 캔버스 · 툴바 44px · 룩바 · 잉크 경계 실측 */
+  handInfo: function () { return handState(); },
+  handExtract: function () { return extractHandwritingPNG(); },
+  handLastStroke: function () {
+    const s = hand.strokes[hand.strokes.length - 1];
+    if (!s) return null;
+    return { tool: s.tool, base: s.base, n: s.pts.length, ws: s.pts.map(function (p) { return Math.round(p.w * 100) / 100; }) };
+  },
+  archiveInfo: function () {
+    return state.archive.map(function (e) { return { id: e.id, text: e.text, kind: e.kind, hand: !!e.handwriting, hwLen: e.handwriting ? String(e.handwriting).length : 0, thumbLen: (e.thumb || '').length }; });
+  },
+  /* v6.1 : 손글씨 PNG 합성 카드 시험용 — dataURL(투명 PNG)을 받아 실제 카드와 같은 경로로 렌더 */
+  cardHandSample: function (opts) {
+    opts = opts || {};
+    return loadHandwritingImage({ handwriting: opts.handwriting }).then(function (img) {
+      const cv = renderPilssaCard({
+        text: opts.text || '', src: opts.src || '', dateISO: opts.dateISO || new Date().toISOString(),
+        space: 'study', windowDir: 'W', weather: 'morning', kind: 'today',
+        nick: (opts.nick == null) ? getMyNick() : opts.nick, handwriting: opts.handwriting
+      }, img);
+      return { w: cv.width, h: cv.height, dataUrl: cv.toDataURL('image/png'), hasHw: !!img };
+    });
   },
   audioRms: function () { return sound.getRms(); },
   /* v5.7 : 랜덤 제주·필사 별칭 검사용 (144조합 · 저장 · 다시 뽑기) */

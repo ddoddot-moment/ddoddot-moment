@@ -1,8 +1,8 @@
-# 또똣모먼트 (DDODDOT MOMENT) v6.0.1
+# 또똣모먼트 (DDODDOT MOMENT) v6.1
 
 또똣 = 제주어로 ‘따뜻함’ · 따로 또 같이, 온라인 필사관
 
-고요한 제주 창가의 온라인 필사관 v6.0.1 — 실사 사진풍 파노라마 창가 원화로 단장한 `index.html` + `assets/` 구성으로, GitHub Pages에서 바로 열립니다.
+고요한 제주 창가의 온라인 필사관 v6.1 — 실사 사진풍 파노라마 창가 원화로 단장한 `index.html` + `assets/` 구성으로, GitHub Pages에서 바로 열립니다.
 개인 테스트용 · 검색엔진 노출 방지 설정됨 (`noindex, nofollow` 메타 태그 + `robots.txt` Disallow).
 
 ## 구성
@@ -22,6 +22,16 @@
 - `assets/outdoor_willow.jpg` + `assets/outdoor_willow.mp4`, `assets/outdoor_canola.jpg` + `assets/outdoor_canola.mp4` — 야외 필사 자리 2곳 (**v5.6: 버들가지·유채꽃과 풀잎이 바람에 살랑이는 4.417초 무음 루프 영상** · `오름 정상`은 v5.1에서 제거, `숲속 전망(window_F)`은 v5.2에서 제거)
 - `assets/pilssa-piano-jeju.mp3` — 배경음악 1 `따뜻한 펠트 피아노` (HTML5 `<audio loop>`, 무한 반복 · 기본값)
 - `assets/pilssa-meditation-pure.mp3` — 배경음악 2 `순수 치유 명상` (2분 54초 · 새소리/자연음 없는 순수 치유 명상 · `<audio loop preload="none">`)
+
+## v6.1 변경 사항 (✍️ 손글씨 필사 + 입장문 2줄 안내)
+
+- **입장문 가상 공간 안내 2줄 고정**: 맨 아랫줄 문구를 두 문장 `<br>`로 분리(`<span class="dd-ai-line">` 한 줄 고정 · `word-break: keep-all`)하고 모바일 폰트 10.5px·자간 -.02em로 맞춰 360px·390px에서도 **딱 2줄**로 보이게 했습니다. `운영자의 작은 편지` 안내 문구도 같은 2줄로 통일.
+- **`⌨ 자판` / `✍️ 손글씨` 전환 탭**: `따라 쓰기` 화면 상단에 전환 탭(각 44px)을 추가. 한 방문 중 고른 방식은 다음 따라 쓰기에도 이어집니다.
+- **손글씨 필사 캔버스**: 따뜻한 한지/미색 노트 배경을 그린 `handGuideCanvas`(옅은 회갈색 가이드 문장 + 점선 밑줄)와 사용자의 필체 획만 담는 투명 잉크 `handCanvas` 두 겹. `devicePixelRatio`(최대 3) 고해상도 · `touch-action: none`으로 쓸 때 화면 스크롤 방지 · Pointer Events(`pointerdown/move/up/cancel`, coalesced events) 기반 · 속도와 스타일러스 필압에 감응하는 굵기 + `quadraticCurveTo` 부드러운 곡선.
+- **컴팩트 툴바**: `가는 펜`/`보통 펜` 2단 · `↩ 취소`(스택 되돌리기) · `지우개`(destination-out, 토글) · `모두 지우기` · `가이드 ON/OFF` · `✓ 필사 완료` — 모두 터치 높이 44px, 캔버스 높이 `clamp(170px, 23dvh, 232px)`로 390/360/540/680/1280px 모두 카드 안에 들어옵니다.
+- **손글씨 PNG 저장(기기 내 100%)**: 완료 시 가이드·한지 배경을 뺀 **획만 투명 PNG(dataURL, 최대 720px 폭 · 14만 자 이하)** 로 추출해 `내 마음 서랍` 항목의 선택 필드 `handwriting`에 저장(Firebase 업로드 0). 획이 비면 `먼저 글씨를 써 보세요` 토스트. `내 마음 서랍` 모달에는 `✍️ 손글씨` 배지가 붙고, 오래된 손글씨는 전체 120만 자 예산으로 정리(항목은 보존).
+- **손글씨 `필사 카드` PNG 합성**: `handwriting`이 있으면 1080×1080 카드 본문에 인쇄 폰트 대신 사용자의 손글씨 이미지를 크게 담아 합성(없으면 기존 인쇄 카드 그대로 · 기존 항목 100% 호환).
+- **버전·캐시**: `<title>` · footer `© 2026 무늬셜. All rights reserved. · v6.1` · 설정 드로어 배지 `v6.1` · `APP_VERSION` · `ROOM_BASE_TITLE` · `sw.js` 캐시 키 `ddoddot-moment-v61`.
 
 ## v6.0.1 변경 사항 (초경량 마무리 패치 — 설정폭 · 토스트 · 문구)
 
