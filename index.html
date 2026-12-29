@@ -10,8 +10,9 @@
 
 <!--
   ============================================================
-  또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.1.2
+  또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.2
   "설정은 숨기고, 오직 머뭄만!" — 실사 사진풍 파노라마 제주 창가
+  · v6.2: 대문 개편 — 상단 글자 폭에 맞춘 얇은 반투명 흰 박스(`또똣모먼트` + `좋은 글 따라 쓰며 쉬는 곳` 17px, DDODDOT MOMENT 문구 제거) · 세로 화면 배경 위치 조정(지붕 꼭대기 가림 방지) · 하단 불투명 카드 제거 → 하단으로 짙어지는 어두운 그라데이션 위 흰 글자(`어서 오세요.` / `음악 들으며 마음 녹이고 가세요.` / `문 열고 들어가기` 56px·18px / `지금 N명 머무는 중 · 정원 70명`) · `이 기기의 문은…` 안내·AI 2줄 제거 · footer `© 2026 무늬셜 · v6.2 · 영상·음악 AI 제작`(반투명 박스 제거·흰 글자) · 운영자의 작은 편지 가상 공간/AI·제주어 출처 2줄 · sw 캐시 v62
   · v6.1.2: 입장 화면 첫 인사 문구 `어서 오세요.`로 변경(또똣 뜻 설명 제거) · sw 캐시 v612
   · v6.1.1: ✍️ 손글씨 모바일 사용성 패치 — `✓ 필사 완료` 하단 고정(sticky · 카드가 짧아도 스크롤 없이 항상 보임 · 손글씨 모드 카드 높이 84dvh · 모바일 캔버스/툴바 여백 살짝 타이트) · 모바일 손가락(touch)·마우스 속도 감응 필압 강화(느리면 ×1.40 도톰 ↔ 빠르면 ×0.36 날렵 · EMA 굵기 스무딩 · 빠르게 끝난 획 테이퍼 · 짧은 점 찍기는 둥글게 유지) · S펜 실제 필압 유지 + 스무딩 결합 · sw 캐시 v611
   · v6.1: ✍️ 손글씨 필사(⌨ 자판 / ✍️ 손글씨 전환 탭 · 한지 노트 canvas · 옅은 회갈색 가이드 문장 · 속도/필압 감응 quadraticCurveTo 펜 · 가는/보통 펜 · ↩ 취소 · 지우개 · 모두 지우기 · 가이드 ON/OFF · 투명 PNG handwriting 필드 저장 · 필사 카드 손글씨 합성 · 서랍 손글씨 배지) · 입장문 가상 공간 안내 2줄 분리(모바일 360px에서도 딱 2줄) · sw 캐시 v61
@@ -49,7 +50,7 @@
 <meta name="theme-color" content="#FAF6F0">
 <link rel="preload" as="image" href="assets/window_W.jpg">
 <link rel="preload" as="image" href="assets/entrance_door.jpg">
-<title>또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.1.2</title>
+<title>또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.2</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600;700&display=swap">
@@ -756,11 +757,13 @@ body { font-size: 14px; }
 .dd-gate-art {
   position: absolute; left: 50%; top: 50%; margin: 0;
   width: max(100vw, 177.7778vh); height: max(100vh, 56.25vw);
-  transform: translate(-50%, -50%);
+  /* v6.2 : 세로 화면에서 지붕 꼭대기가 화면 왼쪽 끝·상단 박스에 가리지 않게 배경을 살짝 오른쪽(집 중앙 쪽)으로 옮김 — 문 좌표·오버레이는 배경과 함께 이동해 어긋나지 않음 */
+  transform: translate(calc(-50% + var(--gate-art-dx, 0px)), -50%);
   transform-origin: 50% 57.4%;
   transition: transform 1.25s cubic-bezier(.55, 0, .2, 1), filter .8s ease;
   will-change: transform;
 }
+@media (max-aspect-ratio: 16/9) { .dd-gate-art { --gate-art-dx: 2.4vh; } }
 .dd-gate-photo { width: 100%; height: 100%; display: block; object-fit: fill; user-select: none; -webkit-user-drag: none; }
 .dd-doorway {
   position: absolute; left: 43.006%; top: 43.9153%; width: 13.9881%; height: 27.381%;
@@ -782,7 +785,7 @@ body { font-size: 14px; }
 #ddGate.dd-door-opening .dd-door-light { opacity: 1; }
 #ddGate.dd-door-opening .dd-door-left { transform: rotateY(82deg); }
 #ddGate.dd-door-opening .dd-door-right { transform: rotateY(-82deg); }
-#ddGate.dd-gate-entering .dd-gate-art { transform: translate(-50%, -50%) scale(2.55) translateY(-1.5%); filter: brightness(1.06) saturate(1.04); }
+#ddGate.dd-gate-entering .dd-gate-art { transform: translate(calc(-50% + var(--gate-art-dx, 0px)), -50%) scale(2.55) translateY(-1.5%); filter: brightness(1.06) saturate(1.04); }
 .dd-gate-flash {
   position: absolute; inset: 0; pointer-events: none; opacity: 0;
   background: radial-gradient(circle at 50% 57%, rgba(255,238,200,.96) 0%, rgba(255,220,160,.55) 26%, rgba(255,205,135,0) 62%);
@@ -791,54 +794,61 @@ body { font-size: 14px; }
 #ddGate.dd-gate-entering .dd-gate-flash { opacity: 1; }
 .dd-gate-shade {
   position: absolute; inset: 0; pointer-events: none;
-  background: linear-gradient(180deg, rgba(255,246,232,.16) 0%, rgba(40,28,16,0) 26%, rgba(40,28,16,0) 62%, rgba(28,19,10,.46) 100%);
+  /* v6.2 : 하단으로 갈수록 짙어지는 어두운 그라데이션 — 대문 아래 30% 안팎의 흰 글자 가독성(WCAG AA 4.5:1 이상) 확보용, 위쪽 50%는 집 외관·문·돌담을 그대로 살림 */
+  background: linear-gradient(180deg, rgba(255,246,232,.12) 0%, rgba(40,28,16,0) 22%, rgba(28,19,10,0) 50%, rgba(18,12,7,.48) 66%, rgba(14,9,5,.76) 78%, rgba(11,7,4,.88) 88%, rgba(10,6,3,.94) 100%);
 }
 .dd-gate-overlay {
   position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: space-between;
-  padding: calc(20px + env(safe-area-inset-top, 0px)) 16px calc(22px + env(safe-area-inset-bottom, 0px));
+  padding: calc(14px + env(safe-area-inset-top, 0px)) 16px 0;
   pointer-events: none; transition: opacity .5s ease, transform .6s ease;
 }
 .dd-gate-overlay > * { pointer-events: auto; }
+/* v6.2 : 대문 상단 — 넓은 박스 대신 글자 폭에 맞춘 얇은 반투명 흰 박스(또똣모먼트 + 좋은 글 따라 쓰며 쉬는 곳) */
 .dd-gate-brand {
-  text-align: center; padding: 10px 26px 11px; border-radius: 22px;
-  background: rgba(250,246,240,.78); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255,255,255,.55); box-shadow: 0 10px 30px rgba(50,35,20,.22);
+  width: fit-content; max-width: calc(100vw - 32px); margin: 0 auto;
+  text-align: center; padding: 8px 20px 10px; border-radius: 16px;
+  background: rgba(250,246,240,.62); backdrop-filter: blur(10px) saturate(1.05); -webkit-backdrop-filter: blur(10px) saturate(1.05);
+  border: 1px solid rgba(255,255,255,.5); box-shadow: 0 6px 18px rgba(50,35,20,.16);
 }
-.dd-gate-title { margin: 0; font-family: var(--serif); font-size: 30px; font-weight: 700; letter-spacing: .14em; color: #3A2E2B; text-shadow: none; }
-.dd-gate-sub { margin: 5px 0 0; font-size: 13px; font-weight: 600; letter-spacing: .1em; color: #5f5046; }
-.dd-gate-card {
-  width: min(100%, 440px); margin: 0 auto; padding: 18px 20px 20px; text-align: center;
-  background: rgba(250,246,240,.90); backdrop-filter: blur(14px) saturate(1.05); -webkit-backdrop-filter: blur(14px) saturate(1.05);
-  border: 1px solid rgba(255,255,255,.62); border-radius: 26px;
-  box-shadow: 0 22px 54px rgba(45,28,12,.34), inset 0 1px 0 rgba(255,255,255,.8);
+.dd-gate-title { margin: 0; font-family: var(--serif); font-size: 30px; line-height: 1.2; font-weight: 700; letter-spacing: .14em; color: #3A2E2B; text-shadow: none; }
+.dd-gate-sub { margin: 3px 0 0; font-family: var(--sans); font-size: 17px; line-height: 1.35; font-weight: 600; letter-spacing: .02em; color: #5f5046; }
+/* v6.2 : 대문 하단 — 불투명 카드 없이 하단 그라데이션(배경 .dd-gate-shade) 위에 흰 글자로만 배치 */
+.dd-gate-foot {
+  width: 100%; max-width: 460px; margin: 0 auto; text-align: center;
+  padding: 0 4px calc(14px + env(safe-area-inset-bottom, 0px));
+  background: none; border: 0; box-shadow: none;
   transition: opacity .4s ease, transform .45s ease;
 }
-.dd-gate-note { margin: 0 0 14px; font-family: var(--serif); font-size: 14.5px; line-height: 1.55; color: #4a3a30; letter-spacing: -.005em; word-break: keep-all; }
+.dd-gate-note { margin: 0 0 12px; font-family: var(--serif); line-height: 1.4; color: #FFFCF6; letter-spacing: -.005em; word-break: keep-all; }
+.dd-gate-hello { display: block; font-family: var(--serif); font-size: 22px; line-height: 1.35; font-weight: 700; letter-spacing: .01em; color: #FFFCF6; text-shadow: 0 1px 6px rgba(0,0,0,.5); }
+.dd-gate-welcome { display: block; margin-top: 1px; font-family: var(--serif); font-size: 16px; line-height: 1.45; font-weight: 500; letter-spacing: .005em; color: #FFFCF6; text-shadow: 0 1px 5px rgba(0,0,0,.5); }
 .dd-gate-form { margin: 0; }
 .dd-gate-input {
-  display: block; width: 100%; padding: 14px 14px; text-align: center; text-indent: .25em;
+  display: block; width: 100%; max-width: 360px; margin: 0 auto; padding: 13px 14px; text-align: center; text-indent: .25em;
   font-family: var(--sans); font-size: 22px; font-weight: 700; letter-spacing: .28em; text-transform: uppercase;
-  color: #3A2E2B; background: #fffdf9; border: 1.5px solid rgba(141,110,99,.28); border-radius: 16px;
+  color: #3A2E2B; background: #fffdf9; border: 1.5px solid rgba(255,255,255,.55); border-radius: 16px;
   outline: none; -webkit-appearance: none; appearance: none;
+  box-shadow: 0 8px 20px rgba(10,6,3,.28);
   transition: border-color .2s ease, box-shadow .2s ease, background .2s ease;
 }
 .dd-gate-input::placeholder { font-size: 15px; font-weight: 500; letter-spacing: .01em; text-indent: 0; text-transform: none; color: #9d8c7c; }
-.dd-gate-input:focus, .dd-gate-input:focus-visible { border-color: #8fa87a; background: #ffffff; box-shadow: 0 0 0 4px rgba(143,168,122,.2); outline: none; }
-.dd-gate-err { margin: 10px 0 0; font-size: 14px; font-weight: 600; line-height: 1.5; color: #b25f49; word-break: keep-all; }
+.dd-gate-input:focus, .dd-gate-input:focus-visible { border-color: #8fa87a; background: #ffffff; box-shadow: 0 0 0 4px rgba(143,168,122,.32); outline: none; }
+.dd-gate-err { margin: 9px 0 0; font-size: 13.5px; font-weight: 600; line-height: 1.45; color: #FFD9C9; text-shadow: 0 1px 4px rgba(0,0,0,.6); word-break: keep-all; }
 .dd-gate-btn {
-  display: block; width: 100%; margin-top: 14px; padding: 15px 18px; border: 0; border-radius: 16px;
+  display: flex; align-items: center; justify-content: center; width: 100%; max-width: 360px; height: 56px; min-height: 56px; margin: 12px auto 0; padding: 0 18px; border: 0; border-radius: 16px;
   background: linear-gradient(180deg, #8fa87a 0%, #6f8a5e 100%); color: #fffaf2;
-  font-size: 17px; font-weight: 700; letter-spacing: .05em; cursor: pointer;
-  box-shadow: 0 10px 22px rgba(88,114,72,.30), inset 0 1px 0 rgba(255,255,255,.24);
+  font-family: var(--sans); font-size: 18px; line-height: 1; font-weight: 700; letter-spacing: .04em; cursor: pointer;
+  box-shadow: 0 10px 22px rgba(10,6,3,.34), inset 0 1px 0 rgba(255,255,255,.24);
   transition: transform .15s ease, box-shadow .15s ease, filter .15s ease;
 }
 .dd-gate-btn:hover { filter: brightness(1.04); }
-.dd-gate-btn:active { transform: translateY(1px); box-shadow: 0 5px 12px rgba(88,114,72,.24); }
+.dd-gate-btn:active { transform: translateY(1px); box-shadow: 0 5px 12px rgba(10,6,3,.28); }
 .dd-gate-btn:disabled { opacity: .65; cursor: default; }
 .dd-return-box { display: none; }
+.dd-return-box .dd-gate-btn { margin-top: 0; }
 html.dd-gate-returning #ddGateForm { display: none; }
 html.dd-gate-returning #ddReturnBox { display: block; }
-.dd-return-note { margin: 0 0 4px; font-size: 14px; line-height: 1.55; color: #5a4a3e; }
+.dd-return-note { display: none; }
 .dd-gate-input.dd-shake { animation: ddGateShake .32s ease; }
 
 /* ---------- 2. 초경량 상단 UI ---------- */
@@ -1065,8 +1075,9 @@ html.dd-gate-returning #ddReturnBox { display: block; }
   #drawerPill { width: 42px; }
   .v4-banner { top: calc(140px + var(--safe-t)); font-size: 12px; }
   .dd-gate-title { font-size: 27px; }
-  .dd-gate-card { padding: 16px 16px 18px; border-radius: 22px; }
-  .dd-gate-note { font-size: 13.5px; }
+  .dd-gate-brand { padding: 7px 16px 9px; border-radius: 15px; }
+  .dd-gate-hello { font-size: 21px; }
+  .dd-gate-welcome { font-size: 15.5px; }
   .sent-text { font-size: 18px; }
   .toast { top: calc(142px + var(--safe-t)); font-size: 12.5px; }
 }
@@ -1810,14 +1821,14 @@ body.kb-open .ver-badge { display: none; }
 /* ============================================================
  * v5.8 — footer · 공간 설정 · 모바일 3줄 · 정사각 입체 버튼 · 첫 방문 튜토리얼 · 패닝 · PWA
  * ============================================================ */
-/* 1) 맨 아래 footer — © 2026 무늬셜. All rights reserved. · v5.8 */
+/* 1) 맨 아래 footer — © 2026 무늬셜 · v6.2 · 영상·음악 AI 제작 (v6.2 : 반투명 흰 박스 제거 · 흰 글자 + 미세 그림자) */
 .site-foot {
   position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(5px + var(--safe-b)); z-index: 11;
-  max-width: calc(100vw - 112px); pointer-events: none; text-align: center;
-  padding: 2px 11px; border-radius: 999px;
-  background: rgba(252,249,244,.9); border: 1px solid rgba(141,110,99,.26);
-  backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
-  color: #53443a; font: 700 11px/1.35 var(--sans); letter-spacing: -.005em; white-space: nowrap;
+  max-width: calc(100vw - 24px); pointer-events: none; text-align: center;
+  padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none;
+  backdrop-filter: none; -webkit-backdrop-filter: none;
+  color: rgba(255,255,255,.88); text-shadow: 0 1px 4px rgba(0,0,0,.65);
+  font: 700 11px/1.35 var(--sans); letter-spacing: -.005em; white-space: nowrap;
   overflow: hidden; text-overflow: ellipsis;
 }
 .card-wrap { padding-bottom: calc(28px + var(--safe-b)); }
@@ -1918,18 +1929,13 @@ body.kb-open .reco-pill.reco-square { font-size: 12px; padding: 2px; flex-basis:
 .seat-other-nick .nk-a, .seat-other-nick .nk-b { display: block; white-space: nowrap; }
 
 /* 9) 입장문 실시간 인원 · 가상 공간/AI 안내 · 편지 안내 */
+/* v6.2 : 대문 하단 그라데이션 위 흰 글자(알약 박스 없음) · 편지의 가상 공간/AI·제주어 출처 2줄 */
 .dd-gate-live {
-  margin: 14px 0 0; display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 999px;
-  background: rgba(255,253,249,.78); border: 1px solid rgba(141,110,99,.2);
-  font: 700 12.5px var(--sans); color: #3d5340; letter-spacing: -.01em;
+  margin: 12px 0 0; display: inline-flex; align-items: center; gap: 7px; padding: 0; border: 0; background: none;
+  font: 600 13px var(--sans); color: #FFFCF6; letter-spacing: -.005em; text-shadow: 0 1px 4px rgba(0,0,0,.55);
 }
-.dd-gate-live-dot { width: 7px; height: 7px; border-radius: 50%; background: #7ec37f; box-shadow: 0 0 0 3px rgba(126,195,127,.2); animation: pulse 2.8s infinite; }
-/* v6.1 : 입장문 맨 아랫줄 가상 공간 안내 — 두 문장을 <br>로 2줄 고정 · 360px에서도 `만들었어요.`가 낱말 단위로 안 쪼개지게 폭에 맞춘 크기 */
-.dd-gate-ai { margin: 10px 0 0; font-size: 10.5px; line-height: 1.55; color: #8a7768; word-break: keep-all; letter-spacing: -.02em; }
-.dd-gate-ai .dd-ai-line { display: inline-block; white-space: nowrap; }
-.letter-ai { margin: 0 0 12px; font-size: 11.5px; line-height: 1.5; color: #8a7768; word-break: keep-all; }
-.letter-ai .dd-ai-line { display: inline-block; white-space: nowrap; }
-@media (max-width: 340px) { .dd-gate-ai { font-size: 9.5px; letter-spacing: -.025em; } }
+.dd-gate-live-dot { width: 7px; height: 7px; border-radius: 50%; background: #8fd08f; box-shadow: 0 0 0 3px rgba(143,208,143,.22); animation: pulse 2.8s infinite; }
+.letter-ai { margin: 0 0 12px; font-size: 12px; line-height: 1.6; color: #8a7768; word-break: keep-all; }
 
 /* 10) 첫 방문 팝업 + 무음 자동 가이드 투어 */
 .tour-ask { position: fixed; inset: 0; z-index: 70; display: flex; align-items: center; justify-content: center; padding: 18px; background: rgba(30,22,14,.5); backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px); }
@@ -1987,7 +1993,7 @@ body.kb-open .reco-pill.reco-square { font-size: 12px; padding: 2px; flex-basis:
 .card-head .tool { font-size: 11.5px; }
 .seat-btn .seat-mine, .seat-btn.mine .seat-mine { font-size: 11px; }
 .seat-other-nick .nk-a, .seat-other-nick .nk-b { font-size: 11px; }
-.site-foot { max-width: calc(100vw - 112px); }
+.site-foot { max-width: calc(100vw - 24px); }
 @media (max-width: 640px) {
   .tool { font-size: 11.5px !important; }
   body.kb-open .tool, body.kb-open .card-back { font-size: 11px; }
@@ -2266,24 +2272,24 @@ body.kb-open .topbar { justify-content: flex-end; }
   </div>
   <div class="dd-gate-shade" aria-hidden="true"></div>
   <div class="dd-gate-overlay">
+    <!-- v6.2 : 대문 상단 — 글자 폭에 맞춘 얇은 반투명 흰 박스 (또똣모먼트 + 좋은 글 따라 쓰며 쉬는 곳) -->
     <div class="dd-gate-brand">
       <h1 class="dd-gate-title" id="ddGateTitle">또똣모먼트</h1>
-      <p class="dd-gate-sub">DDODDOT MOMENT · 따로 또 같이, 온라인 필사관</p>
+      <p class="dd-gate-sub">좋은 글 따라 쓰며 쉬는 곳</p>
     </div>
-    <div class="dd-gate-card">
-      <p class="dd-gate-note" id="ddGateNote">어서 오세요.<br>따뜻한 온기가 당신을 반겨요.</p>
+    <!-- v6.2 : 대문 하단 — 불투명 카드 없이 하단 그라데이션 위 흰 글자(어서 오세요 / 음악 들으며 마음 녹이고 가세요 / 문 열고 들어가기 / 지금 N명 머무는 중 · 정원 70명) -->
+    <div class="dd-gate-foot">
+      <p class="dd-gate-note" id="ddGateNote"><span class="dd-gate-hello">어서 오세요.</span><span class="dd-gate-welcome">음악 들으며 마음 녹이고 가세요.</span></p>
       <form id="ddGateForm" class="dd-gate-form" novalidate>
         <input id="ddGateInput" class="dd-gate-input" type="text" name="entry-code" placeholder="입장코드를 입력해 주세요" aria-label="입장코드" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" inputmode="text" enterkeyhint="go" aria-describedby="ddGateErr">
         <p id="ddGateErr" class="dd-gate-err" role="alert" aria-live="polite" hidden>입장코드가 맞지 않아요. 다시 확인해 주세요.</p>
         <button id="ddGateBtn" class="dd-gate-btn" type="submit">들어가기</button>
       </form>
       <div id="ddReturnBox" class="dd-return-box">
-        <p class="dd-return-note">이 기기의 문은 이미 열려 있어요. 천천히 들어오세요.</p>
         <button id="ddReturnBtn" class="dd-gate-btn" type="button">문 열고 들어가기</button>
       </div>
-      <!-- v5.8 : 입장문 앞 실시간 인원(읽기 전용 presence) + 가상 공간·AI 제작 안내 -->
-      <p class="dd-gate-live" id="ddGateLive" aria-live="polite"><i class="dd-gate-live-dot" aria-hidden="true"></i><span id="ddGateLiveText">최대 70명 동시 입장 · 지금 인원 확인 중…</span></p>
-      <p class="dd-gate-ai"><span class="dd-ai-line">제주를 모티브로 만든 가상의 공간이에요.</span><br><span class="dd-ai-line">풍경 영상·이미지와 배경음악은 AI로 만들었어요.</span></p>
+      <!-- v6.2 : 실시간 인원(읽기 전용 presence) — `지금 N명 머무는 중 · 정원 70명` (v6.1.2 이하의 AI 2줄 안내·이미 열린 문 문구는 제거) -->
+      <p class="dd-gate-live" id="ddGateLive" aria-live="polite"><i class="dd-gate-live-dot" aria-hidden="true"></i><span id="ddGateLiveText">지금 인원 확인 중… · 정원 70명</span></p>
     </div>
   </div>
   <div class="dd-gate-flash" aria-hidden="true"></div>
@@ -2389,8 +2395,8 @@ body.kb-open .topbar { justify-content: flex-end; }
 
   <!-- v5.6 안내 배너 (새 버전 첫 접속 시에만 · 닫으면 기억) -->
   <div id="v4Banner" class="v4-banner" hidden role="status">
-    <span class="v4-banner-txt">🌼 또똣모먼트 v6.1.2 — 이제 손글씨로 따라 쓰고, 내 손글씨가 담긴 필사 카드를 받아 보세요!</span>
-    <button id="v4BannerClose" class="v4-banner-close" type="button" aria-label="v6.1.2 안내 닫기">✕</button>
+    <span class="v4-banner-txt">🌼 또똣모먼트 v6.2 — 이제 손글씨로 따라 쓰고, 내 손글씨가 담긴 필사 카드를 받아 보세요!</span>
+    <button id="v4BannerClose" class="v4-banner-close" type="button" aria-label="v6.2 안내 닫기">✕</button>
   </div>
 
   <!-- v5.2 : 첫 입장 직후 ⋯ 버튼 옆 작은 온보딩 말풍선 (누르거나 6.5초 뒤 사라짐) -->
@@ -2560,7 +2566,7 @@ body.kb-open .topbar { justify-content: flex-end; }
           <button class="dd-link" id="drawerFeedbackBtn" type="button">💌 마음 남기기</button>
         </div>
         <button class="dd-link" id="drawerArchiveBtn" type="button">🗄 내 마음 서랍</button>
-        <span class="dd-ver-badge">v6.1.2</span>
+        <span class="dd-ver-badge">v6.2</span>
       </section>
       <!-- v5.9 : '홈 화면에 추가' 안내 옆 설치 전 서랍 내보내기 (브라우저와 홈 화면 앱 저장소 분리 안내) -->
       <div class="dd-pwa">
@@ -2813,8 +2819,8 @@ body.kb-open .topbar { justify-content: flex-end; }
       </div>
       <div class="letter-body">
         <p class="letter-line season" id="letterSeason"></p>
-        <!-- v6.0 : 가상 공간 · AI 제작 안내 1줄 (전 화면 통일 문구) -->
-        <p class="letter-ai"><span class="dd-ai-line">제주를 모티브로 만든 가상의 공간이에요.</span><br><span class="dd-ai-line">풍경 영상·이미지와 배경음악은 AI로 만들었어요.</span></p>
+        <!-- v6.2 : 가상 공간 · AI 제작 안내 + 제주어 자료 출처 (서명 위 두 줄) -->
+        <p class="letter-ai">제주의 풍경을 모티브로 한 가상의 공간이며, 영상과 음악은 AI로 만들었어요.<br>제주어 자료 출처: 제주어왓(제주학연구센터)</p>
         <p class="letter-sign">— 무늬셜 드림</p>
       </div>
     </section>
@@ -2880,9 +2886,9 @@ body.kb-open .topbar { justify-content: flex-end; }
     <button class="seat-chip" type="button" data-seat="6" aria-label="6번 자리" aria-pressed="false">6</button>
   </div>
 
-  <!-- v6.1.2 : 맨 아래 footer — © 2026 무늬셜. All rights reserved. · v6.1.2 -->
+  <!-- v6.2 : 맨 아래 footer — © 2026 무늬셜 · v6.2 · 영상·음악 AI 제작 (반투명 박스 없이 흰 글자) -->
   <footer id="siteFoot" class="site-foot" aria-label="저작권 및 버전">
-    <span class="site-foot-copy">© 2026 무늬셜. All rights reserved. · v6.1.2</span>
+    <span class="site-foot-copy">© 2026 무늬셜 · v6.2 · 영상·음악 AI 제작</span>
   </footer>
 
   <!-- v5.9 : 모바일 ↔ 밀어 보세요 힌트 (첫 방문 팝업·투어와 무관하게 따로 1회 표시) -->
@@ -4738,7 +4744,7 @@ window.DDODDOT_FIREBASE_CONFIG = window.DDODDOT_FIREBASE_CONFIG || {
 };
 
 const ROOM = { NAME: 'main', MAX_SEATED: 70, MAX_QUEUE: 10, STALE_MS: 10 * 60 * 1000, HEARTBEAT_MS: 20000, SDK: 'https://www.gstatic.com/firebasejs/10.12.0/' };
-const ROOM_BASE_TITLE = '또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.1.2';
+const ROOM_BASE_TITLE = '또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.2';
 const ROOM_READY_TITLE = '🟢 입장 가능! — 또똣모먼트';
 
 /* v5.5 : 익명 기기 키 — Firebase 익명 UID를 SHA-256 해시해 앞 16자리만 쓴다 (원본 UID·글 내용은 통계에 저장하지 않음) */
@@ -5359,7 +5365,7 @@ const LS_KEYS = {
   heartDay: 'ddoddot_heart_day_v1'
 };
 const SEEN_VERSION_KEY = 'pilssa_seen_version';
-const APP_VERSION = 'v6.1.2';
+const APP_VERSION = 'v6.2';
 const SEAT_KEY = 'ddoddot_seat_v1';
 const WIND_RESET_KEY = 'ddoddot_wind_off_v52';
 const LAMP_HINT_KEY = 'ddoddot_lamp_hint_v58';
@@ -8891,8 +8897,8 @@ function initGate() {
   function startGatePresencePeek() {
     const txt = $('ddGateLiveText'); if (!txt) return;
     const MAXS = ROOM.MAX_SEATED;
-    const safeTxt = '최대 ' + MAXS + '명 동시 입장';
-    function setLive(n) { txt.textContent = '현재 ' + n + '명 입장 · ' + safeTxt; try { window.__DD_GATE_LIVE__ = { count: n, max: MAXS, live: true }; } catch (e) {} }
+    const safeTxt = '지금 인원 확인 중… · 정원 ' + MAXS + '명';
+    function setLive(n) { txt.textContent = '지금 ' + n + '명 머무는 중 · 정원 ' + MAXS + '명'; try { window.__DD_GATE_LIVE__ = { count: n, max: MAXS, live: true }; } catch (e) {} }
     function setSafe() { txt.textContent = safeTxt; try { window.__DD_GATE_LIVE__ = { count: null, max: MAXS, live: false }; } catch (e) {} }
     (async function () {
       try {

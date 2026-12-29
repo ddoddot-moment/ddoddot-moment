@@ -1,8 +1,8 @@
-/* 또똣모먼트(DDODDOT MOMENT) v6.1.2 — 최소 Service Worker
+/* 또똣모먼트(DDODDOT MOMENT) v6.2 — 최소 Service Worker
  * · 홈 화면에 추가(PWA standalone) 가능하게 하는 최소 구성
  * · HTML 내비게이션만 네트워크 우선 + 오프라인 폴백 (영상·음악·이미지는 브라우저 기본 처리)
- * · v6.1.2: 캐시 키 ddoddot-moment-v612 — 구버전 CSS·HTML 캐시 잔존 방지 */
-const CACHE = 'ddoddot-moment-v612';
+ * · v6.2: 캐시 키 ddoddot-moment-v62 — 구버전 CSS·HTML 캐시 잔존 방지 */
+const CACHE = 'ddoddot-moment-v62';
 self.addEventListener('install', function (e) {
   self.skipWaiting();
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(['./']); }).catch(function () {}));
