@@ -3,15 +3,17 @@
 <head>
 <meta charset="utf-8">
 <link rel="manifest" href="manifest.json">
+<meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="또똣모먼트">
-<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="apple-touch-icon" sizes="192x192" href="icon-192.png">
 
 <!--
   ============================================================
-  또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.2
+  또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.3
   "설정은 숨기고, 오직 머뭄만!" — 실사 사진풍 파노라마 제주 창가
+  · v6.3: 필사 화면 간결화(키보드 열림 kb-open 시 좌상단 브랜드 + 우상단 💌·소리·⋯ 버튼 묶음 함께 숨김 · 따라 쓰기 패널에서 `← 다시 고르기` 숨기고 `← 돌아가기` 하나만 · `#customText` 포커스 이중 테두리 제거 · 문장 수집 입력 중 `오늘의 문장` 카드 숨김 · 자판 모드는 자동 완료라 `✓ 필사 완료` 버튼 숨기고 손글씨 모드에만 1개 유지 · 출처 placeholder `(선택)` 제거) · footer `© 2026 무늬셜 · v6.3 · 풍경·음악 AI 활용` · 운영자의 작은 편지 3줄+서명(가상 공간 · 주인장 기획·감성 + AI 풍경·음악 · 제주어 자료 출처) · 설치 안내 문구(`홈 화면 앱에는 기록이 안 옮겨질 수 있어요. 먼저 백업하세요.`)·버튼 `서랍 백업하기`·`앱처럼` · 조명 순서 `꺼짐(0) → 호박 촛불 · 2200K(1) → 따뜻한 전구 · 2700K(2) → 포근한 실내등 · 3200K(3)` + 1회성 `1↔2` 저장값 스왑(`ddoddot_lamp_order_v63`)·재접속 유지 · 내 마음 서랍 `백업·복원` 통합 팝업 · `전체 선택` 토글 · 선택 체크박스 + 1개 이상 선택 시에만 `삭제` + 전체/일부 확인 문구 분기 · 상단 인원 한 줄 `현재 N명 · 오늘 방문 N명` · 모든 공간 좌상단 위치 표시(`실내 · 감귤 밭` / `야외 · 버들나무` / `쉐어 테이블 · 3번 자리`) · 야외 토스트 `야외 · 장소명` 통일 · 야외 `🌳`·`야외 자리` 소제목 아이콘 없음·`버들나무` `🌿` · PWA `scope`/Apple 메타 보완 · sw 캐시 v63
   · v6.2: 대문 개편 — 상단 글자 폭에 맞춘 얇은 반투명 흰 박스(`또똣모먼트` + `좋은 글 따라 쓰며 쉬는 곳` 17px, DDODDOT MOMENT 문구 제거) · 세로 화면 배경 위치 조정(지붕 꼭대기 가림 방지) · 하단 불투명 카드 제거 → 하단으로 짙어지는 어두운 그라데이션 위 흰 글자(`어서 오세요.` / `음악 들으며 마음 녹이고 가세요.` / `문 열고 들어가기` 56px·18px / `지금 N명 머무는 중 · 정원 70명`) · `이 기기의 문은…` 안내·AI 2줄 제거 · footer `© 2026 무늬셜 · v6.2 · 영상·음악 AI 제작`(반투명 박스 제거·흰 글자) · 운영자의 작은 편지 가상 공간/AI·제주어 출처 2줄 · sw 캐시 v62
   · v6.1.2: 입장 화면 첫 인사 문구 `어서 오세요.`로 변경(또똣 뜻 설명 제거) · sw 캐시 v612
   · v6.1.1: ✍️ 손글씨 모바일 사용성 패치 — `✓ 필사 완료` 하단 고정(sticky · 카드가 짧아도 스크롤 없이 항상 보임 · 손글씨 모드 카드 높이 84dvh · 모바일 캔버스/툴바 여백 살짝 타이트) · 모바일 손가락(touch)·마우스 속도 감응 필압 강화(느리면 ×1.40 도톰 ↔ 빠르면 ×0.36 날렵 · EMA 굵기 스무딩 · 빠르게 끝난 획 테이퍼 · 짧은 점 찍기는 둥글게 유지) · S펜 실제 필압 유지 + 스무딩 결합 · sw 캐시 v611
@@ -50,7 +52,7 @@
 <meta name="theme-color" content="#FAF6F0">
 <link rel="preload" as="image" href="assets/window_W.jpg">
 <link rel="preload" as="image" href="assets/entrance_door.jpg">
-<title>또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.2</title>
+<title>또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.3</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600;700&display=swap">
@@ -2232,6 +2234,58 @@ body.kb-open .topbar { justify-content: flex-end; }
  * ============================================================ */
 /* 슬림 폭에서 `배경음악` 2택 라디오가 두 줄로 꺾이지 않게 1열로 쌓는다 (따뜻한 펠트 피아노 / 순수 치유 명상) */
 .dd-bgm-opts { grid-template-columns: 1fr; }
+
+/* ============================================================
+ * v6.3 — 필사 화면 간결 · 조명 순서(호박 촛불 2200K → 따뜻한 전구 2700K → 포근한 실내등 3200K) · 내 마음 서랍 정리 · 상단 인원 한 줄 · 위치 표시
+ * ============================================================ */
+/* 1) 키보드 열림(kb-open): 좌상단 브랜드 카드 + 우상단 💌·소리·⋯ 버튼 묶음 함께 숨김 (카드 겹침 0) · 닫히면 즉시 복구 */
+body.kb-open .top-controls { display: none !important; }
+/* 2) 따라 쓰기 패널(#panelWrite) 열림: 카드 헤더의 ← 다시 고르기 숨기고 write-meta의 ← 돌아가기 하나만 */
+body.write-tab #cardBackBtn { display: none !important; }
+/* 3) 문장 수집 입력 집중: #customText 이중 초록 테두리 제거(단일 얇은 테두리) · 입력 중 위쪽 오늘의 문장 카드 숨김 */
+#customText:focus, #customText:focus-visible { outline: none !important; box-shadow: none !important; border-color: rgba(79,111,82,0.62) !important; }
+body.kb-open #collectToday, body.collect-focus #collectToday { display: none !important; }
+/* 4) 자판 모드: 다 쓰면 자동 완료 → ✓ 필사 완료 버튼 숨김 · 손글씨 모드(.is-hand)에만 1개(sticky 하단 고정 유지) */
+#panelWrite:not(.is-hand) .write-actions #finishBtn { display: none !important; }
+/* 5) 상단 인원 한 줄: 현재 N명 · 오늘 방문 N명 (모든 폭에서 줄바꿈·말줄임표 0) */
+.brand-badge .presence { display: block; white-space: nowrap; overflow: visible; text-overflow: clip; }
+.brand-badge .presence .pulse { display: inline-block; vertical-align: middle; margin-right: 5px; }
+.presence-visits { display: inline !important; padding-left: 0 !important; font-size: inherit !important; line-height: inherit !important; white-space: nowrap; }
+.presence-visits::before { content: none !important; }
+@media (max-width: 640px) {
+  .brand-badge .presence { display: block !important; white-space: nowrap !important; overflow: visible !important; text-overflow: clip !important; }
+}
+/* 6) 위치 표시 — 모든 공간에서 내 별칭 옆에 (`실내 · 감귤 밭` / `야외 · 버들나무` / `쉐어 테이블 · 3번 자리`) · 작은 알약 칩이라 한 줄에 넣거나 줄을 넘겨도 깔끔 */
+.my-seat { display: inline-block; margin-left: 4px; padding: 0 7px; border-radius: 999px; background: rgba(141,110,99,.13); color: #5f4d40; font-weight: 600; font-size: .95em; line-height: 1.45; }
+@media (max-width: 640px) {
+  .my-nick.has-seat { flex-wrap: wrap; overflow: visible; row-gap: 0; column-gap: 2px; }
+  .my-nick.has-seat::before { display: none; }
+  .my-nick.has-seat .my-nick-main { flex: 0 0 auto; max-width: 100%; }
+  .my-nick.has-seat .my-seat { flex: 0 0 auto; }
+}
+/* 7) 내 마음 서랍 — 선택 체크박스 · 전체 선택/백업·복원/삭제 도구 · 백업·복원 작은 팝업 */
+.shelf-tools { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.shelf-tools .shelf-btn { padding: 6px 10px; }
+.shelf-btn.danger-outline { background: rgba(255,244,240,.92); border-color: rgba(180,85,63,.5); color: #9a4631; }
+.shelf-btn.danger-outline[hidden] { display: none !important; }
+.shelf-btn:disabled { opacity: .45; cursor: default; }
+.arch-item { align-items: flex-start; }
+.arch-check { flex: 0 0 auto; width: 18px; height: 18px; margin: 2px 0 0; accent-color: #6d8a63; cursor: pointer; }
+.arch-item.selected { border-color: rgba(109,138,99,.58); background: rgba(238,246,232,.92); box-shadow: 0 0 0 1px rgba(109,138,99,.22) inset; }
+.backup-mask { position: absolute; inset: 0; z-index: 9; display: flex; align-items: center; justify-content: center; padding: 18px; background: rgba(44,32,22,.32); border-radius: 22px; }
+.backup-mask[hidden] { display: none !important; }
+.backup-pop { width: min(100%, 300px); background: rgba(255,253,249,.98); border: 1px solid rgba(141,110,99,.3); border-radius: 16px; box-shadow: 0 16px 40px rgba(30,20,10,.32); padding: 14px 14px 12px; text-align: center; }
+.backup-pop-title { margin: 0 0 3px; font: 700 13.5px var(--serif); color: #5a4334; }
+.backup-pop-desc { margin: 0 0 10px; font-size: 11px; line-height: 1.45; color: #7c6a5a; word-break: keep-all; }
+.backup-pop-actions { display: flex; gap: 8px; justify-content: center; }
+.backup-pop-actions .shelf-btn { flex: 1 1 0; min-height: 40px; font-size: 12px; }
+/* 8) 조명 색온도 — 1 호박 촛불(2200K, 가장 깊은 호박빛·은은) → 2 따뜻한 전구(2700K) → 3 포근한 실내등(3200K, 가장 밝고 부드러움) */
+body.lamp-on-1 .lamp-tint { background: radial-gradient(ellipse 125% 105% at 50% 58%, rgba(255,178,90,.70) 0%, rgba(255,152,66,.50) 44%, rgba(255,134,50,.26) 76%, rgba(255,128,44,.13) 100%); opacity: .30; }
+body.lamp-on-2 .lamp-tint { background: radial-gradient(ellipse 125% 105% at 50% 58%, rgba(255,204,132,.66) 0%, rgba(255,188,110,.46) 44%, rgba(255,170,94,.24) 76%, rgba(255,166,86,.12) 100%); opacity: .42; }
+body.lamp-on-3 .lamp-tint { background: radial-gradient(ellipse 125% 105% at 50% 58%, rgba(255,226,178,.66) 0%, rgba(255,214,160,.44) 44%, rgba(255,202,142,.22) 76%, rgba(255,198,136,.12) 100%); opacity: .56; }
+body.wx-night.lamp-on-1 .lamp-tint { opacity: .36; }
+body.wx-night.lamp-on-2 .lamp-tint { opacity: .58; }
+body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
 </style>
 </head>
 <body class="wx-morning space-study wdir-W">
@@ -2372,8 +2426,10 @@ body.kb-open .topbar { justify-content: flex-end; }
         <span class="brand-caret" aria-hidden="true">▾</span>
       </div>
       <p class="brand-identity">또똣 = 제주어로 ‘따뜻함’ · 따로 또 같이, 온라인 필사관</p>
-      <div class="presence" id="presence"><i class="pulse" aria-hidden="true"></i><span class="presence-now" id="presenceText">현재 1명</span><span id="presenceMore" class="presence-more"> · 혼자 조용히 머무는 중</span><span class="presence-visits" id="presenceVisits">오늘 다녀간 인원 : 1명</span></div>
-      <div class="my-nick" id="myNickLine" aria-live="polite"><span class="my-nick-main">내 별칭 : <b id="myNickText">…</b></span><span class="my-seat" id="mySeatText" hidden> · <b id="mySeatNum">0번 자리</b></span></div>
+      <!-- v6.3 : 상단 인원 한 줄 `현재 N명 · 오늘 방문 N명` (모든 폭에서 줄꿈·말줄임표 0) -->
+      <div class="presence" id="presence"><i class="pulse" aria-hidden="true"></i><span class="presence-now" id="presenceText">현재 1명</span><span class="presence-visits" id="presenceVisits"> · 오늘 방문 1명</span></div>
+      <!-- v6.3 : 모든 공간에서 내 별칭 옆에 현재 위치(`실내 · 감귤 밭` / `야외 · 버들나무` / `쉐어 테이블 · 3번 자리`) -->
+      <div class="my-nick" id="myNickLine" aria-live="polite"><span class="my-nick-main">내 별칭 : <b id="myNickText">…</b></span><span class="my-seat" id="mySeatText" hidden><b id="mySeatNum"></b></span></div>
     </div>
     <div class="top-controls">
       <span id="timerChip" class="timer-chip" hidden aria-live="off">⏱ 00:00</span>
@@ -2395,8 +2451,8 @@ body.kb-open .topbar { justify-content: flex-end; }
 
   <!-- v5.6 안내 배너 (새 버전 첫 접속 시에만 · 닫으면 기억) -->
   <div id="v4Banner" class="v4-banner" hidden role="status">
-    <span class="v4-banner-txt">🌼 또똣모먼트 v6.2 — 이제 손글씨로 따라 쓰고, 내 손글씨가 담긴 필사 카드를 받아 보세요!</span>
-    <button id="v4BannerClose" class="v4-banner-close" type="button" aria-label="v6.2 안내 닫기">✕</button>
+    <span class="v4-banner-txt">🌼 또똣모먼트 v6.3 — 필사 화면은 더 간결하게, 조명은 더 따뜻하게, 내 마음 서랍은 더 편하게!</span>
+    <button id="v4BannerClose" class="v4-banner-close" type="button" aria-label="v6.3 안내 닫기">✕</button>
   </div>
 
   <!-- v5.2 : 첫 입장 직후 ⋯ 버튼 옆 작은 온보딩 말풍선 (누르거나 6.5초 뒤 사라짐) -->
@@ -2427,9 +2483,10 @@ body.kb-open .topbar { justify-content: flex-end; }
                 <label class="dd-radio"><input type="radio" name="dd-wdir" value="M"><span>🏡 청보리</span></label>
               </div>
             </div>
-            <label class="dd-radio dd-space-top"><input type="radio" name="dd-space-top" value="outdoor"><span>🌿 야외</span></label>
+            <label class="dd-radio dd-space-top"><input type="radio" name="dd-space-top" value="outdoor"><span>🌳 야외</span></label>
             <div class="dd-sub dd-sub-inline" id="subOutdoor" hidden>
-              <div class="dd-sub-title">🌿 야외 자리</div>
+              <!-- v6.3 : 야외 아이콘 중복 해소 — 야외 🌳 / 야외 자리 소제목 아이콘 없음 / 버들나무 🌿 -->
+              <div class="dd-sub-title">야외 자리</div>
               <div class="dd-radio-grid" role="radiogroup" aria-label="야외 자리">
                 <label class="dd-radio"><input type="radio" name="dd-outdoor" value="willow"><span>🌿 버들나무</span></label>
                 <label class="dd-radio"><input type="radio" name="dd-outdoor" value="canola"><span>🌼 유채꽃밭</span></label>
@@ -2476,9 +2533,10 @@ body.kb-open .topbar { justify-content: flex-end; }
         <summary>💡 조명 <span class="dd-acc-sum" id="sumLamp">꺼짐</span></summary>
         <div class="dd-acc-body">
           <div class="dd-radio-grid dd-radio-grid-1" role="radiogroup" aria-label="조명 색온도">
+            <!-- v6.3 : 조명 순서 꺼짐(0) → 호박 촛불 · 2200K(1) → 따뜻한 전구 · 2700K(2) → 포근한 실내등 · 3200K(3) -->
             <label class="dd-radio"><input type="radio" name="dd-lamp" value="0"><span>꺼짐</span></label>
-            <label class="dd-radio"><input type="radio" name="dd-lamp" value="1"><span>따뜻한 전구 · 2700K</span></label>
-            <label class="dd-radio"><input type="radio" name="dd-lamp" value="2"><span>호박 촛불 · 2200K</span></label>
+            <label class="dd-radio"><input type="radio" name="dd-lamp" value="1"><span>호박 촛불 · 2200K</span></label>
+            <label class="dd-radio"><input type="radio" name="dd-lamp" value="2"><span>따뜻한 전구 · 2700K</span></label>
             <label class="dd-radio"><input type="radio" name="dd-lamp" value="3"><span>포근한 실내등 · 3200K</span></label>
           </div>
           <p class="dd-sub-note">화면의 스탠드를 눌러도 켜지고 꺼져요.</p>
@@ -2566,13 +2624,14 @@ body.kb-open .topbar { justify-content: flex-end; }
           <button class="dd-link" id="drawerFeedbackBtn" type="button">💌 마음 남기기</button>
         </div>
         <button class="dd-link" id="drawerArchiveBtn" type="button">🗄 내 마음 서랍</button>
-        <span class="dd-ver-badge">v6.2</span>
+        <span class="dd-ver-badge">v6.3</span>
       </section>
       <!-- v5.9 : '홈 화면에 추가' 안내 옆 설치 전 서랍 내보내기 (브라우저와 홈 화면 앱 저장소 분리 안내) -->
+      <!-- v6.3 : 설치 안내 문구·버튼 — `앱처럼` · 홈 화면 앱 기록 분리 경고 · `서랍 백업하기` -->
       <div class="dd-pwa">
-        <p class="dd-pwa-note">📲 크롬·사파리에서 열어 ‘홈 화면에 추가’하면 주소창 없이 전체 화면 앱처럼 열려요.</p>
-        <p class="dd-pwa-warn">사파리 등 브라우저와 홈 화면 앱은 저장소가 분리될 수 있어요. 설치 전에 내 마음 서랍을 내보내 두면 안전해요.</p>
-        <button class="mini dd-pwa-export" id="drawerPwaExportBtn" type="button">⬇ 설치 전 서랍 내보내기</button>
+        <p class="dd-pwa-note">📲 크롬·사파리에서 열어 ‘홈 화면에 추가’하면 주소창 없이 앱처럼 열려요.</p>
+        <p class="dd-pwa-warn">홈 화면 앱에는 기록이 안 옮겨질 수 있어요. 먼저 백업하세요.</p>
+        <button class="mini dd-pwa-export" id="drawerPwaExportBtn" type="button">서랍 백업하기</button>
       </div>
     </div>
   </aside>
@@ -2661,7 +2720,7 @@ body.kb-open .topbar { justify-content: flex-end; }
         </div>
         <label class="custom-src-row">
           <span class="custom-src-label">출처 (선택)</span>
-          <input id="customSrc" class="custom-src-input" type="text" maxlength="60" placeholder="책제목·작가 등을 적으면 필사카드에 반영돼요 (선택)" autocomplete="off" spellcheck="false">
+          <input id="customSrc" class="custom-src-input" type="text" maxlength="60" placeholder="책제목·작가 등을 적으면 필사카드에 반영돼요" autocomplete="off" spellcheck="false">
         </label>
         <div class="custom-foot">
           <span id="customCount" class="cnt">0 / 140</span>
@@ -2794,17 +2853,29 @@ body.kb-open .topbar { justify-content: flex-end; }
         <button id="segArchive" class="seg-btn active" type="button" role="tab" aria-selected="true">✍️ 수집한 문장 <span id="archSegCount" class="cnt">0</span></button>
         <button id="segDrawer" class="seg-btn" type="button" role="tab" aria-selected="false">🕊 마음 한 줄 <span id="drawerCount" class="cnt">0</span></button>
       </div>
-      <!-- v5.8 : #4 기기 백업 안내 + 내보내기/불러오기 — '공간 설정 > 내 마음 서랍' 안으로 -->
+      <!-- v6.3 : 내 마음 서랍 정리 — `전체 선택` 토글 · `백업·복원` 통합 버튼(작은 팝업) · 1개 이상 선택 시에만 보이는 `삭제` -->
       <div class="shelf-bar" id="shelfBar">
         <p class="shelf-note" id="shelfNotice">이 기기에만 저장돼요. 기기를 옮길 땐 미리 백업해 주세요.</p>
-        <div class="shelf-backup">
-          <button class="mini shelf-btn" id="shelfExportBtn" type="button">⬇ 내보내기</button>
-          <button class="mini shelf-btn" id="shelfImportBtn" type="button">⬆ 불러오기</button>
+        <div class="shelf-tools" id="shelfTools">
+          <button class="mini shelf-btn" id="shelfSelectAllBtn" type="button" aria-pressed="false">전체 선택</button>
+          <button class="mini shelf-btn" id="shelfBackupBtn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="backupPop">💾 백업·복원</button>
+          <button class="mini shelf-btn danger-outline" id="shelfDeleteBtn" type="button" hidden>🗑 삭제 <span id="shelfSelCount">0</span></button>
         </div>
       </div>
       <div id="drawerStaySummary" class="drawer-stay-summary" hidden></div>
       <div id="archList" class="arch-list"></div>
       <div id="drawerList" class="arch-list" hidden></div>
+      <!-- v6.3 : 백업·복원 — 작은 오버레이 팝업(내보내기 / 불러오기) -->
+      <div class="backup-mask" id="backupMask" hidden>
+        <div class="backup-pop" id="backupPop" role="dialog" aria-modal="true" aria-labelledby="backupPopTitle">
+          <p class="backup-pop-title" id="backupPopTitle">💾 백업·복원</p>
+          <p class="backup-pop-desc">내 마음 서랍을 파일 하나로 내보내거나, 내보낸 파일을 불러와 합쳐요.</p>
+          <div class="backup-pop-actions">
+            <button class="mini shelf-btn" id="shelfExportBtn" type="button">⬇ 내보내기</button>
+            <button class="mini shelf-btn" id="shelfImportBtn" type="button">⬆ 불러오기</button>
+          </div>
+        </div>
+      </div>
     </section>
   </div>
   <input id="importFile" type="file" accept=".json,application/json" hidden aria-hidden="true" tabindex="-1">
@@ -2819,8 +2890,8 @@ body.kb-open .topbar { justify-content: flex-end; }
       </div>
       <div class="letter-body">
         <p class="letter-line season" id="letterSeason"></p>
-        <!-- v6.2 : 가상 공간 · AI 제작 안내 + 제주어 자료 출처 (서명 위 두 줄) -->
-        <p class="letter-ai">제주의 풍경을 모티브로 한 가상의 공간이며, 영상과 음악은 AI로 만들었어요.<br>제주어 자료 출처: 제주어왓(제주학연구센터)</p>
+        <!-- v6.3 : 가상 공간 · AI 활용 안내 + 제주어 자료 출처 (서명 위 3줄 + 서명 1줄 = 4줄) -->
+        <p class="letter-ai">제주의 풍경을 모티브로 만든 가상의 공간이에요.<br>주인장의 기획·감성에 AI로 풍경과 음악을 더했어요.<br>제주어 자료 출처: 제주어왓(제주학연구센터)</p>
         <p class="letter-sign">— 무늬셜 드림</p>
       </div>
     </section>
@@ -2886,9 +2957,9 @@ body.kb-open .topbar { justify-content: flex-end; }
     <button class="seat-chip" type="button" data-seat="6" aria-label="6번 자리" aria-pressed="false">6</button>
   </div>
 
-  <!-- v6.2 : 맨 아래 footer — © 2026 무늬셜 · v6.2 · 영상·음악 AI 제작 (반투명 박스 없이 흰 글자) -->
+  <!-- v6.3 : 맨 아래 footer — © 2026 무늬셜 · v6.3 · 풍경·음악 AI 활용 (반투명 박스 없이 흰 글자) -->
   <footer id="siteFoot" class="site-foot" aria-label="저작권 및 버전">
-    <span class="site-foot-copy">© 2026 무늬셜 · v6.2 · 영상·음악 AI 제작</span>
+    <span class="site-foot-copy">© 2026 무늬셜 · v6.3 · 풍경·음악 AI 활용</span>
   </footer>
 
   <!-- v5.9 : 모바일 ↔ 밀어 보세요 힌트 (첫 방문 팝업·투어와 무관하게 따로 1회 표시) -->
@@ -3025,13 +3096,14 @@ const SPACES = {
   },
   willow: {
     id: 'willow', name: '버들나무', emoji: '🌿', genre: '쉼의 수필', outdoor: true,
-    enterToast: '🌿 야외 · 버들나무 — 버들나무 아래로 나와 바람을 맞아요',
+    enterToast: '🌳 야외 · 버들나무 — 버들나무 아래로 나와 바람을 맞아요',
     reward: { name: '버들강아지', emoji: '🌿', statUnit: '버들강아지',
       doneMsg: '버들가지에 하얀 버들강아지가 하나 피었어요.',
       toast: '🌿 버들가지에 버들강아지 +1' }
   },
   canola: {
     id: 'canola', name: '유채꽃밭', emoji: '🌼', genre: '짧은 시 · 제주어', outdoor: true,
+    enterToast: '🌳 야외 · 유채꽃밭 — 노란 유채꽃이 가득 펼쳐졌어요',
     reward: { name: '유채꽃', emoji: '🌼', statUnit: '유채꽃',
       doneMsg: '유채꽃밭에 노란 꽃송이가 하나 더 피었어요.',
       toast: '🌼 유채꽃밭에 꽃 +1' }
@@ -4096,11 +4168,12 @@ const ART_IW = 1344, ART_IH = 756;
 const WM_PORTRAIT_ANCHOR = 0.67;
 
 /* v5.4 : 조명 ON(1~3단계) — 가짜 스폿 불빛 없이 전체 프레임 색온도·밝기만 은은하고 따뜻하게 (CSS .lamp-tint + .art-frame filter) */
+/* v6.3 : 조명 순서 꺼짐(0) → 호박 촛불 · 2200K(1) → 따뜻한 전구 · 2700K(2) → 포근한 실내등 · 3200K(3) */
 const LAMP_LEVELS = [
   { name: '꺼짐' },
-  { name: '따뜻한 전구 (2700K)' },
-  { name: '호박 촛불 (2200K)' },
-  { name: '포근한 실내등 (3200K)' }
+  { name: '호박 촛불 · 2200K' },
+  { name: '따뜻한 전구 · 2700K' },
+  { name: '포근한 실내등 · 3200K' }
 ];
 
 /* 좌표는 사진(1344×756) 안의 비율(0~1)
@@ -4744,7 +4817,7 @@ window.DDODDOT_FIREBASE_CONFIG = window.DDODDOT_FIREBASE_CONFIG || {
 };
 
 const ROOM = { NAME: 'main', MAX_SEATED: 70, MAX_QUEUE: 10, STALE_MS: 10 * 60 * 1000, HEARTBEAT_MS: 20000, SDK: 'https://www.gstatic.com/firebasejs/10.12.0/' };
-const ROOM_BASE_TITLE = '또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.2';
+const ROOM_BASE_TITLE = '또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.3';
 const ROOM_READY_TITLE = '🟢 입장 가능! — 또똣모먼트';
 
 /* v5.5 : 익명 기기 키 — Firebase 익명 UID를 SHA-256 해시해 앞 16자리만 쓴다 (원본 UID·글 내용은 통계에 저장하지 않음) */
@@ -5365,10 +5438,12 @@ const LS_KEYS = {
   heartDay: 'ddoddot_heart_day_v1'
 };
 const SEEN_VERSION_KEY = 'pilssa_seen_version';
-const APP_VERSION = 'v6.2';
+const APP_VERSION = 'v6.3';
 const SEAT_KEY = 'ddoddot_seat_v1';
 const WIND_RESET_KEY = 'ddoddot_wind_off_v52';
 const LAMP_HINT_KEY = 'ddoddot_lamp_hint_v58';
+/* v6.3 : 조명 순서 변경(1↔2) 1회성 마이그레이션 플래그 — 있으면 다시 스왑하지 않는다 */
+const LAMP_ORDER_KEY = 'ddoddot_lamp_order_v63';
 /* ============================================================
  * v5.7 : 랜덤 제주·필사 별칭 (형용사 12 × 명사 12 = 144가지)
  *   · 개인정보·로·인 0 — v5.7.1 : 탭을 새로 열어 방문할 때마다 새 별칭 (sessionStorage ddoddot_nick_session_v1)
@@ -5403,14 +5478,22 @@ function getMyNick() {
   }
   return myNick;
 }
-/* v6.0 : 좌상단 현황판 — 쉐어 테이블이고 자리를 골랐을 때만 `· N번 자리` 실시간 표시 */
+/* v6.3 : 좌상단 현황판 — 모든 공간에서 내 별칭 옆에 현재 위치를 표시
+ *   · 실내(창가) → `실내 · 감귤 밭` / 야외 → `야외 · 버들나무` · `야외 · 유채꼴밭` / 쉐어 테이블 → `쉐어 테이블 · 3번 자리` */
+function myLocationText() {
+  if (state.space === 'study') { const w = WINDOWS[state.windowDir] || WINDOWS.W; return '실내 · ' + w.name; }
+  if (state.space === 'willow' || state.space === 'canola') { const sp = SPACES[state.space]; return '야외 · ' + sp.name; }
+  if (state.space === 'share') return (state.shareSeat >= 1 && state.shareSeat <= 6) ? ('쉐어 테이블 · ' + state.shareSeat + '번 자리') : '쉐어 테이블';
+  return '';
+}
 function renderMySeatText() {
   const wrap = $('mySeatText'), num = $('mySeatNum');
   if (!wrap) return;
-  const on = (state.space === 'share' && state.shareSeat >= 1 && state.shareSeat <= 6);
-  if (num) num.textContent = on ? (state.shareSeat + '번 자리') : '';
+  const txt = myLocationText();
+  const on = !!txt;
+  if (num) num.textContent = txt;
   wrap.hidden = !on;
-  /* v6.0 : 자리 표시가 붙어도 별칭이 잘리지 않게 — 좁은 화면에선 좌상단 카드에서 꽃 아이콘을 내리고 자리 표시는 아래 줄로 자연스럽게 */
+  /* 자리·위치 표시가 붙어도 별칭이 잘리지 않게 — 좁은 화면에선 꽃 아이콘을 내리고 위치 표시는 아래 줄로 자연스럽게 */
   const line = $('myNickLine'); if (line) line.classList.toggle('has-seat', on);
   try { if (state.entered) syncMobileTopSpacing(); } catch (e) {}
 }
@@ -5562,6 +5645,19 @@ const _stayRaw = store.get(LS_KEYS.stay, null) || {};
 /* v5.2 : 바람 소리 기본 OFF 1회성 리셋 — 기존 사용자에게도 한 번만 적용 */
 const _windResetDone = (function () { try { return localStorage.getItem(WIND_RESET_KEY) === '1'; } catch (e) { return false; } })();
 const _startTrack = (_prefs.bgmTrack === 'meditation') ? 'meditation' : 'piano';
+/* v6.3 : 저장된 lampLevel 1↔2 스왑 — ddoddot_lamp_order_v63 플래그가 없을 때만 1회 실행 (재접속 시 재스왑 0) */
+const _lampInit = (function () {
+  let lv = (typeof _prefs.lampLevel === 'number' && _prefs.lampLevel >= 0 && _prefs.lampLevel <= 3) ? Math.floor(_prefs.lampLevel) : 0;
+  let flag = null;
+  try { flag = localStorage.getItem(LAMP_ORDER_KEY); } catch (e) { flag = null; }
+  if (!flag) {
+    if (lv === 1 || lv === 2) lv = (lv === 1) ? 2 : 1;
+    _prefs.lampLevel = lv;
+    try { store.set(LS_KEYS.prefs, _prefs); } catch (e) {}
+    try { localStorage.setItem(LAMP_ORDER_KEY, '1'); } catch (e) {}
+  }
+  return { level: lv, migrated: !flag };
+})();
 
 const state = {
   /* v5.2 : 입장 영상 마지막 장면(검질 창가) 그대로 유지 — 이번 방문은 항상 study + 감질 밭(W)으로 시작 */
@@ -5573,7 +5669,7 @@ const state = {
   weatherManual: !!(readSeenVersion() === APP_VERSION && _prefs.weatherManual === true && WEATHERS[_prefs.weather]),
   focus: !!_prefs.focus,
   windowOpen: !!_prefs.windowOpen,
-  lampLevel: 0,
+  lampLevel: _lampInit.level,
   shareSeat: (function () { try { const v = parseInt(localStorage.getItem(SEAT_KEY), 10); return (v >= 1 && v <= 6) ? v : 0; } catch (e) { return 0; } })(),
   lastOutdoor: 'willow',
   slot: slotForHour(_now0.getHours()),
@@ -5791,7 +5887,7 @@ function dailyIndexFor(list, d, slotId) {
 function savePrefs() {
   store.set(LS_KEYS.prefs, {
     space: state.space, windowDir: state.windowDir, weather: state.weather, weatherManual: !!state.weatherManual, focus: state.focus,
-    windowOpen: state.windowOpen,
+    windowOpen: state.windowOpen, lampLevel: state.lampLevel,
     pianoOn: state.sound.pianoOn, pianoVol: state.sound.pianoVol, bgmTrack: state.sound.track,
     windOn: state.sound.windOn, wind: state.sound.wind,
     rainOn: state.sound.rainOn, rain: state.sound.rain,
@@ -5851,11 +5947,9 @@ function renderPresence() {
   const n = coPresence.count();
   const el = $('presenceText');
   if (el) el.textContent = '현재 ' + n + '명';
-  const more = $('presenceMore');
-  if (more) more.textContent = n > 1 ? ' · 함께 조용히 머무는 중' : ' · 혼자 조용히 머무는 중';
-  /* v5.8 : #12 모바일 좌상단 3줄 — 현재 N명 / 오늘 다녀간 인원 : N명 / 내 별칭 : OOO */
+  /* v6.3 : 상단 인원 한 줄 — `현재 N명 · 오늘 방문 N명` (모든 폭에서 줄꿈·말줄임표 0) */
   const pv = $('presenceVisits');
-  if (pv) pv.textContent = '오늘 다녀간 인원 : ' + coPresence.visitCount() + '명';
+  if (pv) pv.textContent = ' · 오늘 방문 ' + coPresence.visitCount() + '명';
   renderMyNick();
   try { syncMobileTopSpacing(); } catch (e) {}
   document.body.classList.toggle('multi-presence', n > 1);
@@ -6108,11 +6202,14 @@ function initKeyboardCompact() {
     }, 260);
   });
   document.addEventListener('focusin', function (e) {
+    /* v6.3 : 문장 수집 입력칸(#customText) 포커스 중 위쪽 `오늘의 문장` 카드 숨김 (키보드 축소가 없는 넓은 화면에서도) */
+    if (e.target && e.target.id === 'customText') document.body.classList.add('collect-focus');
     if (!kbIsEditable(e.target)) return;
     if (!document.body.classList.contains('kb-open')) kbBaseH = kbViewportHeight();
     setTimeout(scheduleKeyboardState, 60);
   });
-  document.addEventListener('focusout', function () {
+  document.addEventListener('focusout', function (e) {
+    if (e.target && e.target.id === 'customText') document.body.classList.remove('collect-focus');
     setTimeout(function () {
       if (!kbIsEditable(document.activeElement)) { kbBaseH = kbViewportHeight(); scheduleKeyboardState(); }
     }, 90);
@@ -6204,7 +6301,7 @@ function updateDrawerSums() {
   if (ss) {
     const grp = spaceGroupOf(state.space);
     if (grp === 'indoor') { const w = WINDOWS[state.windowDir]; ss.textContent = '🏠 실내 (창가)' + (w ? ' · ' + w.emoji + ' ' + w.name : ''); }
-    else if (grp === 'outdoor') { const sp0 = SPACES[state.space]; ss.textContent = '🌿 야외 · ' + sp0.emoji + ' ' + sp0.name; }
+    else if (grp === 'outdoor') { const sp0 = SPACES[state.space]; ss.textContent = '🌳 야외 · ' + sp0.emoji + ' ' + sp0.name; }
     else ss.textContent = '🪑 쉐어 테이블' + (state.shareSeat ? ' · ' + state.shareSeat + '번 자리' : '');
   }
   const wx = WEATHERS[state.weather]; const sx = $('sumWx'); if (sx && wx) sx.textContent = wx.emoji + ' ' + wx.label;
@@ -6525,11 +6622,15 @@ function persistSettleDraft() { const dn = $('drawerNote'); saveDraftField('sett
 
 /* v5.9 : 덮어쓰기 확인 모달 — "작성 중인 글을 바꿀까요?" (인라인 확인 모달 · 그대로 두기/바꾸기) */
 let confirmCb = null;
-function askConfirm(title, desc, onYes) {
+function askConfirm(title, desc, onYes, okText, cancelText) {
   confirmCb = (typeof onYes === 'function') ? onYes : null;
   const t = $('confirmTitle'), d = $('confirmDesc');
   if (t && title) t.textContent = title;
   if (d) d.textContent = desc || '';
+  /* v6.3 : 확인 문구에 맞춰 버튼 이름을 바꿀 수 있다 (기본값은 기존대로 그대로 두기 / 바꾸기) */
+  const yes = $('confirmYes'), no = $('confirmNo');
+  if (yes) yes.textContent = okText || '바꾸기';
+  if (no) no.textContent = cancelText || '그대로 두기';
   const m = $('confirmModal'); if (m) m.hidden = false;
 }
 function closeConfirm(ok) {
@@ -6635,8 +6736,9 @@ function setComfortBtn(open) {
   btn.setAttribute('aria-label', open ? '위로 한 줄 닫기' : '위로 한 줄 받기');
 }
 /* v6.0 : 출처 입력칸 placeholder — 넓은 화면은 전체 문장, 좁은 모바일은 잘리지 않게 간결한 1줄 */
-const SRC_PH_FULL = '책제목·작가 등을 적으면 필사카드에 반영돼요 (선택)';
-const SRC_PH_SHORT = '책·작가 입력 시 카드 반영 (선택)';
+/* v6.3 : 출처 입력칸 placeholder 꿀의 `(선택)` 중복 제거 (라벨 `출처 (선택)`이 이미 있음) */
+const SRC_PH_FULL = '책제목·작가 등을 적으면 필사카드에 반영돼요';
+const SRC_PH_SHORT = '책·작가 입력 시 카드 반영';
 function applySrcPlaceholder() {
   const cs = $('customSrc'); if (!cs) return;
   cs.placeholder = ((window.innerWidth || 0) >= 440) ? SRC_PH_FULL : SRC_PH_SHORT;
@@ -7040,6 +7142,7 @@ function setLampLevel(lv, opts) {
   if (api3d) api3d.setLampLevel(state.lampLevel);
   applyLampUI();
   updateLampHint();
+  try { savePrefs(); } catch (e) {}
   if (!opts.silent) {
     const name = LAMP_LEVELS[state.lampLevel].name;
     if (state.lampLevel === 0) toast('💡 조명을 껐어요', 1400);
@@ -7078,6 +7181,8 @@ function setCardCollapsed(collapsed, opts) {
 function setTab(name) {
   /* v5.5 : `오늘의 문장 / 내 문장` 탭 삭제 — 내부 패널 전환만 담당 (`today` = 마음 챙김·오늘의 문장, `custom` = 📖 문장 수집 내 문장 적기) */
   state.tab = name;
+  /* v6.3 : 따라 쓰기 패널 열림 동안 카드 헤더의 `← 다시 고르기` 숨김 (← 돌아가기 하나만) */
+  document.body.classList.toggle('write-tab', name === 'write');
   $('panelToday').hidden = name !== 'today';
   $('panelCustom').hidden = name !== 'custom';
   $('panelWrite').hidden = name !== 'write';
@@ -7740,6 +7845,78 @@ function saveDrawerEntry() {
   /* v6.0 : 저장 토스트 문구 통일 — `내 마음 서랍에 담았어요` */
   toast('내 마음 서랍에 담았어요', 1800);
 }
+/* ============================================================
+ * v6.3 : 내 마음 서랍 정리 — 항목 선택(체크박스) · 전체 선택 토글 · 백업·복원 팝업 · 선택 삭제(확인 문구 분기)
+ * ============================================================ */
+const shelfSel = { archive: new Set(), drawer: new Set() };
+function shelfSegNow() { const d = $('segDrawer'); return (d && d.classList.contains('active')) ? 'drawer' : 'archive'; }
+function shelfKeyOf(x) { return (x && x.id) ? ('id:' + String(x.id)) : shelfItemKey(x); }
+function shelfListOf(seg) { return seg === 'drawer' ? state.drawer : state.archive; }
+function pruneShelfSel(seg) {
+  const present = new Set();
+  shelfListOf(seg).forEach(function (x) { present.add(shelfKeyOf(x)); });
+  shelfSel[seg].forEach(function (k) { if (!present.has(k)) shelfSel[seg].delete(k); });
+}
+function makeShelfCheck(seg, key, item) {
+  const cb = document.createElement('input');
+  cb.type = 'checkbox'; cb.className = 'arch-check';
+  cb.checked = shelfSel[seg].has(key);
+  cb.setAttribute('aria-label', '이 기록 선택');
+  cb.addEventListener('change', function () {
+    if (cb.checked) shelfSel[seg].add(key); else shelfSel[seg].delete(key);
+    item.classList.toggle('selected', cb.checked);
+    updateShelfSelectionUI();
+  });
+  return cb;
+}
+function updateShelfSelectionUI() {
+  const seg = shelfSegNow();
+  pruneShelfSel(seg);
+  const list = shelfListOf(seg); const n = shelfSel[seg].size; const total = list.length;
+  const all = total > 0 && n === total;
+  const sa = $('shelfSelectAllBtn');
+  if (sa) { sa.textContent = all ? '선택 해제' : '전체 선택'; sa.setAttribute('aria-pressed', all ? 'true' : 'false'); sa.disabled = (total === 0); }
+  const del = $('shelfDeleteBtn');
+  if (del) { del.hidden = (n === 0); const c = $('shelfSelCount'); if (c) c.textContent = n ? String(n) : ''; }
+  const bp = $('shelfBackupBtn'); const mask = $('backupMask');
+  if (bp) bp.setAttribute('aria-expanded', (mask && !mask.hidden) ? 'true' : 'false');
+}
+function toggleShelfSelectAll() {
+  const seg = shelfSegNow(); const list = shelfListOf(seg);
+  if (!list.length) return;
+  const all = shelfSel[seg].size === list.length;
+  shelfSel[seg] = new Set();
+  if (!all) list.forEach(function (x) { shelfSel[seg].add(shelfKeyOf(x)); });
+  if (seg === 'drawer') renderDrawerList(); else renderArchive();
+}
+function closeBackupPop() {
+  const m = $('backupMask'); if (m) m.hidden = true;
+  const bp = $('shelfBackupBtn'); if (bp) bp.setAttribute('aria-expanded', 'false');
+}
+function openBackupPop() {
+  const m = $('backupMask'); if (m) m.hidden = false;
+  const bp = $('shelfBackupBtn'); if (bp) bp.setAttribute('aria-expanded', 'true');
+}
+function deleteShelfSelected() {
+  const seg = shelfSegNow(); const list = shelfListOf(seg);
+  pruneShelfSel(seg);
+  const n = shelfSel[seg].size; if (!n) return;
+  const all = (n === list.length);
+  const what = (seg === 'drawer') ? '마음 한 줄' : '문장';
+  const unit = (seg === 'drawer') ? '개' : '편';
+  const title = all ? '전체 내용이 삭제됩니다. 그래도 삭제할까요?' : '선택한 항목을 삭제할까요?';
+  const desc = all ? (what + ' ' + n + unit + '을 모두 삭제해요. 되돌릴 수 없어요.') : ('선택한 ' + what + ' ' + n + unit + '을 삭제해요. 되돌릴 수 없어요.');
+  askConfirm(title, desc, function () {
+    const sel = shelfSel[seg];
+    for (let i = list.length - 1; i >= 0; i--) { if (sel.has(shelfKeyOf(list[i]))) list.splice(i, 1); }
+    if (seg === 'drawer') { state.drawer = list; store.set(LS_KEYS.drawer, state.drawer); }
+    else { saveArchive(); }
+    shelfSel[seg] = new Set();
+    updateShelfCounts(); updateStatUI();
+    if (seg === 'drawer') renderDrawerList(); else renderArchive();
+    toast('내 마음 서랍에서 ' + n + '개를 지웠어요');
+  }, '삭제', '취소');
+}
 function renderDrawerList() {
   const list = $('drawerList'); if (!list) return;
   list.innerHTML = '';
@@ -7747,12 +7924,15 @@ function renderDrawerList() {
     const emp = document.createElement('div'); emp.className = 'arch-empty';
     emp.textContent = '아직 마음 한 줄이 없어요.\n지금 스치는 생각을 한 줄 적어 담아 보세요. 이 서랍은 이 기기의 나만 봅니다.';
     emp.style.whiteSpace = 'pre-line'; list.appendChild(emp);
-    updateShelfCounts();
+    updateShelfCounts(); updateShelfSelectionUI();
     return;
   }
   for (let i = 0; i < state.drawer.length; i++) {
     const d = state.drawer[i];
+    const key = shelfKeyOf(d);
     const item = document.createElement('article'); item.className = 'arch-item drawer-item'; item.setAttribute('data-id', d.id || '');
+    if (shelfSel.drawer.has(key)) item.classList.add('selected');
+    item.appendChild(makeShelfCheck('drawer', key, item));
     const main = document.createElement('div'); main.className = 'arch-main';
     const meta = document.createElement('div'); meta.className = 'arch-meta';
     const dateSpan = document.createElement('span'); dateSpan.textContent = fmtDateShort(d.dateISO); meta.appendChild(dateSpan);
@@ -7771,23 +7951,10 @@ function renderDrawerList() {
       const q = document.createElement('p'); q.className = 'arch-text drawer-quote'; q.textContent = '“' + (d.text || '') + '”'; main.appendChild(q);
       const src = document.createElement('div'); src.className = 'arch-src'; src.textContent = '— ' + (d.src || '또똣모먼트'); main.appendChild(src);
     }
-    const acts = document.createElement('div'); acts.className = 'arch-actions';
-    const delB = document.createElement('button'); delB.className = 'mini'; delB.type = 'button'; delB.textContent = '🗑 지우기';
-    delB.addEventListener('click', function () { item.classList.add('confirming'); });
-    acts.appendChild(delB); main.appendChild(acts);
-    const cf = document.createElement('div'); cf.className = 'arch-confirm';
-    const qt = document.createElement('span'); qt.textContent = '이 한 줄 기록을 지울까요?';
-    const noB = document.createElement('button'); noB.className = 'mini'; noB.type = 'button'; noB.textContent = '취소';
-    noB.addEventListener('click', function () { item.classList.remove('confirming'); });
-    const yesB = document.createElement('button'); yesB.className = 'mini danger'; yesB.type = 'button'; yesB.textContent = '지우기';
-    yesB.addEventListener('click', function () {
-      for (let k = 0; k < state.drawer.length; k++) { if (state.drawer[k].id === d.id) { state.drawer.splice(k, 1); break; } }
-      store.set(LS_KEYS.drawer, state.drawer); updateShelfCounts(); updateStatUI(); renderDrawerList(); toast('내 마음 서랍에서 지웠어요');
-    });
-    cf.appendChild(qt); cf.appendChild(noB); cf.appendChild(yesB); main.appendChild(cf);
+    /* v6.3 : 항목별 지우기 버튼 삭제 → 체크박스로 고른 뒤 상단 `삭제` 버튼으로 한 번에 */
     item.appendChild(main); list.appendChild(item);
   }
-  updateShelfCounts();
+  updateShelfCounts(); updateShelfSelectionUI();
 }
 function setArchiveSeg(which) {
   const isArch = which !== 'drawer';
@@ -7797,8 +7964,9 @@ function setArchiveSeg(which) {
   $('archList').hidden = !isArch; $('drawerList').hidden = isArch;
   const at = $('archTitle'); if (at) at.textContent = '🗄 내 마음 서랍';
   const ds = $('drawerStaySummary'); if (ds) { ds.hidden = isArch; if (!isArch) updateStayUI(); }
+  closeBackupPop();
   if (isArch) renderArchive(); else renderDrawerList();
-  updateShelfCounts();
+  updateShelfCounts(); updateShelfSelectionUI();
 }
 
 /* ============================================================
@@ -8018,12 +8186,15 @@ function renderArchive() {
   if (!state.archive.length) {
     const emp = document.createElement('div'); emp.className = 'arch-empty';
     emp.textContent = '아직 수집한 문장이 없어요.\n마음에 드는 문장을 적거나 따라 쓰면 이곳에 모아져요.';
-    emp.style.whiteSpace = 'pre-line'; list.appendChild(emp); updateShelfCounts();
+    emp.style.whiteSpace = 'pre-line'; list.appendChild(emp); updateShelfCounts(); updateShelfSelectionUI();
     return;
   }
   for (let i = 0; i < state.archive.length; i++) {
     const e = state.archive[i];
+    const key = shelfKeyOf(e);
     const item = document.createElement('article'); item.className = 'arch-item'; item.setAttribute('data-id', e.id || '');
+    if (shelfSel.archive.has(key)) item.classList.add('selected');
+    item.appendChild(makeShelfCheck('archive', key, item));
     if (e.thumb) { const img = document.createElement('img'); img.className = 'arch-thumb'; img.alt = ''; img.src = e.thumb; item.appendChild(img); }
     const main = document.createElement('div'); main.className = 'arch-main';
     const meta = document.createElement('div'); meta.className = 'arch-meta';
@@ -8056,24 +8227,13 @@ function renderArchive() {
         } catch (err) { toast('카드를 만들지 못했어요'); }
       }, function () { toast('카드를 만들지 못했어요'); });
     });
-    const delB = document.createElement('button'); delB.className = 'mini'; delB.type = 'button'; delB.textContent = '🗑 지우기';
-    delB.addEventListener('click', function () { item.classList.add('confirming'); });
-    acts.appendChild(saveB); acts.appendChild(delB); main.appendChild(acts);
-    const cf = document.createElement('div'); cf.className = 'arch-confirm';
-    const q = document.createElement('span'); q.textContent = '이 문장을 내 마음 서랍에서 지울까요?';
-    const noB = document.createElement('button'); noB.className = 'mini'; noB.type = 'button'; noB.textContent = '취소';
-    noB.addEventListener('click', function () { item.classList.remove('confirming'); });
-    const yesB = document.createElement('button'); yesB.className = 'mini danger'; yesB.type = 'button'; yesB.textContent = '지우기';
-    yesB.addEventListener('click', function () {
-      for (let k = 0; k < state.archive.length; k++) { if (state.archive[k].id === e.id) { state.archive.splice(k, 1); break; } }
-      saveArchive(); renderArchive(); updateShelfCounts(); updateStatUI(); toast('내 마음 서랍에서 지웠어요');
-    });
-    cf.appendChild(q); cf.appendChild(noB); cf.appendChild(yesB); main.appendChild(cf);
+    /* v6.3 : 항목별 지우기 버튼 삭제 → 체크박스로 고른 뒤 상단 `삭제` 버튼으로 한 번에 */
+    acts.appendChild(saveB); main.appendChild(acts);
     item.appendChild(main); list.appendChild(item);
   }
-  updateShelfCounts();
+  updateShelfCounts(); updateShelfSelectionUI();
 }
-function openArchive(seg) { $('archiveModal').hidden = false; setArchiveSeg(seg === 'drawer' ? 'drawer' : 'archive'); }
+function openArchive(seg) { closeBackupPop(); $('archiveModal').hidden = false; setArchiveSeg(seg === 'drawer' ? 'drawer' : 'archive'); }
 function closeArchive() { $('archiveModal').hidden = true; }
 function openPreview(mobileSave) {
   if (!state.previewUrl) return;
@@ -8522,7 +8682,7 @@ function bindUI() {
   const fbFormEl = $('feedbackForm'); if (fbFormEl) fbFormEl.addEventListener('submit', submitFeedback);
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') {
-      closeArchive(); closePreview(); closeLetter(); closeBrandStory();
+      closeBackupPop(); closeArchive(); closePreview(); closeLetter(); closeBrandStory();
       try { closeFeedback(); } catch (err) {}
       try { closeConfirm(false); } catch (err) {}
       const dr = $('ddDrawer'); if (dr && !dr.hidden) closeDrawerUI();
@@ -8626,8 +8786,13 @@ function bindUI() {
   const reBtn = $('roomEnterBtn'); if (reBtn) reBtn.addEventListener('click', function () { try { sound.ensure(); sound.resume(); } catch (e) {} coPresence.enterNow(); });
   const rcBtn = $('roomCancelBtn'); if (rcBtn) rcBtn.addEventListener('click', function () { coPresence.cancelQueue(); });
   /* v5.4 : 내 마음 서랍 — 감정 칩 제거 · 내보내기/불러오기 버튼 */
-  ['shelfExportBtn', 'drawerExportBtn', 'drawerPwaExportBtn'].forEach(function (id) { const b = $(id); if (b) b.addEventListener('click', exportShelf); });
-  ['shelfImportBtn', 'drawerImportBtn'].forEach(function (id) { const b = $(id); if (b) b.addEventListener('click', triggerShelfImport); });
+  /* v6.3 : 백업·복원 팝업(내보내기/불러오기) · 전체 선택 토글 · 선택 삭제 */
+  ['shelfExportBtn', 'drawerExportBtn', 'drawerPwaExportBtn'].forEach(function (id) { const b = $(id); if (b) b.addEventListener('click', function () { closeBackupPop(); exportShelf(); }); });
+  ['shelfImportBtn', 'drawerImportBtn'].forEach(function (id) { const b = $(id); if (b) b.addEventListener('click', function () { closeBackupPop(); triggerShelfImport(); }); });
+  const sbBtn = $('shelfBackupBtn'); if (sbBtn) sbBtn.addEventListener('click', function () { const m = $('backupMask'); if (m && m.hidden) openBackupPop(); else closeBackupPop(); });
+  const bMask = $('backupMask'); if (bMask) bMask.addEventListener('click', function (e) { if (e.target === bMask) closeBackupPop(); });
+  const saBtn = $('shelfSelectAllBtn'); if (saBtn) saBtn.addEventListener('click', toggleShelfSelectAll);
+  const sdBtn = $('shelfDeleteBtn'); if (sdBtn) sdBtn.addEventListener('click', deleteShelfSelected);
   const impF = $('importFile'); if (impF) impF.addEventListener('change', function () { const f = impF.files && impF.files[0]; if (f) importShelfFile(f); else return; try { impF.value = ''; } catch (e) {} });
   $('drawerSaveBtn').addEventListener('click', saveDrawerEntry);
   /* v5.8 : 마음 챙김 글자 수 + 첫 방문 안내(투어) 버튼
@@ -8743,6 +8908,7 @@ function onResize() {
   if (api3d) api3d.resize(window.innerWidth, window.innerHeight);
   try { applySrcPlaceholder(); } catch (e) {}
   try { syncMobileTopSpacing(); } catch (e) {}
+  try { renderMySeatText(); } catch (e) {}
   try { syncMineSeatOffset(); } catch (e) {}
   const hint = $('drawerHint'); if (hint && !hint.hidden) positionDrawerHint();
   const bs = $('brandStory'); if (bs && bs.classList.contains('open')) positionBrandStory();
@@ -8808,8 +8974,8 @@ function enterSanctuary(opts) {
     }
     if (!opts.skipDoorSound) sound.enterDoor();
   } catch (e) { console.warn('[pilssa] enter audio', e); }
-  /* v5 : 입장 시 조명은 기본 OFF(0단계) — 낮 장면에 주황 글로우 이중 중첩 방지 */
-  setLampLevel(0, { silent: true });
+  /* v6.3 : 저장된 조명 단계 유지(재접속 유지 · 첫 방문은 0단계 꺼짐) */
+  setLampLevel(state.lampLevel, { silent: true });
   updateLampHint();
   const s = state.stay;
   s.sessionStart = Date.now(); s.sessionSec = 0;
@@ -9191,7 +9357,8 @@ window.PilssaDebug = {
       outdoorSeats: Array.from(document.querySelectorAll('input[name="dd-outdoor"]')).map(function (r) { return r.value; }),
       drawerSeats: Array.from(document.querySelectorAll('.dd-seat')).map(function (b) { return b.getAttribute('data-seat'); }),
       feelChipsPresent: !!document.querySelector('.feel-chip, #drawerFeel'),
-      shelf: { archive: state.archive.length, drawer: state.drawer.length, notice: ($('shelfNotice') || {}).textContent || '', backupBtns: ['shelfExportBtn', 'shelfImportBtn', 'drawerExportBtn', 'drawerImportBtn'].map(function (id) { return !!$(id); }), rewards: { study: state.rewards.study || 0, willow: state.rewards.willow || 0, canola: state.rewards.canola || 0, share: state.rewards.share || 0 } },
+      shelf: { archive: state.archive.length, drawer: state.drawer.length, notice: ($('shelfNotice') || {}).textContent || '', backupBtns: ['shelfBackupBtn', 'shelfExportBtn', 'shelfImportBtn', 'drawerPwaExportBtn'].map(function (id) { return !!$(id); }), rewards: { study: state.rewards.study || 0, willow: state.rewards.willow || 0, canola: state.rewards.canola || 0, share: state.rewards.share || 0 },
+        selected: { archive: shelfSel.archive.size, drawer: shelfSel.drawer.size }, seg: shelfSegNow(), popupOpen: !!($('backupMask') && !$('backupMask').hidden), deleteVisible: !!($('shelfDeleteBtn') && !$('shelfDeleteBtn').hidden), selectAllText: ($('shelfSelectAllBtn') || {}).textContent || '', backupText: ($('shelfBackupBtn') || {}).textContent || '' },
       brandStory: { open: !!($('brandStory') && $('brandStory').classList.contains('open')), ariaHidden: ($('brandStory') || {}).getAttribute ? $('brandStory').getAttribute('aria-hidden') : null, expanded: ($('brandBadge') || {}).getAttribute ? $('brandBadge').getAttribute('aria-expanded') : null, text: ($('brandStory') || {}).innerText || '', lines: Array.from(document.querySelectorAll('#brandStory .brand-story-line')).map(function (p) { return p.textContent; }) },
       letterText: ($('letterModal') || {}).innerText || '',
       shareSeat: state.shareSeat || 0,
@@ -9300,6 +9467,29 @@ window.PilssaDebug = {
   archiveInfo: function () {
     return state.archive.map(function (e) { return { id: e.id, text: e.text, kind: e.kind, hand: !!e.handwriting, hwLen: e.handwriting ? String(e.handwriting).length : 0, thumbLen: (e.thumb || '').length }; });
   },
+  /* v6.3 : 조명 순서·1회성 마이그레이션·위치 표시 점검용 */
+  lampInfo: function () {
+    return {
+      level: state.lampLevel, names: LAMP_LEVELS.map(function (x) { return x.name; }),
+      radioOrder: Array.from(document.querySelectorAll('input[name="dd-lamp"]')).map(function (r) { return r.value + ':' + (r.parentNode.querySelector('span') || {}).textContent; }),
+      sumLamp: ($('sumLamp') || {}).textContent || '',
+      flag: (function () { try { return localStorage.getItem(LAMP_ORDER_KEY); } catch (e) { return null; } })(),
+      bodyClass: document.body.className,
+      tintOpacity: (function () { const l = $('lampTint'); return l ? getComputedStyle(l).opacity : null; })(),
+      tintBg: (function () { const l = $('lampTint'); return l ? getComputedStyle(l).backgroundImage : null; })(),
+      prefsLamp: (function () { try { const p = JSON.parse(localStorage.getItem(LS_KEYS.prefs) || '{}'); return p.lampLevel; } catch (e) { return null; } })(),
+      migrated: _lampInit.migrated
+    };
+  },
+  locationInfo: function () {
+    return { space: state.space, windowDir: state.windowDir, shareSeat: state.shareSeat, text: myLocationText(), hidden: !!($('mySeatText') && $('mySeatText').hidden), dom: ($('mySeatText') || {}).innerText || '', nickLine: ($('myNickLine') || {}).innerText || '' };
+  },
+  shelfSelect: function (keys) {
+    const seg = shelfSegNow(); shelfSel[seg] = new Set(keys || []);
+    if (seg === 'drawer') renderDrawerList(); else renderArchive();
+    return shelfSel[seg].size;
+  },
+  shelfKeys: function () { return shelfListOf(shelfSegNow()).map(shelfKeyOf); },
   /* v6.1 : 손글씨 PNG 합성 카드 시험용 — dataURL(투명 PNG)을 받아 실제 카드와 같은 경로로 렌더 */
   cardHandSample: function (opts) {
     opts = opts || {};
