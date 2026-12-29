@@ -10,8 +10,9 @@
 
 <!--
   ============================================================
-  또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.1.1
+  또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.1.2
   "설정은 숨기고, 오직 머뭄만!" — 실사 사진풍 파노라마 제주 창가
+  · v6.1.2: 입장 화면 첫 인사 문구 `어서 오세요.`로 변경(또똣 뜻 설명 제거) · sw 캐시 v612
   · v6.1.1: ✍️ 손글씨 모바일 사용성 패치 — `✓ 필사 완료` 하단 고정(sticky · 카드가 짧아도 스크롤 없이 항상 보임 · 손글씨 모드 카드 높이 84dvh · 모바일 캔버스/툴바 여백 살짝 타이트) · 모바일 손가락(touch)·마우스 속도 감응 필압 강화(느리면 ×1.40 도톰 ↔ 빠르면 ×0.36 날렵 · EMA 굵기 스무딩 · 빠르게 끝난 획 테이퍼 · 짧은 점 찍기는 둥글게 유지) · S펜 실제 필압 유지 + 스무딩 결합 · sw 캐시 v611
   · v6.1: ✍️ 손글씨 필사(⌨ 자판 / ✍️ 손글씨 전환 탭 · 한지 노트 canvas · 옅은 회갈색 가이드 문장 · 속도/필압 감응 quadraticCurveTo 펜 · 가는/보통 펜 · ↩ 취소 · 지우개 · 모두 지우기 · 가이드 ON/OFF · 투명 PNG handwriting 필드 저장 · 필사 카드 손글씨 합성 · 서랍 손글씨 배지) · 입장문 가상 공간 안내 2줄 분리(모바일 360px에서도 딱 2줄) · sw 캐시 v61
   · v6.0.1: 공간 설정 드로어 슬림화(우상단 ⋯ 아래 · 모바일 min(296px, 100vw-20px) / 전역 min(308px, 100vw-20px) · 우측 정렬) · 창가/실내 복귀 안내 토스트 제거 · 타이머 알림 문구 `정해 둔 시간이 되었어요` · sw 캐시 v601
@@ -48,7 +49,7 @@
 <meta name="theme-color" content="#FAF6F0">
 <link rel="preload" as="image" href="assets/window_W.jpg">
 <link rel="preload" as="image" href="assets/entrance_door.jpg">
-<title>또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.1.1</title>
+<title>또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.1.2</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600;700&display=swap">
@@ -2270,7 +2271,7 @@ body.kb-open .topbar { justify-content: flex-end; }
       <p class="dd-gate-sub">DDODDOT MOMENT · 따로 또 같이, 온라인 필사관</p>
     </div>
     <div class="dd-gate-card">
-      <p class="dd-gate-note" id="ddGateNote">또똣 = 제주어로 ‘따뜻함’<br>따뜻한 온기가 당신을 반겨요.</p>
+      <p class="dd-gate-note" id="ddGateNote">어서 오세요.<br>따뜻한 온기가 당신을 반겨요.</p>
       <form id="ddGateForm" class="dd-gate-form" novalidate>
         <input id="ddGateInput" class="dd-gate-input" type="text" name="entry-code" placeholder="입장코드를 입력해 주세요" aria-label="입장코드" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" inputmode="text" enterkeyhint="go" aria-describedby="ddGateErr">
         <p id="ddGateErr" class="dd-gate-err" role="alert" aria-live="polite" hidden>입장코드가 맞지 않아요. 다시 확인해 주세요.</p>
@@ -2388,8 +2389,8 @@ body.kb-open .topbar { justify-content: flex-end; }
 
   <!-- v5.6 안내 배너 (새 버전 첫 접속 시에만 · 닫으면 기억) -->
   <div id="v4Banner" class="v4-banner" hidden role="status">
-    <span class="v4-banner-txt">🌼 또똣모먼트 v6.1.1 — 이제 손글씨로 따라 쓰고, 내 손글씨가 담긴 필사 카드를 받아 보세요!</span>
-    <button id="v4BannerClose" class="v4-banner-close" type="button" aria-label="v6.1.1 안내 닫기">✕</button>
+    <span class="v4-banner-txt">🌼 또똣모먼트 v6.1.2 — 이제 손글씨로 따라 쓰고, 내 손글씨가 담긴 필사 카드를 받아 보세요!</span>
+    <button id="v4BannerClose" class="v4-banner-close" type="button" aria-label="v6.1.2 안내 닫기">✕</button>
   </div>
 
   <!-- v5.2 : 첫 입장 직후 ⋯ 버튼 옆 작은 온보딩 말풍선 (누르거나 6.5초 뒤 사라짐) -->
@@ -2559,7 +2560,7 @@ body.kb-open .topbar { justify-content: flex-end; }
           <button class="dd-link" id="drawerFeedbackBtn" type="button">💌 마음 남기기</button>
         </div>
         <button class="dd-link" id="drawerArchiveBtn" type="button">🗄 내 마음 서랍</button>
-        <span class="dd-ver-badge">v6.1.1</span>
+        <span class="dd-ver-badge">v6.1.2</span>
       </section>
       <!-- v5.9 : '홈 화면에 추가' 안내 옆 설치 전 서랍 내보내기 (브라우저와 홈 화면 앱 저장소 분리 안내) -->
       <div class="dd-pwa">
@@ -2879,9 +2880,9 @@ body.kb-open .topbar { justify-content: flex-end; }
     <button class="seat-chip" type="button" data-seat="6" aria-label="6번 자리" aria-pressed="false">6</button>
   </div>
 
-  <!-- v6.1.1 : 맨 아래 footer — © 2026 무늬셜. All rights reserved. · v6.1.1 -->
+  <!-- v6.1.2 : 맨 아래 footer — © 2026 무늬셜. All rights reserved. · v6.1.2 -->
   <footer id="siteFoot" class="site-foot" aria-label="저작권 및 버전">
-    <span class="site-foot-copy">© 2026 무늬셜. All rights reserved. · v6.1.1</span>
+    <span class="site-foot-copy">© 2026 무늬셜. All rights reserved. · v6.1.2</span>
   </footer>
 
   <!-- v5.9 : 모바일 ↔ 밀어 보세요 힌트 (첫 방문 팝업·투어와 무관하게 따로 1회 표시) -->
@@ -4737,7 +4738,7 @@ window.DDODDOT_FIREBASE_CONFIG = window.DDODDOT_FIREBASE_CONFIG || {
 };
 
 const ROOM = { NAME: 'main', MAX_SEATED: 70, MAX_QUEUE: 10, STALE_MS: 10 * 60 * 1000, HEARTBEAT_MS: 20000, SDK: 'https://www.gstatic.com/firebasejs/10.12.0/' };
-const ROOM_BASE_TITLE = '또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.1.1';
+const ROOM_BASE_TITLE = '또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.1.2';
 const ROOM_READY_TITLE = '🟢 입장 가능! — 또똣모먼트';
 
 /* v5.5 : 익명 기기 키 — Firebase 익명 UID를 SHA-256 해시해 앞 16자리만 쓴다 (원본 UID·글 내용은 통계에 저장하지 않음) */
@@ -5358,7 +5359,7 @@ const LS_KEYS = {
   heartDay: 'ddoddot_heart_day_v1'
 };
 const SEEN_VERSION_KEY = 'pilssa_seen_version';
-const APP_VERSION = 'v6.1.1';
+const APP_VERSION = 'v6.1.2';
 const SEAT_KEY = 'ddoddot_seat_v1';
 const WIND_RESET_KEY = 'ddoddot_wind_off_v52';
 const LAMP_HINT_KEY = 'ddoddot_lamp_hint_v58';
