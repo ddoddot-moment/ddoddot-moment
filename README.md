@@ -1,8 +1,8 @@
-# 또똣모먼트 (DDODDOT MOMENT) v6.0
+# 또똣모먼트 (DDODDOT MOMENT) v6.0.1
 
 또똣 = 제주어로 ‘따뜻함’ · 따로 또 같이, 온라인 필사관
 
-고요한 제주 창가의 온라인 필사관 v6.0 — 실사 사진풍 파노라마 창가 원화로 단장한 `index.html` + `assets/` 구성으로, GitHub Pages에서 바로 열립니다.
+고요한 제주 창가의 온라인 필사관 v6.0.1 — 실사 사진풍 파노라마 창가 원화로 단장한 `index.html` + `assets/` 구성으로, GitHub Pages에서 바로 열립니다.
 개인 테스트용 · 검색엔진 노출 방지 설정됨 (`noindex, nofollow` 메타 태그 + `robots.txt` Disallow).
 
 ## 구성
@@ -22,6 +22,13 @@
 - `assets/outdoor_willow.jpg` + `assets/outdoor_willow.mp4`, `assets/outdoor_canola.jpg` + `assets/outdoor_canola.mp4` — 야외 필사 자리 2곳 (**v5.6: 버들가지·유채꽃과 풀잎이 바람에 살랑이는 4.417초 무음 루프 영상** · `오름 정상`은 v5.1에서 제거, `숲속 전망(window_F)`은 v5.2에서 제거)
 - `assets/pilssa-piano-jeju.mp3` — 배경음악 1 `따뜻한 펠트 피아노` (HTML5 `<audio loop>`, 무한 반복 · 기본값)
 - `assets/pilssa-meditation-pure.mp3` — 배경음악 2 `순수 치유 명상` (2분 54초 · 새소리/자연음 없는 순수 치유 명상 · `<audio loop preload="none">`)
+
+## v6.0.1 변경 사항 (초경량 마무리 패치 — 설정폭 · 토스트 · 문구)
+
+- **`공간 설정` 드로어 폭 축소**: 모바일(≤640px)에서 `left: 8px; right: 8px; width: auto`로 전체 폭까지 늘어나던 드로어를 우상단 `⋯` 아래 우측 정렬 **`left: auto; right: 10px; width: min(296px, calc(100vw - 20px))`**로 슬림화(전역 `min(308px, calc(100vw - 20px))`, `right: 10px`). 아코디언 요약(`sumSpace` 등) · `운영자의 작은 편지` + `💌 마음 남기기` 버튼 · 토글 스위치가 360px·390px·540px·680px·1280px에서 잘리거나 겹치지 않게 정돈했습니다.
+- **창가/실내 복귀 토스트 제거**: 야외·쉐어 테이블에서 창가 테마로 돌아올 때 뜨던 `… — 실내 (창가)로 돌아왔어요` 안내 토스트를 삭제(화면 전환으로 충분 · 모달 위 겹침 노이즈 제거).
+- **타이머 알림 문구**: `오늘 머무르신 시간이 되었어요` → **`정해 둔 시간이 되었어요`** (마무리 카드 제목·본문·토스트 전수 교체).
+- **버전·캐시**: `<title>` · footer `© 2026 무늬셜. All rights reserved. · v6.0.1` · 설정 드로어 배지 `v6.0.1` · `APP_VERSION` · `ROOM_BASE_TITLE` · `sw.js` 캐시 키 `ddoddot-moment-v601`.
 
 ## v6.0 변경 사항 (버그·문구 다듬기 11건 + 💌 마음 남기기 익명 피드백 + 우상단 💌 버튼)
 
