@@ -11,8 +11,9 @@
 
 <!--
   ============================================================
-  또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.3
+  또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.4
   "설정은 숨기고, 오직 머뭄만!" — 실사 사진풍 파노라마 제주 창가
+  · v6.4: 대문 6규격 개편(청량한 겨울 하늘 배경 entrance_sky_wide/vert + 하늘 투명화 지붕 전경 마스크 entrance_fg_wide/vert.webp로 `Ddoddot Moment` 하단 12~13%만 지붕 걸침 · Hahmlet 300 / Gowun Batang / Playfair Display 600 Italic 웹폰트 · 왼쪽 위주 지글지글 두들 아이콘 반투명 크림 유리 알약 `링크 공유 | 앱 설치` · 문 전체 누르기 + 문 하단 `문을 살짝 눌러 보세요` 칩 · 대문 정원 70명/지금 N명 표시 제거) · 만석·대기 인원 팝업(문 누를 때만 presence/queue 확인 · ①대기 가능 ②대기 중 ③자리+대기 10명 만석 · `대기열`→`대기 인원`) · 아이패드 애플펜슬 2 손글씨(선택 차단 · 팜 리젝션 700ms · 펜 필압 gamma+속도 25% 보조 lo 0.28~hi 2.80 = 손 최대의 2배 · 펜에도 테이퍼) · 서쪽 창가 열림 영상 비대칭 자연 바람 재합성 · 문장 수집 기본=입력칸/[추천 문장] 시 오늘의 문장 상자 1개·공감 하트·첫 1회 2초 안내 · 제주어 자료 출처에 개정·증보 제주어사전(2009) · 마음 남기기 구글 시트 병행 저장 · 필사카드 1080 코튼지 배경 · 청보리(wM) 닫힘 영상 일렁임 보완 · sw 캐시 v64
   · v6.3: 필사 화면 간결화(키보드 열림 kb-open 시 좌상단 브랜드 + 우상단 💌·소리·⋯ 버튼 묶음 함께 숨김 · 따라 쓰기 패널에서 `← 다시 고르기` 숨기고 `← 돌아가기` 하나만 · `#customText` 포커스 이중 테두리 제거 · 문장 수집 입력 중 `오늘의 문장` 카드 숨김 · 자판 모드는 자동 완료라 `✓ 필사 완료` 버튼 숨기고 손글씨 모드에만 1개 유지 · 출처 placeholder `(선택)` 제거) · footer `© 2026 무늬셜 · v6.3 · 풍경·음악 AI 활용` · 운영자의 작은 편지 3줄+서명(가상 공간 · 주인장 기획·감성 + AI 풍경·음악 · 제주어 자료 출처) · 설치 안내 문구(`홈 화면 앱에는 기록이 안 옮겨질 수 있어요. 먼저 백업하세요.`)·버튼 `서랍 백업하기`·`앱처럼` · 조명 순서 `꺼짐(0) → 호박 촛불 · 2200K(1) → 따뜻한 전구 · 2700K(2) → 포근한 실내등 · 3200K(3)` + 1회성 `1↔2` 저장값 스왑(`ddoddot_lamp_order_v63`)·재접속 유지 · 내 마음 서랍 `백업·복원` 통합 팝업 · `전체 선택` 토글 · 선택 체크박스 + 1개 이상 선택 시에만 `삭제` + 전체/일부 확인 문구 분기 · 상단 인원 한 줄 `현재 N명 · 오늘 방문 N명` · 모든 공간 좌상단 위치 표시(`실내 · 감귤 밭` / `야외 · 버들나무` / `쉐어 테이블 · 3번 자리`) · 야외 토스트 `야외 · 장소명` 통일 · 야외 `🌳`·`야외 자리` 소제목 아이콘 없음·`버들나무` `🌿` · PWA `scope`/Apple 메타 보완 · sw 캐시 v63
   · v6.2: 대문 개편 — 상단 글자 폭에 맞춘 얇은 반투명 흰 박스(`또똣모먼트` + `좋은 글 따라 쓰며 쉬는 곳` 17px, DDODDOT MOMENT 문구 제거) · 세로 화면 배경 위치 조정(지붕 꼭대기 가림 방지) · 하단 불투명 카드 제거 → 하단으로 짙어지는 어두운 그라데이션 위 흰 글자(`어서 오세요.` / `음악 들으며 마음 녹이고 가세요.` / `문 열고 들어가기` 56px·18px / `지금 N명 머무는 중 · 정원 70명`) · `이 기기의 문은…` 안내·AI 2줄 제거 · footer `© 2026 무늬셜 · v6.2 · 영상·음악 AI 제작`(반투명 박스 제거·흰 글자) · 운영자의 작은 편지 가상 공간/AI·제주어 출처 2줄 · sw 캐시 v62
   · v6.1.2: 입장 화면 첫 인사 문구 `어서 오세요.`로 변경(또똣 뜻 설명 제거) · sw 캐시 v612
@@ -52,10 +53,12 @@
 <meta name="theme-color" content="#FAF6F0">
 <link rel="preload" as="image" href="assets/window_W.jpg">
 <link rel="preload" as="image" href="assets/entrance_door.jpg">
-<title>또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.3</title>
+<title>또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.4</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@300&family=Gowun+Batang:wght@400;700&family=Playfair+Display:ital,wght@1,600&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600;700&display=swap">
+<link rel="preload" as="image" href="assets/entrance_sky_wide.jpg" media="(min-aspect-ratio: 6/5)">
+<link rel="preload" as="image" href="assets/entrance_sky_vert.jpg" media="(max-aspect-ratio: 6/5)">
 <script>
 /* 이미 이 기기에서 문을 열었다면 입장코드 대신 1탭 '문 열고 들어가기'를 보여 줍니다. */
 try { if (localStorage.getItem('ddoddot_gate_v1_202612') === 'ok') document.documentElement.classList.add('dd-gate-returning'); } catch (e) {}
@@ -2286,6 +2289,81 @@ body.lamp-on-3 .lamp-tint { background: radial-gradient(ellipse 125% 105% at 50%
 body.wx-night.lamp-on-1 .lamp-tint { opacity: .36; }
 body.wx-night.lamp-on-2 .lamp-tint { opacity: .58; }
 body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
+
+/* ============================================================
+ * v6.4 — 대문 6규격(청량 하늘·지붕 걸침·문 클릭 칩·반투명 크림 유리 알약) · 만석/대기 인원 팝업
+ *        · 손글씨 선택 차단 · 문장 수집 안내 · 청보리(wM) · 카드 배경
+ * ============================================================ */
+#handMode, .hand-wrap, .hand-stage, .hand-canvas, #card.hand-open { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+#handMode * { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+#collectToday[hidden], #panelCustom .custom-head[hidden] { display: none !important; }
+.collect-today-text { cursor: pointer; }
+.sent-coach { position: fixed; inset: 0; z-index: 75; pointer-events: none; }
+.sent-coach .tour-bubble { pointer-events: none; width: max-content; max-width: calc(100vw - 24px); }
+.sent-coach .tour-text { margin: 0; }
+.room-gate { z-index: 100000; }
+.room-gate-desc2 { margin-top: 6px; }
+.room-gate-desc strong, .room-gate-title strong { color: #3f5b42; font-weight: 800; }
+
+/* 대문 v6.4 */
+#ddGate { display: block; background: #a9c6e4; padding: 0; overflow: hidden; }
+.g64-scene { position: absolute; inset: 0; overflow: hidden; background: #9cc2e6; transform: translate3d(0,0,0); transform-origin: 50% 57%; transition: transform 1.25s cubic-bezier(.55,0,.2,1), filter .8s ease; will-change: transform; }
+#ddGate.dd-gate-entering .g64-scene { transform: scale(2.55) translateY(-1.5%); filter: brightness(1.06) saturate(1.04); }
+.g64-sky { position: absolute; inset: 0; pointer-events: none; }
+.g64-layer { position: absolute; z-index: 3; pointer-events: none; }
+.g64-bg, .g64-fg { position: absolute; left: 0; top: 0; width: 100%; height: 100%; display: block; object-fit: fill; pointer-events: none; user-select: none; -webkit-user-drag: none; }
+.g64-bg { z-index: 1; }
+.g64-fg { z-index: 2; }
+.g64-doorway { position: absolute; z-index: 3; perspective: 900px; perspective-origin: 50% 45%; }
+.g64-door-light { position: absolute; inset: -2% -4%; background: radial-gradient(ellipse at 50% 55%, rgba(255,247,224,.98), rgba(255,214,146,.94) 44%, rgba(255,180,96,.78) 78%, rgba(255,170,80,.25) 100%); box-shadow: 0 0 60px rgba(255,205,130,.75); opacity: 0; transition: opacity .25s ease .18s; }
+.g64-door-leaf { position: absolute; top: 0; width: 50%; height: 100%; display: block; backface-visibility: hidden; user-select: none; -webkit-user-drag: none; transition: transform .95s cubic-bezier(.35,.05,.25,1); }
+.g64-door-left { left: 0; transform-origin: 0% 50%; }
+.g64-door-right { right: 0; transform-origin: 100% 50%; }
+#ddGate.dd-door-opening .g64-door-light { opacity: 1; }
+#ddGate.dd-door-opening .g64-door-left { transform: rotateY(82deg); }
+#ddGate.dd-door-opening .g64-door-right { transform: rotateY(-82deg); }
+.g64-scrim { position: absolute; left: 0; right: 0; bottom: 0; height: 24%; z-index: 4; pointer-events: none; display: none; background: linear-gradient(180deg, rgba(20,18,14,0) 0%, rgba(20,18,14,.28) 52%, rgba(20,18,14,.58) 100%); }
+#ddGate.g64-portrait .g64-scrim { display: block; }
+.g64-overlay { position: absolute; inset: 0; z-index: 5; pointer-events: none; }
+.g64-head { position: absolute; inset: 0; pointer-events: none; }
+.g64-title, .g64-sub, .g64-en-line { position: absolute; left: 0; width: 100%; margin: 0; text-align: center; color: #FFFBEE; line-height: 1; white-space: nowrap; pointer-events: none; text-shadow: 0 2px 12px rgba(34,62,92,.42), 0 1px 2px rgba(34,62,92,.30); }
+.g64-title { font-family: "Hahmlet", "Noto Serif KR", var(--serif); font-weight: 300; letter-spacing: .14em; padding-left: .14em; }
+.g64-sub { font-family: "Gowun Batang", "Noto Serif KR", var(--serif); font-weight: 400; letter-spacing: .07em; padding-left: .07em; }
+.g64-en-line { font-family: "Playfair Display", Georgia, "Times New Roman", serif; font-style: italic; font-weight: 600; letter-spacing: -.01em; }
+.g64-door-btn { position: absolute; z-index: 7; padding: 0; margin: 0; border: 0; background: transparent; border-radius: 8px; cursor: pointer; pointer-events: auto; -webkit-tap-highlight-color: transparent; }
+.g64-door-btn:focus-visible { outline: 2px solid rgba(255,251,238,.95); outline-offset: 3px; }
+.g64-door-btn:active { background: rgba(255,251,238,.08); }
+.g64-door-chip { position: absolute; z-index: 8; transform: translate(-50%,-50%); padding: 5px 13px; border-radius: 999px; background: rgba(28,22,16,.62); border: 1px solid rgba(255,251,238,.36); color: #FFFBEE; font-family: "Gowun Batang", "Noto Serif KR", var(--serif); font-weight: 700; letter-spacing: .02em; line-height: 1.25; white-space: nowrap; cursor: pointer; pointer-events: auto; box-shadow: 0 2px 10px rgba(10,8,4,.18); backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px); -webkit-tap-highlight-color: transparent; }
+.g64-door-chip:focus-visible { outline: 2px solid rgba(255,251,238,.95); outline-offset: 2px; }
+.g64-side { position: absolute; z-index: 6; pointer-events: none; }
+.g64-welcome { margin: 0; font-family: "Gowun Batang", "Noto Serif KR", var(--serif); font-weight: 400; line-height: 1.48; letter-spacing: .01em; }
+.g64-welcome span { display: block; }
+.g64-pill { display: inline-flex; align-items: center; gap: .55em; padding: .55em 1.05em; border-radius: 999px; background: rgba(255,252,245,.86); border: 1px solid rgba(255,255,255,.92); box-shadow: 0 10px 26px rgba(22,36,50,.18), inset 0 1px 0 rgba(255,255,255,.85); backdrop-filter: blur(10px) saturate(1.1); -webkit-backdrop-filter: blur(10px) saturate(1.1); pointer-events: auto; }
+.g64-pill-btn { display: inline-flex; align-items: center; gap: .42em; border: 0; background: transparent; padding: .1em 0; margin: 0; color: #1E2A36; font-family: "Gowun Batang", "Noto Serif KR", var(--serif); font-weight: 700; line-height: 1.2; cursor: pointer; white-space: nowrap; -webkit-tap-highlight-color: transparent; }
+.g64-pill-btn img { display: block; width: var(--g64-icon, 1.1em); height: var(--g64-icon, 1.1em); object-fit: contain; flex: 0 0 auto; pointer-events: none; }
+.g64-pill-btn:focus-visible { outline: 2px solid rgba(79,111,82,.7); outline-offset: 2px; border-radius: 6px; }
+.g64-pill-sep { width: 1px; height: 1.15em; background: rgba(30,42,52,.22); flex: 0 0 auto; }
+.g64-side[data-mode="landscape"] { text-align: right; }
+.g64-side[data-mode="landscape"] .g64-welcome { color: #1E2A36; text-shadow: 0 0 10px rgba(255,255,255,.92), 0 0 2px rgba(255,255,255,.95), 0 1px 1px rgba(255,255,255,.85); }
+.g64-side[data-mode="landscape"] .g64-pill { margin-top: .55em; }
+.g64-side[data-mode="portrait"] .g64-welcome { color: #FFFBEE; text-shadow: 0 1px 6px rgba(0,0,0,.55), 0 0 14px rgba(10,8,4,.4); }
+.g64-side[data-mode="portrait"] .g64-pill { box-shadow: 0 8px 22px rgba(10,8,4,.26), inset 0 1px 0 rgba(255,255,255,.85); }
+.g64-gate-tip { position: absolute; left: 50%; bottom: 14%; transform: translateX(-50%); z-index: 20; max-width: calc(100vw - 32px); padding: 10px 16px; border-radius: 999px; background: rgba(30,22,14,.82); color: #FFFBEE; font: 600 13px/1.45 var(--sans); text-align: center; box-shadow: 0 10px 26px rgba(10,8,4,.3); opacity: 0; pointer-events: none; transition: opacity .25s ease; }
+.g64-gate-tip.show { opacity: 1; }
+.g64-code { position: absolute; inset: 0; z-index: 30; display: flex; align-items: center; justify-content: center; padding: 20px; background: rgba(20,14,8,.55); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+.g64-code[hidden] { display: none !important; }
+.g64-code-card { width: min(100%,372px); padding: 24px 22px 18px; border-radius: 24px; background: rgba(255,252,246,.97); border: 1px solid rgba(255,255,255,.8); box-shadow: 0 26px 64px rgba(10,6,3,.42), inset 0 1px 0 rgba(255,255,255,.85); text-align: center; color: #3A2E2B; }
+.g64-code-lead { margin: 0 0 14px; font: 600 14px/1.5 var(--sans); color: #5f5046; word-break: keep-all; }
+.g64-code-input { display: block; width: 100%; padding: 13px 14px; text-align: center; text-indent: .25em; font-family: var(--sans); font-size: 22px; font-weight: 700; letter-spacing: .28em; text-transform: uppercase; color: #3A2E2B; background: #fffdf9; border: 1.5px solid rgba(141,110,99,.28); border-radius: 16px; outline: none; }
+.g64-code-input::placeholder { font-size: 14px; font-weight: 500; letter-spacing: .01em; text-indent: 0; text-transform: none; color: #9d8c7c; }
+.g64-code-input:focus { border-color: #8fa87a; box-shadow: 0 0 0 4px rgba(143,168,122,.25); }
+.g64-code-input.dd-shake { animation: ddGateShake .32s ease; }
+.g64-code-err { margin: 9px 0 0; font-size: 13px; font-weight: 600; color: #b25f49; word-break: keep-all; }
+.g64-code-btn { display: block; width: 100%; height: 52px; margin: 12px auto 0; border: 0; border-radius: 16px; background: linear-gradient(180deg,#8fa87a 0%,#6f8a5e 100%); color: #fffaf2; font: 700 16px var(--sans); letter-spacing: .04em; cursor: pointer; box-shadow: 0 10px 20px rgba(104,130,88,.28); }
+.g64-code-btn:active { transform: translateY(1px); }
+.g64-code-close { margin: 10px auto 0; border: 0; background: transparent; color: #8a7666; font: 600 12.5px var(--sans); cursor: pointer; padding: 6px 10px; }
+.g64-return-box { display: none; }
+.g64-return-box .g64-code-btn { margin-top: 0; }
 </style>
 </head>
 <body class="wx-morning space-study wdir-W">
@@ -2300,13 +2378,15 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
   <button id="walkInSkip" class="walk-in-skip" type="button" aria-label="입장 영상 건너뛰기">건너뛰기</button>
 </div>
 
-<!-- 🌿 또똣모먼트 v5.2 — 만석 · 대기열 안내 오버레이 (실제 Firebase presence 기준 · 가짜 인원 없음) -->
+<!-- 🌿 또똣모먼트 v6.4 — 만석 · 대기 인원 안내 오버레이 (실제 Firebase presence/queue 기준 · 가짜 인원 없음) -->
 <div id="roomGate" class="room-gate" hidden role="dialog" aria-modal="true" aria-labelledby="roomGateTitle">
   <div class="room-gate-card">
     <div id="roomGateIcon" class="room-gate-icon" aria-hidden="true">🪑</div>
     <p id="roomGateTitle" class="room-gate-title">지금은 자리가 모두 찼어요.</p>
-    <p id="roomGateDesc" class="room-gate-desc" hidden>대기를 원할 경우 이 화면을 열어두세요.(PC는 최소화 가능)</p>
+    <p id="roomGateDesc" class="room-gate-desc" hidden></p>
+    <p id="roomGateDesc2" class="room-gate-desc room-gate-desc2" hidden></p>
     <div class="room-gate-actions">
+      <button id="roomCloseBtn" class="room-btn ghost" type="button" hidden>다음에 오기</button>
       <button id="roomQueueBtn" class="room-btn primary" type="button">대기하기</button>
       <button id="roomEnterBtn" class="room-btn primary" type="button" hidden>입장하기</button>
       <button id="roomCancelBtn" class="room-btn ghost" type="button" hidden>대기 취소</button>
@@ -2314,36 +2394,55 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
   </div>
 </div>
 
-<!-- 🌿 또똣모먼트 v5.2 — 입장 문 화면 (단독주택 나무문) -->
-<div id="ddGate" role="dialog" aria-modal="true" aria-labelledby="ddGateTitle" aria-describedby="ddGateNote">
-  <div class="dd-gate-art" aria-hidden="true">
-    <img class="dd-gate-photo" src="assets/entrance_door.jpg" alt="" decoding="async" fetchpriority="high" draggable="false">
-    <div class="dd-doorway">
-      <div class="dd-door-light"></div>
-      <img class="dd-door-leaf dd-door-left" src="assets/door_left.jpg" alt="" draggable="false">
-      <img class="dd-door-leaf dd-door-right" src="assets/door_right.jpg" alt="" draggable="false">
+<!-- 🌿 또똣모먼트 v6.4 — 대문 6규격 개편 (청량한 겨울 하늘 + 하늘 투명화 지붕 전경 마스크 + 문 전체 누르기) -->
+<div id="ddGate" role="dialog" aria-modal="true" aria-labelledby="ddGateTitle">
+  <div class="g64-scene" id="ddGateScene" aria-hidden="true">
+    <div class="g64-sky" id="ddGateSky"></div>
+    <div class="g64-layer" id="ddGateLayer">
+      <img class="g64-bg" id="ddGateBg" src="assets/entrance_sky_wide.jpg" alt="" draggable="false" decoding="async" fetchpriority="high">
+      <img class="g64-fg" id="ddGateFg" src="assets/entrance_fg_wide.webp" alt="" draggable="false" decoding="async">
+      <div class="g64-doorway" id="ddDoorway">
+        <div class="g64-door-light"></div>
+        <img class="g64-door-leaf g64-door-left" id="ddDoorLeft" src="assets/door_left_wide.jpg" alt="" draggable="false">
+        <img class="g64-door-leaf g64-door-right" id="ddDoorRight" src="assets/door_right_wide.jpg" alt="" draggable="false">
+      </div>
     </div>
   </div>
-  <div class="dd-gate-shade" aria-hidden="true"></div>
-  <div class="dd-gate-overlay">
-    <!-- v6.2 : 대문 상단 — 글자 폭에 맞춘 얇은 반투명 흰 박스 (또똣모먼트 + 좋은 글 따라 쓰며 쉬는 곳) -->
-    <div class="dd-gate-brand">
-      <h1 class="dd-gate-title" id="ddGateTitle">또똣모먼트</h1>
-      <p class="dd-gate-sub">좋은 글 따라 쓰며 쉬는 곳</p>
-    </div>
-    <!-- v6.2 : 대문 하단 — 불투명 카드 없이 하단 그라데이션 위 흰 글자(어서 오세요 / 음악 들으며 마음 녹이고 가세요 / 문 열고 들어가기 / 지금 N명 머무는 중 · 정원 70명) -->
-    <div class="dd-gate-foot">
-      <p class="dd-gate-note" id="ddGateNote"><span class="dd-gate-hello">어서 오세요.</span><span class="dd-gate-welcome">음악 들으며 마음 녹이고 가세요.</span></p>
-      <form id="ddGateForm" class="dd-gate-form" novalidate>
-        <input id="ddGateInput" class="dd-gate-input" type="text" name="entry-code" placeholder="입장코드를 입력해 주세요" aria-label="입장코드" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" inputmode="text" enterkeyhint="go" aria-describedby="ddGateErr">
-        <p id="ddGateErr" class="dd-gate-err" role="alert" aria-live="polite" hidden>입장코드가 맞지 않아요. 다시 확인해 주세요.</p>
-        <button id="ddGateBtn" class="dd-gate-btn" type="submit">들어가기</button>
-      </form>
-      <div id="ddReturnBox" class="dd-return-box">
-        <button id="ddReturnBtn" class="dd-gate-btn" type="button">문 열고 들어가기</button>
+  <div class="g64-scrim" aria-hidden="true"></div>
+  <div class="g64-overlay">
+    <div class="g64-head" id="ddGateHead">
+      <h1 class="g64-title" id="ddGateTitle">또똣모먼트</h1>
+      <p class="g64-sub" id="ddGateSub">따로 또 같이, 온라인 필사관</p>
+      <div class="g64-en" id="ddGateEn">
+        <span class="g64-en-line" id="ddEnLine1">Ddoddot</span>
+        <span class="g64-en-line" id="ddEnLine2">Moment</span>
       </div>
-      <!-- v6.2 : 실시간 인원(읽기 전용 presence) — `지금 N명 머무는 중 · 정원 70명` (v6.1.2 이하의 AI 2줄 안내·이미 열린 문 문구는 제거) -->
-      <p class="dd-gate-live" id="ddGateLive" aria-live="polite"><i class="dd-gate-live-dot" aria-hidden="true"></i><span id="ddGateLiveText">지금 인원 확인 중… · 정원 70명</span></p>
+    </div>
+    <button class="g64-door-btn" id="ddDoorBtn" type="button" aria-label="문을 살짝 눌러 입장하기"></button>
+    <button class="g64-door-chip" id="ddDoorChip" type="button">문을 살짝 눌러 보세요</button>
+    <div class="g64-side" id="ddGateSide">
+      <p class="g64-welcome" id="ddGateWelcome"><span>차분한 음악과 함께</span><span>마음 녹이다 가세요.</span></p>
+      <div class="g64-pill" id="ddGatePill" role="group" aria-label="링크 공유와 앱 설치">
+        <button class="g64-pill-btn" id="ddShareBtn" type="button" aria-label="링크 공유"><img src="assets/icon_share_wobbly.png" alt=""><span>링크 공유</span></button>
+        <span class="g64-pill-sep" aria-hidden="true"></span>
+        <button class="g64-pill-btn" id="ddInstallBtn" type="button" aria-label="앱 설치"><img src="assets/icon_install_wobbly.png" alt=""><span>앱 설치</span></button>
+      </div>
+    </div>
+    <div id="ddGateTip" class="g64-gate-tip" role="status" aria-live="polite"></div>
+  </div>
+  <!-- 입장코드 입력 — 처음 방문(코드 필요)에서 문을 누른 뒤에만 표시 -->
+  <div class="g64-code" id="ddCodeSheet" hidden>
+    <div class="g64-code-card">
+      <p class="g64-code-lead">문을 열려면 입장코드를 입력해 주세요</p>
+      <form id="ddGateForm" class="dd-gate-form" novalidate>
+        <input id="ddGateInput" class="g64-code-input" type="text" name="entry-code" placeholder="입장코드를 입력해 주세요" aria-label="입장코드" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" inputmode="text" enterkeyhint="go" aria-describedby="ddGateErr">
+        <p id="ddGateErr" class="g64-code-err" role="alert" aria-live="polite" hidden>입장코드가 맞지 않아요. 다시 확인해 주세요.</p>
+        <button id="ddGateBtn" class="g64-code-btn" type="submit">들어가기</button>
+      </form>
+      <div id="ddReturnBox" class="g64-return-box">
+        <button id="ddReturnBtn" class="g64-code-btn" type="button">문 열고 들어가기</button>
+      </div>
+      <button id="ddCodeClose" class="g64-code-close" type="button">닫기</button>
     </div>
   </div>
   <div class="dd-gate-flash" aria-hidden="true"></div>
@@ -2361,7 +2460,7 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
           <img src="assets/window_W.jpg" alt="" decoding="async" fetchpriority="high" draggable="false">
           <video id="videoW" class="art-video" muted loop playsinline preload="none" poster="assets/window_W.jpg" data-src="assets/window_W.mp4" aria-hidden="true" tabindex="-1"></video>
           <!-- v5.5 : 창문 열림 전용 — 실사 커튼 살랑임 5초 루프 (닫힘 = 커튼 정지 / 열림 = 커튼 살랑임) -->
-          <video id="videoWOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_W.jpg" data-src="assets/window_W_open.mp4" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoWOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_W.jpg" data-src="assets/window_W_open.mp4?v=64" aria-hidden="true" tabindex="-1"></video>
         </div>
         <div class="art-slide" data-scene="wN">
           <img src="assets/window_N.jpg" alt="" decoding="async" draggable="false">
@@ -2382,9 +2481,9 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
         <div class="art-slide" data-scene="wM">
           <!-- v5.8 : 닫힘 = window_M_closed.jpg + window_M_closed.mp4(바깥 풍경이 계속 살아 움직임) / 열림 = window_M.jpg + window_M.mp4 -->
           <img class="wm-img wm-closed" src="assets/window_M_closed.jpg?v=58" alt="" decoding="async" draggable="false">
-          <video id="videoMClosed" class="art-video wm-video-closed" muted loop playsinline preload="none" poster="assets/window_M_closed.jpg?v=58" data-src="assets/window_M_closed.mp4?v=58" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoMClosed" class="art-video wm-video-closed" muted loop playsinline preload="none" poster="assets/window_M_closed.jpg?v=64" data-src="assets/window_M_closed.mp4?v=64" aria-hidden="true" tabindex="-1"></video>
           <img class="wm-img wm-open" src="assets/window_M.jpg?v=58" alt="" decoding="async" draggable="false">
-          <video id="videoM" class="art-video wm-video-open" muted loop playsinline preload="none" poster="assets/window_M.jpg?v=58" data-src="assets/window_M.mp4?v=58" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoM" class="art-video wm-video-open" muted loop playsinline preload="none" poster="assets/window_M.jpg?v=64" data-src="assets/window_M.mp4?v=64" aria-hidden="true" tabindex="-1"></video>
         </div>
         <div class="art-slide" data-scene="share"><img src="assets/window_share.jpg" alt="" decoding="async" draggable="false"><video id="videoShare" class="art-video" muted loop playsinline preload="none" poster="assets/window_share.jpg" data-src="assets/window_share.mp4" aria-hidden="true" tabindex="-1"></video><video id="videoShareOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_share.jpg" data-src="assets/window_share_open.mp4?v=58" aria-hidden="true" tabindex="-1"></video></div>
         <div class="art-slide" data-scene="willow"><img src="assets/outdoor_willow.jpg" alt="" decoding="async" draggable="false"><video id="videoWillow" class="art-video" muted loop playsinline preload="none" poster="assets/outdoor_willow.jpg" data-src="assets/outdoor_willow.mp4" aria-hidden="true" tabindex="-1"></video></div>
@@ -2451,8 +2550,8 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
 
   <!-- v5.6 안내 배너 (새 버전 첫 접속 시에만 · 닫으면 기억) -->
   <div id="v4Banner" class="v4-banner" hidden role="status">
-    <span class="v4-banner-txt">🌼 또똣모먼트 v6.3 — 필사 화면은 더 간결하게, 조명은 더 따뜻하게, 내 마음 서랍은 더 편하게!</span>
-    <button id="v4BannerClose" class="v4-banner-close" type="button" aria-label="v6.3 안내 닫기">✕</button>
+    <span class="v4-banner-txt">🌿 또똣모먼트 v6.4 — 새 대문과 함께, 손글씨는 더 또렷하게, 창가 영상은 더 자연스럽게!</span>
+    <button id="v4BannerClose" class="v4-banner-close" type="button" aria-label="v6.4 안내 닫기">✕</button>
   </div>
 
   <!-- v5.2 : 첫 입장 직후 ⋯ 버튼 옆 작은 온보딩 말풍선 (누르거나 6.5초 뒤 사라짐) -->
@@ -2624,7 +2723,7 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
           <button class="dd-link" id="drawerFeedbackBtn" type="button">💌 마음 남기기</button>
         </div>
         <button class="dd-link" id="drawerArchiveBtn" type="button">🗄 내 마음 서랍</button>
-        <span class="dd-ver-badge">v6.3</span>
+        <span class="dd-ver-badge">v6.4</span>
       </section>
       <!-- v5.9 : '홈 화면에 추가' 안내 옆 설치 전 서랍 내보내기 (브라우저와 홈 화면 앱 저장소 분리 안내) -->
       <!-- v6.3 : 설치 안내 문구·버튼 — `앱처럼` · 홈 화면 앱 기록 분리 경고 · `서랍 백업하기` -->
@@ -2679,44 +2778,29 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
 
       <!-- ② 📖 문장 수집 (v5.5 단일 코너) — 기본 화면 = 내 문장 직접 적기 + 출처(선택) + [추천 문장 받기](접힘) -->
       <div id="panelCustom" class="panel" hidden>
-        <!-- v5.9 : 시안 3 — 📖 문장 수집 안에 오늘의 문장 + 공감 하트(tapHeart) + 이 문장 따라 쓰기 -->
-        <div class="collect-today" id="collectToday">
+        <!-- v6.4 : 문장 수집 기본 화면 = 안내 문구 + 입력칸 / [추천 문장] 클릭 시 '오늘의 문장' 상자 1개만 표시 -->
+        <div class="collect-today" id="collectToday" hidden>
           <div class="collect-today-head">
             <span class="collect-today-label">🌿 오늘의 문장</span>
+          </div>
+          <p class="collect-today-text" id="cSentText" role="button" tabindex="0" aria-label="이 문장을 입력칸에 담기"></p>
+          <div class="collect-today-src" id="cSentSrc"></div>
+          <div class="collect-today-actions">
+            <button class="heart-btn" id="cHeartBtn" type="button" aria-label="이 문장에 조용히 공감하기" aria-pressed="false">♡ <span id="cHeartCount">0</span></button>
             <span class="collect-today-pager">
               <button id="cSentPrev" type="button" aria-label="이전 오늘의 문장">‹</button>
               <span id="cSentIdx">1 / 5</span>
               <button id="cSentNext" type="button" aria-label="다음 오늘의 문장">›</button>
             </span>
           </div>
-          <p class="collect-today-text" id="cSentText"></p>
-          <div class="collect-today-src" id="cSentSrc"></div>
-          <div class="collect-today-actions">
-            <button class="heart-btn" id="cHeartBtn" type="button" aria-label="이 문장에 조용히 공감하기" aria-pressed="false">♡ <span id="cHeartCount">0</span></button>
-            <button class="btn primary collect-write-btn" id="cStartWriteBtn" type="button">✍️ 이 문장 따라 쓰기</button>
-          </div>
         </div>
         <div class="custom-head">
           <p class="hint" id="customHint">오늘 필사하며 마음에 와닿은 문장을 적어 보세요.</p>
         </div>
-        <!-- v6.0 : 추천 문장 카드 — `눌러서 담기 ↗`를 카드 우하단에 컴팩트 배치(출처와 같은 줄) · 긴 안내문 제거 -->
-        <div class="reco-box" id="recoBox" hidden>
-          <button class="reco-text" id="recoText" type="button" aria-label="추천 문장을 입력칸에 담기">
-            <span class="reco-sent" id="recoSent"></span>
-            <span class="reco-meta"><span class="reco-src" id="recoSrc"></span><span class="reco-tap">눌러서 담기 ↗</span></span>
-          </button>
-          <div class="reco-foot">
-            <div class="reco-nav">
-              <button id="recoPrev" type="button" aria-label="이전 추천 문장">‹</button>
-              <span class="reco-idx" id="recoIdx">1 / 5</span>
-              <button id="recoNext" type="button" aria-label="다음 추천 문장">›</button>
-            </div>
-          </div>
-        </div>
         <!-- v5.8 : 입력칸 가로를 살짝 줄이고 옆에 같은 높이의 둥근 정사각 입체 버튼(추천 / 문장) -->
         <div class="custom-input-row">
           <textarea id="customText" class="custom-input" rows="2" maxlength="140" placeholder="한 문장만 적어도 괜찮아요"></textarea>
-          <button class="reco-pill reco-square" id="recoToggle" type="button" aria-expanded="false" aria-controls="recoBox" aria-label="추천 문장 받기"><span>추천</span> <span>문장</span></button>
+          <button class="reco-pill reco-square" id="recoToggle" type="button" aria-expanded="false" aria-controls="collectToday" aria-label="추천 문장 받기"><span>추천</span> <span>문장</span></button>
         </div>
         <label class="custom-src-row">
           <span class="custom-src-label">출처 (선택)</span>
@@ -2891,7 +2975,7 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
       <div class="letter-body">
         <p class="letter-line season" id="letterSeason"></p>
         <!-- v6.3 : 가상 공간 · AI 활용 안내 + 제주어 자료 출처 (서명 위 3줄 + 서명 1줄 = 4줄) -->
-        <p class="letter-ai">제주의 풍경을 모티브로 만든 가상의 공간이에요.<br>주인장의 기획·감성에 AI로 풍경과 음악을 더했어요.<br>제주어 자료 출처: 제주어왓(제주학연구센터)</p>
+        <p class="letter-ai">제주의 풍경을 모티브로 만든 가상의 공간이에요.<br>주인장의 기획·감성에 AI로 풍경과 음악을 더했어요.<br>제주어 자료 출처: 제주어왓(제주학연구센터) · 개정·증보 제주어사전(2009)</p>
         <p class="letter-sign">— 무늬셜 드림</p>
       </div>
     </section>
@@ -2959,7 +3043,7 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
 
   <!-- v6.3 : 맨 아래 footer — © 2026 무늬셜 · v6.3 · 풍경·음악 AI 활용 (반투명 박스 없이 흰 글자) -->
   <footer id="siteFoot" class="site-foot" aria-label="저작권 및 버전">
-    <span class="site-foot-copy">© 2026 무늬셜 · v6.3 · 풍경·음악 AI 활용</span>
+    <span class="site-foot-copy">© 2026 무늬셜 · v6.4 · 풍경·음악 AI 활용</span>
   </footer>
 
   <!-- v5.9 : 모바일 ↔ 밀어 보세요 힌트 (첫 방문 팝업·투어와 무관하게 따로 1회 표시) -->
@@ -3897,6 +3981,23 @@ function koDate(iso) {
  *   · 넣을 요소 딱 4가지: ① 상단 타이틀 `또똣모먼트에서 함께한 순간` ② 본문(필사한 문장) ③ 출처(있을 때만) ④ 쓴 날짜
  *   · 공간명·날씨/시간대·머문 시간·감정·메모·제주어 설명·슬로건·장식·이중 프레임은 모두 삭제
  *   · 따뜻한 미색 종이(#FAF6EF) + 아주 얇은 구분선 1개만, 엽서 같은 넓은 여백의 미니멀 레이아웃 */
+/* v6.4 : 필사카드 1080×1080 배경 이미지(코튼지·한지 질감) 미리 로드 — 미로드·실패 시 기존 #F8ECEE 폴백 */
+const CARD_BG_URL = 'assets/card_bg_1080.jpg';
+let CARD_BG_IMG = null, CARD_BG_P = null;
+function ensureCardBg() {
+  if (CARD_BG_P) return CARD_BG_P;
+  CARD_BG_P = new Promise(function (resolve) {
+    try {
+      const img = new Image();
+      img.decoding = 'async';
+      img.onload = function () { if ((img.naturalWidth || img.width) > 0) CARD_BG_IMG = img; resolve(!!CARD_BG_IMG); };
+      img.onerror = function () { resolve(false); };
+      img.src = CARD_BG_URL;
+      if (img.complete && (img.naturalWidth || img.width) > 0) { CARD_BG_IMG = img; resolve(true); }
+    } catch (e) { resolve(false); }
+  });
+  return CARD_BG_P;
+}
 /* v5.5 : 카드 PNG를 그리기 전에 필요한 웹폰트 서브셋을 먼저 불러온다 — Noto Serif KR은 한글을 유니코드 범위별 조각으로 나눠 받기 때문에,
  *        화면에 없던 낱글자('앉'·'흘' 등)는 로딩 전에 캔버스에 그리면 비트맵 대체 폰트로 깨진다. */
 function ensureCardFonts(sampleText) {
@@ -3916,6 +4017,7 @@ function ensureCardFonts(sampleText) {
         document.fonts.load('500 27px "Noto Sans KR"', '0123456789. ()월화수목금토일'),
         document.fonts.load('500 23px "Noto Sans KR"', nickSample)
       ];
+      jobs.push(ensureCardBg());
       Promise.all(jobs.map(function (p) { return p.catch(function () { return null; }); }))
         .then(function () { return document.fonts.ready; })
         .then(function () { clearTimeout(timer); fin(); }, function () { clearTimeout(timer); fin(); });
@@ -3928,9 +4030,18 @@ function renderPilssaCard(entry, hwImg) {
   cv.width = W; cv.height = H;
   const ctx = cv.getContext('2d');
 
-  /* 1) v5.6 : 여리한 로즈 밀크 바탕 (#F8ECEE) */
+  /* 1) v6.4 : 1080×1080 코튼지·한지 질감 배경 (미로드 시 여리한 로즈 밀크 #F8ECEE 폴백) */
   ctx.fillStyle = '#F8ECEE';
   ctx.fillRect(0, 0, W, H);
+  if (CARD_BG_IMG && (CARD_BG_IMG.naturalWidth || CARD_BG_IMG.width) > 0) {
+    try {
+      ctx.save();
+      ctx.imageSmoothingEnabled = true;
+      if ('imageSmoothingQuality' in ctx) ctx.imageSmoothingQuality = 'high';
+      ctx.drawImage(CARD_BG_IMG, 0, 0, W, H);
+      ctx.restore();
+    } catch (e) {}
+  }
 
   /* 2) 상단 타이틀 — 부드러운 코코아 브라운 */
   ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
@@ -4817,7 +4928,7 @@ window.DDODDOT_FIREBASE_CONFIG = window.DDODDOT_FIREBASE_CONFIG || {
 };
 
 const ROOM = { NAME: 'main', MAX_SEATED: 70, MAX_QUEUE: 10, STALE_MS: 10 * 60 * 1000, HEARTBEAT_MS: 20000, SDK: 'https://www.gstatic.com/firebasejs/10.12.0/' };
-const ROOM_BASE_TITLE = '또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.3';
+const ROOM_BASE_TITLE = '또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.4';
 const ROOM_READY_TITLE = '🟢 입장 가능! — 또똣모먼트';
 
 /* v5.5 : 익명 기기 키 — Firebase 익명 UID를 SHA-256 해시해 앞 16자리만 쓴다 (원본 UID·글 내용은 통계에 저장하지 않음) */
@@ -4915,8 +5026,10 @@ class CoPresence {
       this.app = app;
       const auth = authMod.getAuth(app);
       this.auth = auth;
-      const cred = await authMod.signInAnonymously(auth);
-      this.uid = cred && cred.user ? cred.user.uid : null;
+      /* v6.4 : 대문에서 gateRoom이 이미 익명 로그인했으면 같은 UID 재사용 (대기표·접속 슬롯 키 일치) */
+      let user = auth.currentUser || null;
+      if (!user) { const cred = await authMod.signInAnonymously(auth); user = cred && cred.user ? cred.user : null; }
+      this.uid = user ? user.uid : null;
       if (!this.uid) throw new Error('no-anon-uid');
       const db = dbMod.getDatabase(app);
       this.db = db;
@@ -5438,7 +5551,7 @@ const LS_KEYS = {
   heartDay: 'ddoddot_heart_day_v1'
 };
 const SEEN_VERSION_KEY = 'pilssa_seen_version';
-const APP_VERSION = 'v6.3';
+const APP_VERSION = 'v6.4';
 const SEAT_KEY = 'ddoddot_seat_v1';
 const WIND_RESET_KEY = 'ddoddot_wind_off_v52';
 const LAMP_HINT_KEY = 'ddoddot_lamp_hint_v58';
@@ -6009,29 +6122,36 @@ function renderOtherSeats() {
   try { syncMineSeatOffset(); } catch (e) {}
 }
 
-/* v5.2 : 만석 · 대기열 안내 오버레이 — 실제 presence 기준 상태를 그대로 보여 준다 (가짜 인원 0) */
+/* v6.4 : 만석 · 대기 인원 안내 오버레이 — 실제 presence/queue 기준 상태 그대로 (가짜 인원 0 · `대기열` 대신 `대기 인원`) */
 function renderRoomGate() {
   const ov = $('roomGate'); if (!ov) return;
+  /* v6.4 : 대문에서 문을 누른 직후의 만석 팝업은 gateRoom이 관리한다 — 대문이 아직 떠 있고 아직 입장 전이면 coPresence 렌더로 덮지 않는다 */
+  if (!state.entered && window.__DD_GATE_ACTIVE__) return;
   const st = coPresence.status;
   const show = (st === 'full' || st === 'queued' || st === 'queue_full' || st === 'ready');
   if (!show) { ov.hidden = true; ov.setAttribute('data-status', 'hidden'); return; }
   ov.hidden = false;
   ov.setAttribute('data-status', st);
-  const icon = $('roomGateIcon'), title = $('roomGateTitle'), desc = $('roomGateDesc');
-  const bQueue = $('roomQueueBtn'), bEnter = $('roomEnterBtn'), bCancel = $('roomCancelBtn');
+  const icon = $('roomGateIcon'), title = $('roomGateTitle'), d1 = $('roomGateDesc'), d2 = $('roomGateDesc2');
+  const bClose = $('roomCloseBtn'), bQueue = $('roomQueueBtn'), bEnter = $('roomEnterBtn'), bCancel = $('roomCancelBtn');
+  function setDesc(a, b) { if (d1) { d1.hidden = !a; d1.innerHTML = a || ''; } if (d2) { d2.hidden = !b; d2.innerHTML = b || ''; } }
   if (st === 'full') {
-    icon.textContent = '🪑'; title.textContent = '지금은 자리가 모두 찼어요.'; desc.hidden = true;
-    bQueue.hidden = false; bEnter.hidden = true; bCancel.hidden = true;
+    icon.textContent = '🪑'; title.textContent = '지금 동시 입장 정원이 모두 차서 잠시 기다려야 해요.';
+    const qlen = (function () { try { return coPresence._queueList(Date.now()).length; } catch (e) { return 0; } })();
+    setDesc('지금 대기하시면 <strong>' + (qlen + 1) + '번째</strong>로 입장하실 수 있어요.', '대기를 원하시면 이 화면을 열어 두세요. (PC는 최소화 가능)<br>자리가 나면 바로 알려 드릴게요.');
+    bClose.hidden = false; bClose.textContent = '다음에 오기'; bQueue.hidden = false; bQueue.textContent = '대기하기'; bEnter.hidden = true; bCancel.hidden = true;
   } else if (st === 'queue_full') {
-    icon.textContent = '🌙'; title.textContent = '지금은 자리와 대기열이 모두 찼어요. 잠시 후 다시 들러 주세요.'; desc.hidden = true;
-    bQueue.hidden = true; bEnter.hidden = true; bCancel.hidden = true;
+    icon.textContent = '🌙'; title.textContent = '지금은 자리와 대기 인원이 모두 찼어요.';
+    setDesc('', '잠시 후 다시 들러 주세요.');
+    bClose.hidden = false; bClose.textContent = '닫기'; bQueue.hidden = true; bEnter.hidden = true; bCancel.hidden = true;
   } else if (st === 'queued') {
-    icon.textContent = '⏳'; title.textContent = '지금은 자리가 모두 찼어요. 대기 ' + coPresence.myQueuePos + '번째예요.'; desc.hidden = false;
-    desc.textContent = '대기를 원할 경우 이 화면을 열어두세요.(PC는 최소화 가능)';
-    bQueue.hidden = true; bEnter.hidden = true; bCancel.hidden = false;
+    icon.textContent = '⏳'; title.innerHTML = '현재 대기 <strong>' + coPresence.myQueuePos + '번째</strong>예요.';
+    setDesc('', '이 화면을 열어 두시면 자리가 나는 대로 알려 드릴게요.');
+    bClose.hidden = true; bQueue.hidden = true; bEnter.hidden = true; bCancel.hidden = false; bCancel.textContent = '대기 취소';
   } else if (st === 'ready') {
-    icon.textContent = '🟢'; title.textContent = '자리가 났어요! 지금 들어오실 수 있어요.'; desc.hidden = true;
-    bQueue.hidden = true; bEnter.hidden = false; bCancel.hidden = false;
+    icon.textContent = '🟢'; title.textContent = '자리가 났어요! 지금 들어오실 수 있어요.';
+    setDesc('', '');
+    bClose.hidden = true; bQueue.hidden = true; bEnter.hidden = false; bEnter.textContent = '입장하기'; bCancel.hidden = false; bCancel.textContent = '대기 취소';
   }
 }
 
@@ -6674,25 +6794,52 @@ function setRecoBtn(open) {
   btn.innerHTML = open ? '<span>추천</span> <span>닫기</span>' : '<span>추천</span> <span>문장</span>';
   btn.setAttribute('aria-label', open ? '추천 문장 닫기' : '추천 문장 받기');
 }
-function resetRecoState(pickRandom) {
-  const box = $('recoBox');
-  if (box) box.hidden = true;
-  setRecoBtn(false);
-  const list = recoList();
-  recoIdx = (pickRandom && list.length) ? Math.floor(Math.random() * list.length) : 0;
-  renderReco();
+/* v6.4 : 문장 상자 안내 — 이 기기에서 처음 한 번만, 첫 방문 안내처럼 상자만 밝게, 2초 뒤 사라짐(아무 데나 눌러도 닫힘, 터치는 그대로 통과) */
+let sentCoachTimer = 0;
+function hideSentCoach() {
+  clearTimeout(sentCoachTimer);
+  const el = $('sentCoach'); if (el) el.remove();
+  document.removeEventListener('pointerdown', hideSentCoach, true);
 }
-function toggleReco() {
-  const box = $('recoBox'), btn = $('recoToggle');
-  if (!box || !btn) return;
-  const open = box.hidden;
-  box.hidden = !open;
+const SENT_COACH_KEY = 'ddoddot_sent_coach_seen';
+function showSentCoach() {
+  hideSentCoach();
+  try { if (localStorage.getItem(SENT_COACH_KEY)) return; } catch (e) {}
+  requestAnimationFrame(function () {
+    const box = $('collectToday'); if (!box || !box.getClientRects().length) return;
+    const r = box.getBoundingClientRect();
+    const el = document.createElement('div');
+    el.id = 'sentCoach'; el.className = 'sent-coach'; el.setAttribute('role', 'status');
+    el.innerHTML = '<div class="tour-spot"></div><div class="tour-bubble"><p class="tour-text">문장을 누르면 입력칸에 담겨요 👇</p></div>';
+    document.body.appendChild(el);
+    try { localStorage.setItem(SENT_COACH_KEY, '1'); } catch (e) {}
+    const spot = el.firstChild, bub = el.lastChild;
+    spot.style.transition = 'none';
+    spot.style.left = (r.left - 4) + 'px'; spot.style.top = (r.top - 4) + 'px';
+    spot.style.width = (r.width + 8) + 'px'; spot.style.height = (r.height + 8) + 'px';
+    bub.style.left = Math.max(12, Math.min(window.innerWidth - bub.offsetWidth - 12, r.left + r.width / 2 - bub.offsetWidth / 2)) + 'px';
+    bub.style.top = Math.max(12, r.top - bub.offsetHeight - 14) + 'px';
+    document.addEventListener('pointerdown', hideSentCoach, true);
+    sentCoachTimer = setTimeout(hideSentCoach, 2000);
+  });
+}
+function setSentBox(open) {
+  const box = $('collectToday'), hint = document.querySelector('#panelCustom .custom-head');
+  if (box) box.hidden = !open;
+  if (hint) hint.hidden = open;   /* 직접 쓰기 안내는 상자가 닫혀 있을 때만 */
+  if (!open) hideSentCoach();
   setRecoBtn(open);
-  if (open) renderReco();
+}
+function resetRecoState() { setSentBox(false); }
+function toggleReco() {
+  const box = $('collectToday'); if (!box) return;
+  const open = box.hidden;
+  setSentBox(open);
+  if (open) { renderToday(); showSentCoach(); }
 }
 function copyRecoToInput() {
-  const list = recoList(); const n = list.length; if (!n) return;
-  const s = list[recoIdx % n];
+  const list = currentList(); const n = list.length; if (!n) return;
+  const s = list[((state.sentIdx % n) + n) % n];
   const ct = $('customText'), cs = $('customSrc');
   const apply = function () {
     if (ct) ct.value = s.t;
@@ -6701,12 +6848,11 @@ function copyRecoToInput() {
     try { state.customDraft = ct ? ct.value : ''; } catch (e) {}
     persistCollectDraft();
     if (ct) { try { ct.focus(); } catch (e) {} }
-    toast('추천 문장을 입력칸에 담았어요', 1500);
+    toast('문장을 입력칸에 담았어요', 1500);
   };
-  /* v5.9 : 입력칸에 적어 둔 글이 있으면 바로 덮어쓰지 않고 확인 */
   const cur = ct ? String(ct.value || '').trim() : '';
   if (cur && cur !== s.t) {
-    askConfirm('작성 중인 글을 바꿀까요?', '입력칸에 적어 둔 글 대신 추천 문장과 출처로 바뀌어요.', apply);
+    askConfirm('작성 중인 글을 바꿀까요?', '입력칸에 적어 둔 글 대신 이 문장과 출처로 바뀌어요.', apply);
     return;
   }
   apply();
@@ -7301,7 +7447,8 @@ const HAND_ERASER_W = 16;
 const hand = {
   mode: 'type', tool: 'pen', pen: 'thin', guide: true,
   dpr: 1, cssW: 0, cssH: 0,
-  strokes: [], cur: null, raf: 0, pointerId: null
+  strokes: [], cur: null, raf: 0, pointerId: null,
+  lastPenTs: 0   /* v6.4 : 팜 리젝션 — 마지막 펜 입력 시각 */
 };
 function setWriteMode(mode, opts) {
   opts = opts || {};
@@ -7409,14 +7556,18 @@ function handDrawGuide() {
     }
   }
 }
-/* v6.1.1 : 손가락(touch)·마우스 속도 감응 필압
+/* v6.1.1 : 손가락(touch)·마우스 속도 감응 필압 (v6.4에서도 그대로 유지)
  *   · v = 이동거리(css px) / 경과(ms) — 천천히(≤0.06px/ms) 쓰면 base×1.40 도톰, 빠르게(≥1.15px/ms) 그으면 base×0.36 날렵
- *   · 직전 점의 w와 EMA(지수이동평균)로 스무딩해 굵기가 튀지 않고 부드럽게 이어짐
- *   · S펜·애플펜슬(pointerType=pen · pressure>0)은 기존 실제 필압 공식을 유지하고 EMA 스무딩만 결합 */
+ *   · 직전 점의 w와 EMA(지수이동평균)로 스무딩해 굵기가 튀지 않고 부드럽게 이어짐 */
 const HAND_SPD_SLOW = 1.40, HAND_SPD_FAST = 0.36;
 const HAND_SPD_V0 = 0.06, HAND_SPD_V1 = 1.15;
 const HAND_W_EMA = 0.34;
 const HAND_TAPER_MIN_LEN = 18, HAND_TAPER_MIN_V = 0.55;
+/* v6.4 : 애플펜슬 2 필압 대수술 — 감마 곡선 + 속도 보조 25% 결합
+ *   · lo = base×0.28 (가벼운 획은 날렵) ~ hi = base×2.80 (힘껏 누르면 손가락 최대 1.40의 2배!)
+ *   · pressure^1.18 감마로 약한 필압은 더 가늘고, 살짝 힘을 주면 빠르게 도톰해진다 */
+const HAND_PEN_LO = 0.28, HAND_PEN_HI = 2.80, HAND_PEN_GAMMA = 1.18, HAND_PEN_SPD_MIX = 0.25;
+const HAND_PALM_GUARD_MS = 700;
 function handSpeedFactor(v) {
   let x = (v - HAND_SPD_V0) / (HAND_SPD_V1 - HAND_SPD_V0);
   x = x < 0 ? 0 : (x > 1 ? 1 : x);
@@ -7424,10 +7575,19 @@ function handSpeedFactor(v) {
   return HAND_SPD_SLOW - (HAND_SPD_SLOW - HAND_SPD_FAST) * s;
 }
 function handPressureFactor(pressure) {
+  /* 이전 공식 (v6.1.1) — 참고용으로 남김 */
   return 0.55 + 0.6 * Math.min(1, Math.max(0, pressure));
 }
+function handPenPressureFactor(pressure, v) {
+  const p = Math.min(1, Math.max(0, Number(pressure) || 0));
+  const g = Math.pow(p, HAND_PEN_GAMMA);
+  const pFactor = HAND_PEN_LO + (HAND_PEN_HI - HAND_PEN_LO) * g;
+  const sf = (typeof v === 'number' && isFinite(v)) ? handSpeedFactor(v) : 1;
+  const assist = (1 - HAND_PEN_SPD_MIX) + HAND_PEN_SPD_MIX * sf; /* 속도 보조 25% */
+  return pFactor * assist;
+}
 function handStartWidth(penBase, pressure, ptype) {
-  if (ptype === 'pen' && pressure > 0) return penBase * handPressureFactor(pressure);
+  if (ptype === 'pen' && pressure > 0) return penBase * handPenPressureFactor(pressure, null);
   return penBase * 1.05;
 }
 function handStrokeWidth(stroke, prev, x, y, t, pressure, ptype) {
@@ -7436,25 +7596,27 @@ function handStrokeWidth(stroke, prev, x, y, t, pressure, ptype) {
   const dt = Math.max(1, (t || 0) - (prev.t || 0));
   const dx = x - prev.x, dy = y - prev.y;
   const v = Math.sqrt(dx * dx + dy * dy) / dt; /* css px / ms — 빠를수록 가늘게 */
-  let target, lo, hi;
+  let target, lo, hi, isPenPressure = false;
   if (ptype === 'pen' && pressure > 0) {
-    /* 스타일러스 실제 필압 — 기존 공식 유지 */
-    target = Math.max(base * 0.46, Math.min(base * 1.32, base * handPressureFactor(pressure)));
-    lo = base * 0.46; hi = base * 1.32;
+    /* v6.4 : 스타일러스 실제 필압 — 감마 곡선 + 속도 보조 25%, lo 0.28 ~ hi 2.80 */
+    isPenPressure = true;
+    lo = base * HAND_PEN_LO; hi = base * HAND_PEN_HI;
+    target = base * handPenPressureFactor(pressure, v);
+    target = Math.max(lo, Math.min(hi, target));
   } else {
-    /* 손가락·마우스 — 속도 기반 굵기(천천히 = 도톰 / 빠르게 = 날렵) */
+    /* 손가락·마우스 — 속도 기반 굵기(천천히 = 도톰 / 빠르게 = 날렵) · v6.1.1 그대로 */
     target = base * handSpeedFactor(v);
     lo = base * 0.34; hi = base * 1.42;
   }
   const prevW = (prev && prev.w > 0) ? prev.w : target;
-  const w = prevW + (target - prevW) * HAND_W_EMA; /* 직전 점의 w와 EMA 스무딩 */
+  const ema = isPenPressure ? 0.42 : HAND_W_EMA; /* 펜 필압은 굵기 변화에 빠르게 반응 */
+  const w = prevW + (target - prevW) * ema; /* 직전 점의 w와 EMA 스무딩 */
   return Math.max(lo, Math.min(hi, w));
 }
 /* v6.1.1 : 획이 빠른 움직임으로 끝났을 때 마지막 1~2점을 자연스럽게 가늘게(테이퍼)
- *   · 짧은 점 찍기(자음 점·마침표 등 · 총 길이 18px 미만)와 지우개, S펜 실제 필압 획은 둥글게 그대로 */
+ *   · v6.4 : 펜(애플펜슬)에도 적용 — 빠른 끝점이 자연스럽게 가늘어진다 (짧은 점 찍기·지우개는 제외) */
 function handTaperStroke(stroke) {
   if (!stroke || stroke.tool === 'eraser') return;
-  if (stroke.ptype === 'pen') return;
   const pts = stroke.pts;
   if (!pts || pts.length < 2) return;
   if ((stroke.len || 0) < HAND_TAPER_MIN_LEN) return;
@@ -7521,9 +7683,32 @@ function handPos(e) {
   const r = $('handCanvas').getBoundingClientRect();
   return { x: e.clientX - r.left, y: e.clientY - r.top };
 }
+function handNowTs() { return (typeof performance !== 'undefined' && performance.now) ? performance.now() : Date.now(); }
+function handCancelStroke(pointerId) {
+  if (!hand.cur) return;
+  if (pointerId != null && hand.pointerId !== pointerId) return;
+  const stroke = hand.cur;
+  try { const cv = $('handCanvas'); if (cv && cv.releasePointerCapture && hand.pointerId != null) cv.releasePointerCapture(hand.pointerId); } catch (err) {}
+  const idx = hand.strokes.indexOf(stroke);
+  if (idx >= 0) hand.strokes.splice(idx, 1);
+  hand.cur = null; hand.pointerId = null;
+  handDrawInk();
+}
 function handPointerDown(e) {
-  if (hand.mode !== 'hand' || hand.pointerId !== null) return;
-  if (e.pointerType === 'mouse' && e.button > 0) return;
+  if (hand.mode !== 'hand') return;
+  const ptype = e.pointerType || 'mouse';
+  const now = handNowTs();
+  if (ptype === 'pen') {
+    hand.lastPenTs = now;
+    /* v6.4 팜 리젝션 : 손가락(touch) 획이 내려와 있어도 펜이 내려오면 즉시 그 획을 취소하고 펜이 선점 */
+    if (hand.cur && hand.cur.ptype === 'touch') handCancelStroke(hand.pointerId);
+  } else if (ptype === 'touch') {
+    /* v6.4 팜 리젝션 : 마지막 펜 입력 후 700ms 동안 터치(손바닥) 무시 · 펜 획 진행 중 터치 무시 */
+    if (hand.lastPenTs && (now - hand.lastPenTs) < HAND_PALM_GUARD_MS) { try { e.preventDefault(); } catch (err) {} return; }
+    if (hand.cur && hand.cur.ptype === 'pen') { try { e.preventDefault(); } catch (err) {} return; }
+  }
+  if (hand.pointerId !== null) return;
+  if (ptype === 'mouse' && e.button > 0) return;
   e.preventDefault();
   const cv = $('handCanvas');
   try { cv.setPointerCapture(e.pointerId); } catch (err) {}
@@ -7533,13 +7718,14 @@ function handPointerDown(e) {
   const base = tool === 'eraser' ? HAND_ERASER_W : (hand.pen === 'bold' ? HAND_PEN_BOLD : HAND_PEN_THIN);
   const p = handPos(e);
   const t = (typeof e.timeStamp === 'number' && e.timeStamp > 0) ? e.timeStamp : performance.now();
-  const w0 = tool === 'eraser' ? HAND_ERASER_W : handStartWidth(base, e.pressure || 0, e.pointerType);
-  const stroke = { tool: tool, base: base, ptype: e.pointerType || 'mouse', len: 0, tapered: false, pts: [{ x: p.x, y: p.y, w: w0, t: t }] };
+  const w0 = tool === 'eraser' ? HAND_ERASER_W : handStartWidth(base, e.pressure || 0, ptype);
+  const stroke = { tool: tool, base: base, ptype: ptype, len: 0, tapered: false, pts: [{ x: p.x, y: p.y, w: w0, t: t }] };
   hand.cur = stroke;
   hand.strokes.push(stroke);
   handScheduleInk();
 }
 function handPointerMove(e) {
+  if (e.pointerType === 'pen') hand.lastPenTs = handNowTs();
   if (hand.pointerId !== e.pointerId || !hand.cur) return;
   e.preventDefault();
   let evs = [];
@@ -7561,6 +7747,7 @@ function handPointerMove(e) {
   handScheduleInk();
 }
 function handPointerUp(e) {
+  if (e.pointerType === 'pen') hand.lastPenTs = handNowTs();
   if (hand.pointerId !== e.pointerId) return;
   const stroke = hand.cur;
   if (stroke) {
@@ -7694,6 +7881,14 @@ function bindHandwritingUI() {
   cv.addEventListener('pointercancel', handPointerUp);
   cv.addEventListener('lostpointercapture', function (e) { if (hand.pointerId === e.pointerId) { hand.pointerId = null; hand.cur = null; handDrawInk(); } });
   cv.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+  /* v6.4 : 아이패드 파란 선택 영역·길게 누르기 콜아웃 차단 (handStage / handCanvas touchstart·selectstart) */
+  const stEl = $('handStage');
+  const blockHandSel = function (e) { if (hand.mode === 'hand') { try { e.preventDefault(); } catch (err) {} } };
+  cv.addEventListener('touchstart', blockHandSel, { passive: false });
+  if (stEl) stEl.addEventListener('touchstart', blockHandSel, { passive: false });
+  cv.addEventListener('selectstart', blockHandSel);
+  if (stEl) stEl.addEventListener('selectstart', blockHandSel);
+  cv.addEventListener('dragstart', blockHandSel);
   const tT = $('modeTypeTab'); if (tT) tT.addEventListener('click', function () { setWriteMode('type'); });
   const tH = $('modeHandTab'); if (tH) tH.addEventListener('click', function () { setWriteMode('hand'); });
   const pt = $('penThin'); if (pt) pt.addEventListener('click', function () { hand.pen = 'thin'; hand.tool = 'pen'; updateHandUI(); });
@@ -8100,6 +8295,31 @@ function closeLetter() { $('letterModal').hidden = true; }
  *   · `내 마음 서랍`(기기 저장)과 분리 — 이 내용은 기기가 아닌 운영자에게 익명으로 전송돼요
  * ============================================================ */
 let fbFrom = '';
+/* v6.4 : 💌 마음 남기기 → 운영자 구글 시트 자동 저장(Apps Script 웹 앱) 병행 전송
+ *   · 기존 Firebase feedback/{date}/{uid} 저장은 그대로 유지 · no-cors text/plain POST로 preflight 없이 전송
+ *   · body = { good:[id...], wish:[id...], want:[id...], memo } · 실패해도 사용자 UX에 영향 0 */
+const FB_SHEET_URL = 'https://script.google.com/macros/s/AKfycbwW_3m6zGSsjPznvIXnB1NdHgZ8jZmCONszkzOAhzEZTZbbtDO1n_F7MLSur2MA8_Pl/exec';
+function feedbackSheetPayload(data) {
+  const good = [], wish = [], want = [];
+  const picks = (data && data.picks && typeof data.picks === 'object') ? data.picks : {};
+  Object.keys(picks).forEach(function (k) {
+    if (!picks[k]) return;
+    if (k.indexOf('good_') === 0) good.push(k.slice(5));
+    else if (k.indexOf('wish_') === 0) wish.push(k.slice(5));
+    else if (k.indexOf('want_') === 0) want.push(k.slice(5));
+  });
+  return { good: good, wish: wish, want: want, memo: String((data && data.note) || '').slice(0, 100) };
+}
+function sendFeedbackToSheet(data) {
+  try {
+    const body = JSON.stringify(feedbackSheetPayload(data));
+    return fetch(FB_SHEET_URL, {
+      method: 'POST', mode: 'no-cors',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: body, keepalive: true
+    }).catch(function () { return null; });
+  } catch (e) { return Promise.resolve(null); }
+}
 function collectFeedback() {
   const picks = {};
   document.querySelectorAll('#feedbackModal .fb-chip[aria-pressed="true"]').forEach(function (b) {
@@ -8146,6 +8366,8 @@ function submitFeedback(ev) {
   if (btn && btn.disabled) return;
   if (btn) btn.disabled = true;
   setFbError('');
+  /* v6.4 : 구글 시트로도 병행 전송 (결과와 무관하게 조용히) */
+  try { sendFeedbackToSheet(data); } catch (e) {}
   Promise.resolve().then(function () { return coPresence.sendFeedback(data); }).then(function (res) {
     if (res && res.ok) {
       closeFeedback();
@@ -8698,9 +8920,6 @@ function bindUI() {
   const cPrevB = $('cSentPrev'); if (cPrevB) cPrevB.addEventListener('click', function () { state.manualPaged = true; state.sentIdx -= 1; renderToday(); });
   const cNextB = $('cSentNext'); if (cNextB) cNextB.addEventListener('click', function () { state.manualPaged = true; state.sentIdx += 1; renderToday(); });
   const cHeartB = $('cHeartBtn'); if (cHeartB) cHeartB.addEventListener('click', tapHeart);
-  const cWriteB = $('cStartWriteBtn'); if (cWriteB) cWriteB.addEventListener('click', function () {
-    const list = currentList(); const s = list[state.sentIdx % list.length]; if (s) startWriting('today', s.t, s.src);
-  });
   const ct = $('customText');
   ct.addEventListener('input', function () {
     state.customDraft = ct.value; updateCustomCount();
@@ -8733,7 +8952,10 @@ function bindUI() {
   const rToggle = $('recoToggle'); if (rToggle) rToggle.addEventListener('click', toggleReco);
   const rPrev = $('recoPrev'); if (rPrev) rPrev.addEventListener('click', function () { recoIdx -= 1; renderReco(); });
   const rNext = $('recoNext'); if (rNext) rNext.addEventListener('click', function () { recoIdx += 1; renderReco(); });
-  const rText = $('recoText'); if (rText) rText.addEventListener('click', copyRecoToInput);
+  const rText = $('cSentText'); if (rText) {
+    rText.addEventListener('click', copyRecoToInput);
+    rText.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); copyRecoToInput(); } });
+  }
   /* v5.6 : 🫧 마음 챙김 `작은 위로` — 접힘 알약 · 이전/다음 · 클릭 시 서랍 입력칸에 담기 */
   const cToggle = $('comfortToggle'); if (cToggle) cToggle.addEventListener('click', toggleComfort);
   const cPrev = $('comfortPrev'); if (cPrev) cPrev.addEventListener('click', function () { comfortIdx -= 1; renderComfort(); });
@@ -9054,46 +9276,455 @@ function initGate() {
     return Promise.resolve(ddSha256Hex(text));
   }
 
-  /* v5.8 : #22 입장문 앞 실시간 인원 — 읽기 전용(presence 구독만, 접속 슬롯·presence 쓰기 0). 통과 후 stopGatePeek()로 해제 */
-  let gatePeekOff = null, gatePeekTimer = 0;
-  function stopGatePeek() {
-    if (gatePeekOff) { try { gatePeekOff(); } catch (e) {} gatePeekOff = null; }
-    if (gatePeekTimer) { clearTimeout(gatePeekTimer); gatePeekTimer = 0; }
+  /* v6.4 : 대문 6규격 레이아웃(A안 v4 시안 그대로) + 만석·대기 인원(문을 눌렀을 때만 presence/queue 확인) */
+  const g64 = {
+    scene: $('ddGateScene'), sky: $('ddGateSky'), layer: $('ddGateLayer'), bg: $('ddGateBg'), fg: $('ddGateFg'),
+    doorway: $('ddDoorway'), doorL: $('ddDoorLeft'), doorR: $('ddDoorRight'), head: $('ddGateHead'),
+    title: $('ddGateTitle'), sub: $('ddGateSub'), en: $('ddGateEn'), en1: $('ddEnLine1'), en2: $('ddEnLine2'),
+    doorBtn: $('ddDoorBtn'), doorChip: $('ddDoorChip'), side: $('ddGateSide'), welcome: $('ddGateWelcome'), pill: $('ddGatePill'),
+    code: $('ddCodeSheet'), tip: $('ddGateTip')
+  };
+  /* v6.4 : WebP 전경 마스크를 못 읽는 구형 브라우저는 PNG 폴백 */
+  if (g64.fg) { try { g64.fg.addEventListener('error', function () { const s = g64.fg.getAttribute('src') || ''; if (/\.webp($|\?)/.test(s)) g64.fg.src = s.replace(/\.webp/, '.png'); }); } catch (e) {} }
+  const GATE_ASSETS = {
+    wide: {
+      bg: 'assets/entrance_sky_wide.jpg', fg: 'assets/entrance_fg_wide.webp',
+      doorL: 'assets/door_left_wide.jpg', doorR: 'assets/door_right_wide.jpg',
+      iw: 1280, ih: 800, peakRatio: 0.375,
+      door: { x: 572 / 1280, y: 477 / 800, w: 142 / 1280, h: 158 / 800 },
+      sky: 'linear-gradient(180deg, #8cb1df 0%, #9abadf 100%)'
+    },
+    vert: {
+      bg: 'assets/entrance_sky_vert.jpg', fg: 'assets/entrance_fg_vert.webp',
+      doorL: 'assets/door_left_vert.jpg', doorR: 'assets/door_right_vert.jpg',
+      iw: 864, ih: 1152, peakRatio: 0.5416667,
+      door: { x: 375 / 864, y: 773 / 1152, w: 118 / 864, h: 133 / 1152 },
+      sky: 'linear-gradient(180deg, #81aadc 0%, #8fb3dc 100%)'
+    }
+  };
+  function gatePreset(w, h, landscape) {
+    if (landscape) {
+      if (w >= 1200 && h >= 640) return { refW: 1440, refH: 900, scaleW: 1, anchor: 'peak', title: 42, sub: 15, en: 114, peek: 0.13, singleEn: false, sideX: 0.05, sideY: 0.33, welcome: 21, pill: 14, icon: 21, door: 13, bottomPad: 24 };
+      if (w >= 760 && h >= 520) return { refW: 1024, refH: 768, scaleW: 1, anchor: 'peak', title: 34, sub: 13.5, en: 92, peek: 0.13, singleEn: false, sideX: 0.04, sideY: 0.33, welcome: 17, pill: 13, icon: 14, door: 12, bottomPad: 24 };
+      return { refW: 844, refH: 390, scaleW: 1, anchor: 'top', title: 20, sub: 9.5, en: 46, peek: 0.12, singleEn: true, sideX: 0.035, sideY: 0.28, welcome: 13, pill: 11, icon: 12, door: 10.5, bottomPad: 24 };
+    }
+    if (w >= 700) return { refW: 768, refH: 1024, scaleW: 1.0, title: 48, sub: 20, en: 108, peek: 0.12, singleEn: false, welcome: 22, pill: 17, icon: 24, door: 15, bottomPad: 32 };
+    if (w <= 360) return { refW: 344, refH: 882, scaleW: 1.54, title: 30, sub: 12, en: 66, peek: 0.12, singleEn: false, welcome: 14.5, pill: 12, icon: 13, door: 11, bottomPad: 24 };
+    if (w >= 480) return { refW: 540, refH: 740, scaleW: 1.06, title: 32, sub: 13, en: 70, peek: 0.13, singleEn: false, welcome: 15.5, pill: 13, icon: 14, door: 12, bottomPad: 20 };
+    return { refW: 390, refH: 844, scaleW: 1.40, title: 34, sub: 13.5, en: 76, peek: 0.12, singleEn: false, welcome: 15.5, pill: 13, icon: 20, door: 11, bottomPad: 24 };
   }
-  function startGatePresencePeek() {
-    const txt = $('ddGateLiveText'); if (!txt) return;
-    const MAXS = ROOM.MAX_SEATED;
-    const safeTxt = '지금 인원 확인 중… · 정원 ' + MAXS + '명';
-    function setLive(n) { txt.textContent = '지금 ' + n + '명 머무는 중 · 정원 ' + MAXS + '명'; try { window.__DD_GATE_LIVE__ = { count: n, max: MAXS, live: true }; } catch (e) {} }
-    function setSafe() { txt.textContent = safeTxt; try { window.__DD_GATE_LIVE__ = { count: null, max: MAXS, live: false }; } catch (e) {} }
-    (async function () {
+  let gateMctx = null;
+  function gateTextMetrics(text, fontCss, size) {
+    try {
+      if (!gateMctx) gateMctx = document.createElement('canvas').getContext('2d');
+      gateMctx.font = fontCss;
+      const m = gateMctx.measureText(text);
+      const fbA = (typeof m.fontBoundingBoxAscent === 'number' && m.fontBoundingBoxAscent > 0) ? m.fontBoundingBoxAscent : size * 0.88;
+      const fbD = (typeof m.fontBoundingBoxDescent === 'number' && isFinite(m.fontBoundingBoxDescent)) ? m.fontBoundingBoxDescent : size * 0.22;
+      const aA = (typeof m.actualBoundingBoxAscent === 'number' && isFinite(m.actualBoundingBoxAscent)) ? m.actualBoundingBoxAscent : size * 0.72;
+      const aD = (typeof m.actualBoundingBoxDescent === 'number' && isFinite(m.actualBoundingBoxDescent)) ? m.actualBoundingBoxDescent : size * 0.04;
+      const topOff = (size - (fbA + fbD)) / 2;
+      const glyphTop = topOff + fbA - aA;
+      const glyphBottom = topOff + fbA + aD;
+      return { glyphTop: glyphTop, glyphBottom: glyphBottom, glyphH: Math.max(1, glyphBottom - glyphTop), width: m.width };
+    } catch (e) {
+      return { glyphTop: size * 0.14, glyphBottom: size * 0.86, glyphH: size * 0.72, width: 0 };
+    }
+  }
+  function layoutGate() {
+    if (!g64.layer || !g64.bg || !g64.title || gate.classList.contains('dd-gate-leaving')) return;
+    const w = window.innerWidth || document.documentElement.clientWidth || 390;
+    const h = window.innerHeight || document.documentElement.clientHeight || 844;
+    const landscape = w >= h * 1.15;
+    const orient = landscape ? 'wide' : 'vert';
+    const cfg = GATE_ASSETS[orient];
+    const p = gatePreset(w, h, landscape);
+    const k = Math.max(0.58, Math.min(1.8, Math.min(w / p.refW, h / p.refH)));
+    const titleSz = p.title * k, subSz = p.sub * k, enSz = p.en * k;
+    const welcomeSz = p.welcome * k, pillSz = p.pill * k, iconSz = p.icon * k, doorSz = p.door * k;
+    const bottomPad = p.bottomPad * Math.max(0.85, Math.min(1.3, k));
+    let nw, nh, px, py;
+    if (landscape) {
+      const s = Math.max(w / cfg.iw, h / cfg.ih) * p.scaleW;
+      nw = cfg.iw * s; nh = cfg.ih * s; px = (w - nw) / 2;
+      if (p.anchor === 'peak') {
+        py = h * 0.375 - nh * cfg.peakRatio;
+        if (py > 0) py = 0;
+        if (py + nh < h) py = h - nh;
+      } else { py = 0; }
+    } else {
+      nw = w * p.scaleW; nh = cfg.ih * (nw / cfg.iw); px = (w - nw) / 2; py = h - nh;
+    }
+    if (gate.getAttribute('data-orient') !== orient) {
+      gate.setAttribute('data-orient', orient);
+      if (g64.bg) g64.bg.src = cfg.bg;
+      if (g64.fg) g64.fg.src = cfg.fg;
+      if (g64.doorL) g64.doorL.src = cfg.doorL;
+      if (g64.doorR) g64.doorR.src = cfg.doorR;
+      if (g64.scene) g64.scene.style.background = orient === 'wide' ? '#9abadf' : '#8fb3dc';
+      if (g64.sky) g64.sky.style.background = cfg.sky;
+    }
+    gate.classList.toggle('g64-portrait', !landscape);
+    g64.layer.style.left = px.toFixed(2) + 'px';
+    g64.layer.style.top = py.toFixed(2) + 'px';
+    g64.layer.style.width = nw.toFixed(2) + 'px';
+    g64.layer.style.height = nh.toFixed(2) + 'px';
+    if (g64.bg) {
+      if (py > 0.5) {
+        const fadeH = Math.max(22, nh * 0.14);
+        const mask = 'linear-gradient(to bottom, rgba(0,0,0,0) 0px, rgba(0,0,0,1) ' + fadeH.toFixed(1) + 'px)';
+        g64.bg.style.webkitMaskImage = mask; g64.bg.style.maskImage = mask;
+      } else {
+        g64.bg.style.webkitMaskImage = ''; g64.bg.style.maskImage = '';
+      }
+    }
+    /* 문(門) 위치 — 배경·전경과 같은 이미지 좌표계 */
+    if (g64.doorway) {
+      g64.doorway.style.left = (cfg.door.x * 100).toFixed(4) + '%';
+      g64.doorway.style.top = (cfg.door.y * 100).toFixed(4) + '%';
+      g64.doorway.style.width = (cfg.door.w * 100).toFixed(4) + '%';
+      g64.doorway.style.height = (cfg.door.h * 100).toFixed(4) + '%';
+    }
+    const dx0 = px + nw * cfg.door.x, dy0 = py + nh * cfg.door.y, dw = nw * cfg.door.w, dh = nh * cfg.door.h;
+    const doorBottom = dy0 + dh;
+    if (g64.doorBtn) {
+      const hx0 = Math.max(0, dx0 - Math.max(4, dw * 0.04)), hy0 = Math.max(0, dy0);
+      const hx1 = Math.min(w, dx0 + dw + Math.max(4, dw * 0.04)), hy1 = Math.min(h, doorBottom + Math.max(3, dh * 0.04));
+      g64.doorBtn.style.left = hx0.toFixed(1) + 'px'; g64.doorBtn.style.top = hy0.toFixed(1) + 'px';
+      g64.doorBtn.style.width = Math.max(28, hx1 - hx0).toFixed(1) + 'px'; g64.doorBtn.style.height = Math.max(32, hy1 - hy0).toFixed(1) + 'px';
+    }
+    if (g64.doorChip) {
+      g64.doorChip.style.fontSize = doorSz.toFixed(2) + 'px';
+      g64.doorChip.style.padding = Math.max(4, doorSz * 0.36).toFixed(1) + 'px ' + Math.max(10, doorSz * 1.02).toFixed(1) + 'px';
+      const cw = g64.doorChip.offsetWidth || 160, chh = g64.doorChip.offsetHeight || 24;
+      let chipCx = Math.max(cw / 2 + 8, Math.min(w - cw / 2 - 8, dx0 + dw / 2));
+      let chipCy = doorBottom - Math.max(8, dh * 0.14) - chh / 2;
+      if (landscape) chipCy = Math.min(chipCy, h - 24 - chh / 2);
+      else chipCy = Math.min(chipCy, h - (bottomPad + 86) - chh / 2);
+      g64.doorChip.style.left = chipCx.toFixed(1) + 'px'; g64.doorChip.style.top = chipCy.toFixed(1) + 'px';
+    }
+    /* 제목·영문 — 영문 마지막 줄 글리프 높이의 peek(12~13%)만 지붕 꼭대기에 걸치게 */
+    const peakY = py + nh * cfg.peakRatio;
+    const enFont = 'italic 600 ' + enSz.toFixed(2) + 'px "Playfair Display", Georgia, "Times New Roman", serif';
+    const subFont = '400 ' + subSz.toFixed(2) + 'px "Gowun Batang", "Noto Serif KR", serif';
+    const titleFont = '300 ' + titleSz.toFixed(2) + 'px "Hahmlet", "Noto Serif KR", serif';
+    if (g64.en1 && g64.en2 && g64.sub && g64.title) {
+      const singleEn = !!p.singleEn;
+      g64.en1.style.display = singleEn ? 'none' : 'block';
+      g64.en2.textContent = singleEn ? 'Ddoddot Moment' : 'Moment';
+      g64.en1.style.fontSize = enSz.toFixed(2) + 'px'; g64.en2.style.fontSize = enSz.toFixed(2) + 'px';
+      g64.sub.style.fontSize = subSz.toFixed(2) + 'px'; g64.title.style.fontSize = titleSz.toFixed(2) + 'px';
+      const m2 = gateTextMetrics(singleEn ? 'Ddoddot Moment' : 'Moment', enFont, enSz);
+      const l2Top = peakY + p.peek * m2.glyphH - m2.glyphBottom;
+      g64.en2.style.top = l2Top.toFixed(2) + 'px';
+      let topOfEn;
+      if (!singleEn) {
+        const l1Top = l2Top - 0.80 * enSz;
+        g64.en1.style.top = l1Top.toFixed(2) + 'px';
+        const m1 = gateTextMetrics('Ddoddot', enFont, enSz);
+        topOfEn = l1Top + m1.glyphTop;
+      } else {
+        topOfEn = l2Top + m2.glyphTop;
+      }
+      const mSub = gateTextMetrics('따로 또 같이, 온라인 필사관', subFont, subSz);
+      const mTitle = gateTextMetrics('또똣모먼트', titleFont, titleSz);
+      const subTop = topOfEn - 1.95 * subSz;
+      const titleTop = subTop - 1.38 * titleSz;
+      g64.sub.style.top = (subTop - mSub.glyphTop).toFixed(2) + 'px';
+      g64.title.style.top = (titleTop - mTitle.glyphTop).toFixed(2) + 'px';
+      gate.__g64 = { orient: orient, w: w, h: h, peakY: peakY, doorBottom: doorBottom, enSz: enSz, titleSz: titleSz, subSz: subSz, peek: p.peek, enLine1GlyphTop: topOfEn, enLine2Top: l2Top, enLine2GlyphH: m2.glyphH };
+    }
+    /* 환영 문장 + 알약(링크 공유 | 앱 설치) */
+    if (g64.side && g64.welcome && g64.pill) {
+      g64.pill.style.setProperty('--g64-icon', iconSz.toFixed(2) + 'px');
+      g64.pill.style.fontSize = pillSz.toFixed(2) + 'px';
+      g64.welcome.style.fontSize = welcomeSz.toFixed(2) + 'px';
+      if (landscape) {
+        g64.side.setAttribute('data-mode', 'landscape');
+        const rx = w - w * p.sideX, wy = h * p.sideY;
+        g64.side.style.left = 'auto'; g64.side.style.right = Math.max(12, w - rx).toFixed(1) + 'px';
+        g64.side.style.top = wy.toFixed(1) + 'px'; g64.side.style.bottom = 'auto'; g64.side.style.width = 'auto'; g64.side.style.textAlign = 'right';
+        g64.welcome.style.position = 'static';
+        g64.pill.style.position = 'static'; g64.pill.style.left = 'auto'; g64.pill.style.top = 'auto'; g64.pill.style.transform = 'none';
+        const pillH = g64.pill.offsetHeight || pillSz * 2.3;
+        const gap = Math.max(6, Math.round(welcomeSz * 3.05 + pillSz * 1.4 - pillH / 2 - welcomeSz * 2.96));
+        g64.pill.style.marginTop = gap + 'px';
+      } else {
+        g64.side.setAttribute('data-mode', 'portrait');
+        const pillCy = h - bottomPad - pillSz * 1.35;
+        const wy = pillCy - pillSz * 1.35 - welcomeSz * 3.0 - 10;
+        g64.side.style.left = '0'; g64.side.style.right = '0'; g64.side.style.top = '0'; g64.side.style.bottom = '0'; g64.side.style.width = 'auto'; g64.side.style.textAlign = 'center';
+        g64.welcome.style.position = 'absolute'; g64.welcome.style.left = '0'; g64.welcome.style.right = '0'; g64.welcome.style.top = wy.toFixed(1) + 'px';
+        g64.pill.style.position = 'absolute'; g64.pill.style.left = '50%'; g64.pill.style.top = pillCy.toFixed(1) + 'px'; g64.pill.style.transform = 'translate(-50%,-50%)'; g64.pill.style.marginTop = '0';
+      }
+    }
+  }
+  layoutGate();
+  try {
+    window.addEventListener('resize', function () { try { layoutGate(); } catch (e) {} });
+    window.addEventListener('orientationchange', function () { setTimeout(function () { try { layoutGate(); } catch (e) {} }, 250); });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { try { layoutGate(); } catch (e) {} });
+    if (document.fonts && document.fonts.load) {
+      Promise.all([
+        document.fonts.load('300 42px "Hahmlet"', '또똣모먼트'),
+        document.fonts.load('400 15px "Gowun Batang"', '따로 또 같이, 온라인 필사관 마음 녹이다 가세요'),
+        document.fonts.load('700 14px "Gowun Batang"', '링크 공유 앱 설치'),
+        document.fonts.load('italic 600 114px "Playfair Display"', 'Ddoddot Moment')
+      ].map(function (pr) { return pr.catch(function () { return null; }); })).then(function () { try { layoutGate(); } catch (e) {} });
+    }
+    setTimeout(function () { try { layoutGate(); } catch (e) {} }, 500);
+    setTimeout(function () { try { layoutGate(); } catch (e) {} }, 1500);
+  } catch (e) {}
+
+  /* v6.4 : 만석·대기 인원 — 문을 눌렀을 때만 presence/queue 읽기, 대기 버튼을 누른 사람만 queue 등록(onDisconnect 자동 해제) */
+  const gateRoom = {
+    p: null, dbMod: null, db: null, presenceRef: null, queueRef: null, queueMeRef: null, uid: null,
+    presence: {}, queue: {}, status: 'local', myQueued: false, myQueuePos: 0, popupOpen: false, busy: false, _notifiedReady: false, _qlen: 0, _free: 0, _seated: 0,
+    init: function () {
+      if (this.p) return this.p;
+      const self = this;
+      this.p = (async function () {
+        try {
+          const cfg = window.DDODDOT_FIREBASE_CONFIG;
+          if (!cfg || !cfg.databaseURL) return false;
+          const base = ROOM.SDK;
+          const appMod = await import(base + 'firebase-app.js');
+          const authMod = await import(base + 'firebase-auth.js');
+          const dbMod = await import(base + 'firebase-database.js');
+          const app = (appMod.getApps && appMod.getApps().length) ? appMod.getApp() : appMod.initializeApp(cfg);
+          const auth = authMod.getAuth(app);
+          let user = auth.currentUser || null;
+          if (!user) { try { const cred = await authMod.signInAnonymously(auth); user = cred && cred.user ? cred.user : (auth.currentUser || null); } catch (e) {} }
+          if (!user) return false;
+          self.uid = user.uid; self.dbMod = dbMod; self.db = dbMod.getDatabase(app);
+          const bp = 'rooms/' + ROOM.NAME;
+          self.presenceRef = dbMod.ref(self.db, bp + '/presence');
+          self.queueRef = dbMod.ref(self.db, bp + '/queue');
+          self.queueMeRef = dbMod.ref(self.db, bp + '/queue/' + self.uid);
+          try { dbMod.onDisconnect(self.queueMeRef).remove().catch(function () {}); } catch (e) {}
+          await new Promise(function (resolve) {
+            let gotP = false, gotQ = false, fin = false;
+            function check() { if (!fin && gotP && gotQ) { fin = true; resolve(); } }
+            dbMod.onValue(self.presenceRef, function (snap) { self.presence = snap.val() || {}; gotP = true; self.eval(); check(); }, function () { gotP = true; check(); });
+            dbMod.onValue(self.queueRef, function (snap) { self.queue = snap.val() || {}; gotQ = true; self.eval(); check(); }, function () { gotQ = true; check(); });
+            setTimeout(function () { if (!fin) { fin = true; resolve(); } }, 2600);
+          });
+          self.eval();
+          return true;
+        } catch (e) { return false; }
+      })();
+      return this.p;
+    },
+    _fresh: function (e, now) { const ts = Number((e && (e.hb || e.ts)) || 0); return ts > 0 && (now - ts) < ROOM.STALE_MS; },
+    _lists: function () {
+      const now = Date.now(); let seated = 0;
+      for (const k in this.presence) if (this._fresh(this.presence[k], now)) seated++;
+      const q = [];
+      for (const k in this.queue) if (this._fresh(this.queue[k], now)) q.push({ uid: k, ts: Number((this.queue[k] && (this.queue[k].ts || this.queue[k].hb)) || 0) });
+      q.sort(function (a, b) { return (a.ts - b.ts) || (a.uid < b.uid ? -1 : a.uid > b.uid ? 1 : 0); });
+      let myIdx = -1; for (let i = 0; i < q.length; i++) if (q[i].uid === this.uid) { myIdx = i; break; }
+      return { seated: seated, free: Math.max(0, ROOM.MAX_SEATED - seated), qlen: q.length, myIdx: myIdx };
+    },
+    eval: function () {
+      if (!this.presenceRef && !this.queueRef) { this.status = 'local'; return 'local'; }
+      const L = this._lists();
+      this._seated = L.seated; this._free = L.free; this._qlen = L.qlen;
+      this.myQueued = L.myIdx >= 0; this.myQueuePos = this.myQueued ? L.myIdx + 1 : 0;
+      let st;
+      if (this.myQueued) st = (this.myQueuePos <= L.free) ? 'ready' : 'queued';
+      else if (L.free > 0) st = 'available';
+      else if (L.qlen >= ROOM.MAX_QUEUE) st = 'queue_full';
+      else st = 'full';
+      const prev = this.status; this.status = st;
+      if ((st === 'ready' || (st === 'available' && this.popupOpen)) && prev !== st && !this._notifiedReady) { this._notifiedReady = true; this.notifyReady(); }
+      if (st !== 'ready' && st !== 'available') this._notifiedReady = false;
+      if (this.popupOpen) this.renderPopup();
+      return st;
+    },
+    notifyReady: function () {
+      try { sound.roomBell(); } catch (e) {}
+      try { if (document.title !== ROOM_READY_TITLE) document.title = ROOM_READY_TITLE; } catch (e) {}
       try {
-        const cfg = window.DDODDOT_FIREBASE_CONFIG;
-        if (!cfg || !cfg.databaseURL) { setSafe(); return; }
-        const base = ROOM.SDK;
-        const appMod = await import(base + 'firebase-app.js');
-        const authMod = await import(base + 'firebase-auth.js');
-        const dbMod = await import(base + 'firebase-database.js');
-        const app = (appMod.getApps && appMod.getApps().length) ? appMod.getApp() : appMod.initializeApp(cfg);
-        const auth = authMod.getAuth(app);
-        try { await authMod.signInAnonymously(auth); } catch (e) {}
-        const db = dbMod.getDatabase(app);
-        const ref = dbMod.ref(db, 'rooms/' + ROOM.NAME + '/presence');
-        gatePeekOff = function () { try { dbMod.off(ref); } catch (e) {} };
-        dbMod.onValue(ref, function (snap) {
-          const p = snap.val() || {}; const now = Date.now(); let n = 0;
-          for (const k in p) { const v = p[k]; const ts = Number((v && (v.hb || v.ts)) || 0); if (ts > 0 && (now - ts) < ROOM.STALE_MS) n++; }
-          setLive(Math.max(1, n));
-        }, function () { setSafe(); });
-        gatePeekTimer = setTimeout(function () { if (!window.__DD_GATE_LIVE__) setSafe(); }, 6000);
-      } catch (e) { setSafe(); }
-    })();
-  }
-  startGatePresencePeek();
+        if (typeof Notification !== 'undefined' && Notification.permission === 'granted') new Notification('또똣모먼트', { body: '자리가 났어요! 지금 들어오실 수 있어요.' });
+      } catch (e) {}
+    },
+    renderPopup: function () {
+      const ov = $('roomGate'); if (!ov) return;
+      const st = this.status;
+      if (st === 'available' && !this.myQueued) {
+        /* 자리가 비었으면 안내 후 입장 버튼 활성화 */
+      }
+      ov.hidden = false; ov.setAttribute('data-status', st);
+      const icon = $('roomGateIcon'), title = $('roomGateTitle'), d1 = $('roomGateDesc'), d2 = $('roomGateDesc2');
+      const bClose = $('roomCloseBtn'), bQueue = $('roomQueueBtn'), bEnter = $('roomEnterBtn'), bCancel = $('roomCancelBtn');
+      function setDesc(a, b) { if (d1) { d1.hidden = !a; d1.innerHTML = a || ''; } if (d2) { d2.hidden = !b; d2.innerHTML = b || ''; } }
+      if (st === 'full') {
+        if (icon) icon.textContent = '🪑';
+        if (title) title.textContent = '지금 동시 입장 정원이 모두 차서 잠시 기다려야 해요.';
+        const pos = (this._qlen || 0) + 1;
+        setDesc('지금 대기하시면 <strong>' + pos + '번째</strong>로 입장하실 수 있어요.', '대기를 원하시면 이 화면을 열어 두세요. (PC는 최소화 가능)<br>자리가 나면 바로 알려 드릴게요.');
+        if (bClose) { bClose.hidden = false; bClose.textContent = '다음에 오기'; }
+        if (bQueue) { bQueue.hidden = false; bQueue.textContent = '대기하기'; }
+        if (bEnter) bEnter.hidden = true; if (bCancel) bCancel.hidden = true;
+      } else if (st === 'queued') {
+        if (icon) icon.textContent = '⏳';
+        if (title) title.innerHTML = '현재 대기 <strong>' + (this.myQueuePos || 1) + '번째</strong>예요.';
+        setDesc('', '이 화면을 열어 두시면 자리가 나는 대로 알려 드릴게요.');
+        if (bClose) bClose.hidden = true; if (bQueue) bQueue.hidden = true; if (bEnter) bEnter.hidden = true;
+        if (bCancel) { bCancel.hidden = false; bCancel.textContent = '대기 취소'; }
+      } else if (st === 'queue_full') {
+        if (icon) icon.textContent = '🌙';
+        if (title) title.textContent = '지금은 자리와 대기 인원이 모두 찼어요.';
+        setDesc('', '잠시 후 다시 들러 주세요.');
+        if (bClose) { bClose.hidden = false; bClose.textContent = '닫기'; }
+        if (bQueue) bQueue.hidden = true; if (bEnter) bEnter.hidden = true; if (bCancel) bCancel.hidden = true;
+      } else if (st === 'ready' || st === 'available') {
+        if (icon) icon.textContent = '🟢';
+        if (title) title.textContent = '자리가 났어요! 지금 들어오실 수 있어요.';
+        setDesc('', '');
+        if (bClose) bClose.hidden = true; if (bQueue) bQueue.hidden = true;
+        if (bEnter) { bEnter.hidden = false; bEnter.textContent = '입장하기'; }
+        if (bCancel) bCancel.hidden = (st === 'available');
+      }
+    },
+    showPopup: function () { this.eval(); this.popupOpen = true; this.renderPopup(); },
+    closePopup: function () {
+      this.popupOpen = false;
+      const ov = $('roomGate'); if (ov) ov.hidden = true;
+      try { if (document.title === ROOM_READY_TITLE) document.title = ROOM_BASE_TITLE; } catch (e) {}
+    },
+    joinQueue: async function () {
+      if (this.busy) return;
+      this.eval();
+      if (this.status !== 'full') { this.renderPopup(); return; }
+      if (!this.dbMod || !this.queueMeRef || !this.uid) return;
+      this.busy = true;
+      const pos = (this._qlen || 0) + 1;
+      this.myQueued = true; this.myQueuePos = pos; this.status = 'queued';
+      this.renderPopup();
+      try {
+        const st = (this.dbMod.serverTimestamp ? this.dbMod.serverTimestamp() : Date.now());
+        await this.dbMod.set(this.queueMeRef, { ts: st, hb: st });
+      } catch (e) {}
+      this.busy = false;
+      this.eval();
+    },
+    removeQueueOnly: function () {
+      this.myQueued = false; this.myQueuePos = 0;
+      if (this.queueMeRef && this.dbMod) {
+        try { return Promise.resolve(this.dbMod.remove(this.queueMeRef)).catch(function () {}); } catch (e) {}
+      }
+      return Promise.resolve();
+    },
+    cancelQueue: async function () {
+      await this.removeQueueOnly();
+      this._notifiedReady = false;
+      this.eval();
+      if (this.popupOpen) this.renderPopup();
+    },
+    stop: function () {
+      try {
+        if (this.dbMod) {
+          if (this.presenceRef) this.dbMod.off(this.presenceRef);
+          if (this.queueRef) this.dbMod.off(this.queueRef);
+        }
+      } catch (e) {}
+    }
+  };
 
   let passed = false;
   try { passed = localStorage.getItem(KEY) === 'ok'; } catch (e) {}
+  try { window.__DD_GATE_ACTIVE__ = true; } catch (e) {}
   let opening = false;
+  let codeOk = false;
+  let doorChecking = false;
+  let gateTipTimer = 0;
+  function showGateTip(text) {
+    const tip = g64.tip; if (!tip) return;
+    tip.textContent = text; tip.classList.add('show');
+    clearTimeout(gateTipTimer);
+    gateTipTimer = setTimeout(function () { tip.classList.remove('show'); }, 2800);
+  }
+  function ddShareLink() {
+    const url = String(location.href || '').split('#')[0];
+    try {
+      if (navigator.share) { navigator.share({ title: '또똣모먼트', text: '따로 또 같이, 온라인 필사관', url: url }).catch(function () {}); return; }
+    } catch (e) {}
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () { showGateTip('링크를 복사했어요 — 함께 나눠 보세요'); }, function () { showGateTip('주소창의 주소를 복사해 공유해 주세요'); });
+        return;
+      }
+    } catch (e) {}
+    showGateTip('주소창의 주소를 복사해 공유해 주세요');
+  }
+  function ddInstallApp() {
+    try {
+      if (window.__DD_BIP__) {
+        const ev = window.__DD_BIP__; window.__DD_BIP__ = null;
+        ev.prompt();
+        if (ev.userChoice && ev.userChoice.catch) ev.userChoice.catch(function () {});
+        return;
+      }
+    } catch (e) {}
+    showGateTip('브라우저 메뉴에서 \'홈 화면에 추가\' 또는 \'앱 설치\'를 눌러 주세요');
+  }
+  function showCodeSheet() {
+    const cs = g64.code; if (!cs) return;
+    cs.hidden = false;
+    const form = $('ddGateForm'), rb = $('ddReturnBox');
+    if (!passed) { if (form) form.style.display = 'block'; if (rb) rb.style.display = 'none'; }
+    setTimeout(function () { try { const inp = $('ddGateInput'); if (inp && !passed) inp.focus(); } catch (e) {} }, 70);
+  }
+  function hideCodeSheet() { if (g64.code) g64.code.hidden = true; }
+  function proceedToDoor() {
+    if (passed || codeOk) {
+      gateRoom.closePopup();
+      if (gateRoom.myQueued) gateRoom.removeQueueOnly().then(function () { enterAndOpenDoor(); });
+      else enterAndOpenDoor();
+    } else {
+      showCodeSheet();
+    }
+  }
+  function checkDoorAndGo() {
+    if (opening || doorChecking) return;
+    doorChecking = true;
+    gateRoom.init().then(function (ok) {
+      doorChecking = false;
+      if (!ok) { proceedToDoor(); return; }
+      const st = gateRoom.eval();
+      if (st === 'available' || st === 'ready' || st === 'local') proceedToDoor();
+      else gateRoom.showPopup();
+    }, function () { doorChecking = false; proceedToDoor(); });
+  }
+  if (g64.doorBtn) g64.doorBtn.addEventListener('click', checkDoorAndGo);
+  if (g64.doorChip) g64.doorChip.addEventListener('click', checkDoorAndGo);
+  const ddShareBtn = $('ddShareBtn'); if (ddShareBtn) ddShareBtn.addEventListener('click', ddShareLink);
+  const ddInstallBtn = $('ddInstallBtn'); if (ddInstallBtn) ddInstallBtn.addEventListener('click', ddInstallApp);
+  const ddCodeClose = $('ddCodeClose'); if (ddCodeClose) ddCodeClose.addEventListener('click', hideCodeSheet);
+  const bQueueG = $('roomQueueBtn');
+  if (bQueueG) bQueueG.addEventListener('click', function () {
+    if (!state.entered && window.__DD_GATE_ACTIVE__) { try { gateRoom.joinQueue(); } catch (e) {} }
+    else { try { coPresence.joinQueue(); } catch (e) {} }
+  });
+  const bCancelG = $('roomCancelBtn');
+  if (bCancelG) bCancelG.addEventListener('click', function () {
+    if (!state.entered && window.__DD_GATE_ACTIVE__) { try { gateRoom.cancelQueue(); } catch (e) {} }
+    else { try { coPresence.cancelQueue(); } catch (e) {} }
+  });
+  const bCloseG = $('roomCloseBtn');
+  if (bCloseG) bCloseG.addEventListener('click', function () {
+    if (!state.entered && window.__DD_GATE_ACTIVE__) { try { gateRoom.closePopup(); } catch (e) {} }
+    else { const ov = $('roomGate'); if (ov) ov.hidden = true; }
+  });
+  const bEnterG = $('roomEnterBtn');
+  if (bEnterG) bEnterG.addEventListener('click', function () {
+    if (!state.entered && window.__DD_GATE_ACTIVE__) {
+      const st = gateRoom.eval();
+      if (st === 'ready' || st === 'available') proceedToDoor();
+      else gateRoom.renderPopup();
+    } else { try { coPresence.enterNow(); } catch (e) {} }
+  });
   const walkIn = $('walkIn'), walkInVideo = $('walkInVideo'), walkInSkip = $('walkInSkip');
   const walkInLoading = $('walkInLoading');
   let walkLoadingTimer = 0;
@@ -9220,7 +9851,9 @@ function initGate() {
   function enterAndOpenDoor() {
     if (opening) return; opening = true;
     try { localStorage.setItem(KEY, 'ok'); } catch (e) {}
-    try { stopGatePeek(); } catch (e) {}
+    try { window.__DD_GATE_ACTIVE__ = false; } catch (e) {}
+    try { gateRoom.closePopup(); gateRoom.stop(); } catch (e) {}
+    hideCodeSheet();
     /* v5.2 : 입장코드를 통과한 이 시점부터만 Firebase 익명 로그인 + 접속 슬롯 등록 (통과 전에는 0) */
     try { coPresence.start(); } catch (e) {}
     /* v5.8 : #23 모바일에서도 입장 영상의 동그란 창문 구간(2~4초)이 계속 건너뛰어지지 않게 — 기기 '모션 줄이기' 설정과 무관하게 재생 */
@@ -9230,31 +9863,39 @@ function initGate() {
     try { document.documentElement.classList.add('dd-gate-returning'); } catch (e) {}
     const rb = $('ddReturnBtn');
     if (rb) rb.addEventListener('click', enterAndOpenDoor);
-    return;
   }
-  const form = $('ddGateForm'); if (!form) return;
-  const input = $('ddGateInput'), btn = $('ddGateBtn'), err = $('ddGateErr');
-  let busy = false;
-  function fail(shake) {
-    err.hidden = false;
-    if (shake) { input.classList.remove('dd-shake'); void input.offsetWidth; input.classList.add('dd-shake'); }
-    try { input.focus(); input.select(); } catch (e) {}
-  }
-  form.addEventListener('submit', function (ev) {
-    ev.preventDefault();
-    if (busy) return;
-    var code = (input.value || '').trim().toUpperCase();
-    if (!code) { fail(true); return; }
-    busy = true; btn.disabled = true; err.hidden = true;
-    ddHashHex(code).then(function (hex) {
-      busy = false; btn.disabled = false;
-      if (hex === TARGET) { input.value = ''; enterAndOpenDoor(); }
-      else fail(true);
+  const form = $('ddGateForm');
+  if (form) {
+    const input = $('ddGateInput'), btn = $('ddGateBtn'), err = $('ddGateErr');
+    let busy = false;
+    function fail(shake) {
+      err.hidden = false;
+      if (shake) { input.classList.remove('dd-shake'); void input.offsetWidth; input.classList.add('dd-shake'); }
+      try { input.focus(); input.select(); } catch (e) {}
+    }
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      if (busy) return;
+      var code = (input.value || '').trim().toUpperCase();
+      if (!code) { fail(true); return; }
+      busy = true; btn.disabled = true; err.hidden = true;
+      ddHashHex(code).then(function (hex) {
+        busy = false; btn.disabled = false;
+        if (hex === TARGET) {
+          input.value = ''; codeOk = true; hideCodeSheet();
+          gateRoom.init().then(function (ok) {
+            if (!ok) { proceedToDoor(); return; }
+            const st = gateRoom.eval();
+            if (st === 'available' || st === 'ready' || st === 'local') proceedToDoor();
+            else gateRoom.showPopup();
+          }, function () { proceedToDoor(); });
+        } else fail(true);
+      });
     });
-  });
-  input.addEventListener('input', function () { if (!err.hidden) err.hidden = true; });
-  if (window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
-    setTimeout(function () { try { input.focus({ preventScroll: true }); } catch (e) {} }, 60);
+    input.addEventListener('input', function () { if (!err.hidden) err.hidden = true; });
+    if (!passed && window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      setTimeout(function () { try { input.focus({ preventScroll: true }); } catch (e) {} }, 60);
+    }
   }
 }
 
@@ -9265,6 +9906,8 @@ function init() {
   initBanner();
   initKeyboardCompact();
   initSeatBarGuard();
+  try { ensureCardBg(); } catch (e) {}
+  try { window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); window.__DD_BIP__ = e; }); } catch (e) {}
   try { applySrcPlaceholder(); } catch (e) {}
   try { syncMobileTopSpacing(); } catch (e) {}
   updateDrawerCount();
