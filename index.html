@@ -2,17 +2,20 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<link rel="manifest" href="manifest.json">
+<link rel="manifest" href="manifest.json?v=651">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="또똣모먼트">
-<link rel="apple-touch-icon" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon-180.png?v=651">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=651">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png?v=651">
 
 <!--
   ============================================================
-  또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.5
-  "설정은 숨기고, 오직 머뭄만!" — 실사 사진풍 파노라마 제주 창가
+  또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.5.1
+  "설정은 숨기고, 오직 머뭄만!"
+  · v6.5.1: 대문 `Ddoddot Moment` 지붕 뒤 걸침 깊이 확대(12~13% → 29~30%, M·o·m 아랫부분이 지붕 능선 뒤로) · 손글씨 3단계 펜(가는 2.2 / 보통 3.8 / 굵은 7.6 = 보통의 정확히 2배) + 애플펜슬 필압 lo 0.22~hi 4.10·gamma 1.55 · 창가·쉐어·야외 영상 전면 재제작(왕복 ping-pong 루프로 xfade 고스팅 0·시작=끝 프레임 위치 일치, 창 열기/닫기 페이드 0.65s→0.28s) · 청보리(wM) 닫힘 은은한 바람 재합성(하늘·바다·집·창틀 고정, 청보리밭·오른쪽 나무만) · 야외 버들나무 컵 김 순화 + 95→96 프레임 팝 완화 · sw 캐시 v651 — 실사 사진풍 파노라마 제주 창가
   · v6.4: 대문 6규격 개편(청량한 겨울 하늘 배경 entrance_sky_wide/vert + 하늘 투명화 지붕 전경 마스크 entrance_fg_wide/vert.webp로 `Ddoddot Moment` 하단 12~13%만 지붕 걸침 · Hahmlet 300 / Gowun Batang / Playfair Display 600 Italic 웹폰트 · 왼쪽 위주 지글지글 두들 아이콘 반투명 크림 유리 알약 `링크 공유 | 앱 설치` · 문 전체 누르기 + 문 하단 `문을 살짝 눌러 보세요` 칩 · 대문 정원 70명/지금 N명 표시 제거) · 만석·대기 인원 팝업(문 누를 때만 presence/queue 확인 · ①대기 가능 ②대기 중 ③자리+대기 10명 만석 · `대기열`→`대기 인원`) · 아이패드 애플펜슬 2 손글씨(선택 차단 · 팜 리젝션 700ms · 펜 필압 gamma+속도 25% 보조 lo 0.28~hi 2.80 = 손 최대의 2배 · 펜에도 테이퍼) · 서쪽 창가 열림 영상 비대칭 자연 바람 재합성 · 문장 수집 기본=입력칸/[추천 문장] 시 오늘의 문장 상자 1개·공감 하트·첫 1회 2초 안내 · 제주어 자료 출처에 개정·증보 제주어사전(2009) · 마음 남기기 구글 시트 병행 저장 · 필사카드 1080 코튼지 배경 · 청보리(wM) 닫힘 영상 일렁임 보완 · sw 캐시 v64
   · v6.3: 필사 화면 간결화(키보드 열림 kb-open 시 좌상단 브랜드 + 우상단 💌·소리·⋯ 버튼 묶음 함께 숨김 · 따라 쓰기 패널에서 `← 다시 고르기` 숨기고 `← 돌아가기` 하나만 · `#customText` 포커스 이중 테두리 제거 · 문장 수집 입력 중 `오늘의 문장` 카드 숨김 · 자판 모드는 자동 완료라 `✓ 필사 완료` 버튼 숨기고 손글씨 모드에만 1개 유지 · 출처 placeholder `(선택)` 제거) · footer `© 2026 무늬셜 · v6.3 · 풍경·음악 AI 활용` · 운영자의 작은 편지 3줄+서명(가상 공간 · 주인장 기획·감성 + AI 풍경·음악 · 제주어 자료 출처) · 설치 안내 문구(`홈 화면 앱에는 기록이 안 옮겨질 수 있어요. 먼저 백업하세요.`)·버튼 `서랍 백업하기`·`앱처럼` · 조명 순서 `꺼짐(0) → 호박 촛불 · 2200K(1) → 따뜻한 전구 · 2700K(2) → 포근한 실내등 · 3200K(3)` + 1회성 `1↔2` 저장값 스왑(`ddoddot_lamp_order_v63`)·재접속 유지 · 내 마음 서랍 `백업·복원` 통합 팝업 · `전체 선택` 토글 · 선택 체크박스 + 1개 이상 선택 시에만 `삭제` + 전체/일부 확인 문구 분기 · 상단 인원 한 줄 `현재 N명 · 오늘 방문 N명` · 모든 공간 좌상단 위치 표시(`실내 · 감귤 밭` / `야외 · 버들나무` / `쉐어 테이블 · 3번 자리`) · 야외 토스트 `야외 · 장소명` 통일 · 야외 `🌳`·`야외 자리` 소제목 아이콘 없음·`버들나무` `🌿` · PWA `scope`/Apple 메타 보완 · sw 캐시 v63
   · v6.2: 대문 개편 — 상단 글자 폭에 맞춘 얇은 반투명 흰 박스(`또똣모먼트` + `좋은 글 따라 쓰며 쉬는 곳` 17px, DDODDOT MOMENT 문구 제거) · 세로 화면 배경 위치 조정(지붕 꼭대기 가림 방지) · 하단 불투명 카드 제거 → 하단으로 짙어지는 어두운 그라데이션 위 흰 글자(`어서 오세요.` / `음악 들으며 마음 녹이고 가세요.` / `문 열고 들어가기` 56px·18px / `지금 N명 머무는 중 · 정원 70명`) · `이 기기의 문은…` 안내·AI 2줄 제거 · footer `© 2026 무늬셜 · v6.2 · 영상·음악 AI 제작`(반투명 박스 제거·흰 글자) · 운영자의 작은 편지 가상 공간/AI·제주어 출처 2줄 · sw 캐시 v62
@@ -53,7 +56,7 @@
 <meta name="theme-color" content="#FAF6F0">
 <link rel="preload" as="image" href="assets/window_W.jpg">
 <link rel="preload" as="image" href="assets/entrance_door.jpg">
-<title>또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.5</title>
+<title>또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.5.1</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@300&family=Gowun+Batang:wght@400;700&family=Playfair+Display:ital,wght@1,600&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600;700&display=swap">
@@ -64,7 +67,6 @@
 /* v5.2 : 바람 소리 기본 OFF 1회성 리셋 — 기존 사용자에게도 한 번만 적용 */
 try { window.__DD_WIND_RESET_DONE__ = !!localStorage.getItem('ddoddot_wind_off_v52'); } catch (e) { window.__DD_WIND_RESET_DONE__ = false; }
 </script>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='36' r='21' fill='%23F2A03D'/%3E%3Cpath d='M32 17c4-9 14-11 21-9-4 8-12 12-21 9z' fill='%236FA86B'/%3E%3Cellipse cx='24' cy='29' rx='5' ry='3' fill='%23FFD28A'/%3E%3C/svg%3E">
 <style>
 
 /* ============================================================
@@ -1099,7 +1101,7 @@ html.dd-gate-returning #ddGateForm { display: none; } /* v6.5 : 입장코드 입
 .dd-radio-wide { grid-column: 1 / -1; }
 
 /* v5.1 : 봄 청보리·당근밭 창(window_M) — 열림/닫힘 사진 짝 크로스페이드 */
-.art-slide .wm-img { transition: opacity .65s ease; }
+.art-slide .wm-img { transition: opacity .28s ease; }  /* v6.5.1 : 0.65s → 0.28s — 닫힘↔열림 교차 중 이중 비침 최소화 */
 .wm-closed { opacity: 1; }
 .wm-open { opacity: 0; }
 body.window-open .art-slide[data-scene="wM"] .wm-closed { opacity: 0; }
@@ -1108,14 +1110,14 @@ body.window-open .art-slide[data-scene="wM"] .wm-open { opacity: 1; }
 /* 버드나무 루프 영상 (창가 테마 버드나무 + 창문 열림 시에만 재생) */
 .art-video {
   position: absolute; inset: 0; width: 100%; height: 100%; display: block;
-  object-fit: fill; opacity: 0; transition: opacity .5s ease;
+  object-fit: fill; opacity: 0; transition: opacity .28s ease;
   user-select: none; pointer-events: none;
 }
 .art-video.playing { opacity: 1; }
 /* v5.5 : 창문 열림 전용 실사 커튼 살랑임 영상 — 닫힘(기본 정지 커튼 영상) 위에 덮이지 않고, body.window-open + 재생 중일 때만 부드럽게 올라온다 */
 .art-video.art-video-open { z-index: 2; }
 .art-video.art-video-open.playing { opacity: 0; }
-body.window-open .art-video.art-video-open.playing { opacity: 1; transition: opacity .65s ease; }
+body.window-open .art-video.art-video-open.playing { opacity: 1; transition: opacity .28s ease; }  /* v6.5.1 : 0.65s → 0.28s (열기/닫기 전환 겹침 최소화) */
 
 /* 쉐어 테이블 6석 — 조용한 반투명 자리 표시 */
 .seat-layer { position: absolute; inset: 0; z-index: 5; pointer-events: none; }
@@ -2328,7 +2330,7 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
 .g64-head { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
 .g64-title, .g64-sub, .g64-en-line { position: absolute; left: 0; width: 100%; margin: 0; text-align: center; color: #FFFBEE; line-height: 1; white-space: nowrap; pointer-events: none; text-shadow: 0 2px 12px rgba(34,62,92,.42), 0 1px 2px rgba(34,62,92,.30); }
 .g64-title { font-family: "Hahmlet", "Noto Serif KR", var(--serif); font-weight: 300; letter-spacing: .14em; padding-left: .14em; }
-.g64-sub { font-family: "Gowun Batang", "Noto Serif KR", var(--serif); font-weight: 400; letter-spacing: .07em; padding-left: .07em; }
+.g64-sub { font-family: "Gowun Batang", "Noto Serif KR", var(--serif); font-weight: 700; letter-spacing: .07em; padding-left: .07em; color: #fff; text-shadow: 0 1px 2px rgba(28,48,74,.60), 0 1px 8px rgba(28,48,74,.50), 0 0 18px rgba(28,48,74,.34); }  /* v6.5.1 : 부제 가독성 — 밝은 하늘에서도 또렷하게(#fff · 700 · 은은한 다크 그림자) */
 .g64-en-line { font-family: "Playfair Display", Georgia, "Times New Roman", serif; font-style: italic; font-weight: 600; letter-spacing: -.01em; }
 .g64-door-btn { position: absolute; z-index: 7; padding: 0; margin: 0; border: 0; background: transparent; border-radius: 8px; cursor: pointer; pointer-events: auto; -webkit-tap-highlight-color: transparent; }
 .g64-door-btn:focus-visible { outline: 2px solid rgba(255,251,238,.95); outline-offset: 3px; }
@@ -2550,14 +2552,14 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
         <!-- v5.3 : 5개 창가 테마 모두 5초 살랑임 루프 영상 — 창문 열림/닫힘과 무관하게 늘 재생 (지연 로딩: 지금 보는 테마 1개만 src 부착) -->
         <div class="art-slide active" data-scene="wW">
           <img src="assets/window_W.jpg" alt="" decoding="async" fetchpriority="high" draggable="false">
-          <video id="videoW" class="art-video" muted loop playsinline preload="none" poster="assets/window_W.jpg" data-src="assets/window_W.mp4" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoW" class="art-video" muted loop playsinline preload="none" poster="assets/window_W.jpg" data-src="assets/window_W.mp4?v=651" aria-hidden="true" tabindex="-1"></video>
           <!-- v5.5 : 창문 열림 전용 — 실사 커튼 살랑임 5초 루프 (닫힘 = 커튼 정지 / 열림 = 커튼 살랑임) -->
-          <video id="videoWOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_W.jpg" data-src="assets/window_W_open.mp4?v=64" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoWOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_W.jpg" data-src="assets/window_W_open.mp4?v=651" aria-hidden="true" tabindex="-1"></video>
         </div>
         <div class="art-slide" data-scene="wN">
           <img src="assets/window_N.jpg" alt="" decoding="async" draggable="false">
-          <video id="videoN" class="art-video" muted loop playsinline preload="none" poster="assets/window_N.jpg" data-src="assets/window_N.mp4" aria-hidden="true" tabindex="-1"></video>
-          <video id="videoNOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_N.jpg" data-src="assets/window_N_open.mp4" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoN" class="art-video" muted loop playsinline preload="none" poster="assets/window_N.jpg" data-src="assets/window_N.mp4?v=651" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoNOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_N.jpg" data-src="assets/window_N_open.mp4?v=651" aria-hidden="true" tabindex="-1"></video>
         </div>
         <div class="art-slide" data-scene="wE">
           <img src="assets/window_E.jpg" alt="" decoding="async" draggable="false">
@@ -2567,19 +2569,19 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
         <div class="art-slide" data-scene="wS">
           <!-- v5.7.1 : 에셋 URL에 `?v=58` 캐시 버스터 — 옛 v4/v5 캐시 이미지·영상이 남지 않게 -->
           <img src="assets/window_S.jpg?v=58" alt="" decoding="async" draggable="false">
-          <video id="videoS" class="art-video" muted loop playsinline preload="none" poster="assets/window_S.jpg?v=58" data-src="assets/window_S.mp4?v=58" aria-hidden="true" tabindex="-1"></video>
-          <video id="videoSOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_S.jpg?v=58" data-src="assets/window_S_open.mp4?v=58" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoS" class="art-video" muted loop playsinline preload="none" poster="assets/window_S.jpg?v=58" data-src="assets/window_S.mp4?v=651" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoSOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_S.jpg?v=58" data-src="assets/window_S_open.mp4?v=651" aria-hidden="true" tabindex="-1"></video>
         </div>
         <div class="art-slide" data-scene="wM">
           <!-- v5.8 : 닫힘 = window_M_closed.jpg + window_M_closed.mp4(바깥 풍경이 계속 살아 움직임) / 열림 = window_M.jpg + window_M.mp4 -->
           <img class="wm-img wm-closed" src="assets/window_M_closed.jpg?v=58" alt="" decoding="async" draggable="false">
-          <video id="videoMClosed" class="art-video wm-video-closed" muted loop playsinline preload="none" poster="assets/window_M_closed.jpg?v=64" data-src="assets/window_M_closed.mp4?v=64" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoMClosed" class="art-video wm-video-closed" muted loop playsinline preload="none" poster="assets/window_M_closed.jpg?v=64" data-src="assets/window_M_closed.mp4?v=651" aria-hidden="true" tabindex="-1"></video>
           <img class="wm-img wm-open" src="assets/window_M.jpg?v=58" alt="" decoding="async" draggable="false">
-          <video id="videoM" class="art-video wm-video-open" muted loop playsinline preload="none" poster="assets/window_M.jpg?v=64" data-src="assets/window_M.mp4?v=64" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoM" class="art-video wm-video-open" muted loop playsinline preload="none" poster="assets/window_M.jpg?v=64" data-src="assets/window_M.mp4?v=651" aria-hidden="true" tabindex="-1"></video>
         </div>
-        <div class="art-slide" data-scene="share"><img src="assets/window_share.jpg" alt="" decoding="async" draggable="false"><video id="videoShare" class="art-video" muted loop playsinline preload="none" poster="assets/window_share.jpg" data-src="assets/window_share.mp4" aria-hidden="true" tabindex="-1"></video><video id="videoShareOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_share.jpg" data-src="assets/window_share_open.mp4?v=58" aria-hidden="true" tabindex="-1"></video></div>
-        <div class="art-slide" data-scene="willow"><img src="assets/outdoor_willow.jpg" alt="" decoding="async" draggable="false"><video id="videoWillow" class="art-video" muted loop playsinline preload="none" poster="assets/outdoor_willow.jpg" data-src="assets/outdoor_willow.mp4" aria-hidden="true" tabindex="-1"></video></div>
-        <div class="art-slide" data-scene="canola"><img src="assets/outdoor_canola.jpg" alt="" decoding="async" draggable="false"><video id="videoCanola" class="art-video" muted loop playsinline preload="none" poster="assets/outdoor_canola.jpg" data-src="assets/outdoor_canola.mp4" aria-hidden="true" tabindex="-1"></video></div>
+        <div class="art-slide" data-scene="share"><img src="assets/window_share.jpg" alt="" decoding="async" draggable="false"><video id="videoShare" class="art-video" muted loop playsinline preload="none" poster="assets/window_share.jpg" data-src="assets/window_share.mp4?v=651" aria-hidden="true" tabindex="-1"></video><video id="videoShareOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_share.jpg" data-src="assets/window_share_open.mp4?v=651" aria-hidden="true" tabindex="-1"></video></div>
+        <div class="art-slide" data-scene="willow"><img src="assets/outdoor_willow.jpg" alt="" decoding="async" draggable="false"><video id="videoWillow" class="art-video" muted loop playsinline preload="none" poster="assets/outdoor_willow.jpg" data-src="assets/outdoor_willow.mp4?v=651" aria-hidden="true" tabindex="-1"></video></div>
+        <div class="art-slide" data-scene="canola"><img src="assets/outdoor_canola.jpg" alt="" decoding="async" draggable="false"><video id="videoCanola" class="art-video" muted loop playsinline preload="none" poster="assets/outdoor_canola.jpg" data-src="assets/outdoor_canola.mp4?v=651" aria-hidden="true" tabindex="-1"></video></div>
         <div id="seatLayer" class="seat-layer" hidden aria-label="쉐어 테이블 자리 선택">
           <button class="seat-btn" type="button" data-seat="1" style="left:35.57%;top:65.87%" aria-label="1번 자리" aria-pressed="false"><span class="seat-num">1</span><span class="seat-mine">내 자리</span></button>
           <button class="seat-btn" type="button" data-seat="2" style="left:31.55%;top:73.81%" aria-label="2번 자리" aria-pressed="false"><span class="seat-num">2</span><span class="seat-mine">내 자리</span></button>
@@ -2642,8 +2644,8 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
 
   <!-- v5.6 안내 배너 (새 버전 첫 접속 시에만 · 닫으면 기억) -->
   <div id="v4Banner" class="v4-banner" hidden role="status">
-    <span class="v4-banner-txt">또똣모먼트 v6.5 — 내 마음 서랍에 날짜별 갤러리와 카드덱이 생겼어요!</span>
-    <button id="v4BannerClose" class="v4-banner-close" type="button" aria-label="v6.5 안내 닫기">✕</button>
+    <span class="v4-banner-txt">또똣모먼트 v6.5.1 — 손글씨 펜이 세 가지 굵기로, 창가 영상이 더 부드러워졌어요!</span>
+    <button id="v4BannerClose" class="v4-banner-close" type="button" aria-label="v6.5.1 안내 닫기">✕</button>
   </div>
 
   <!-- v5.2 : 첫 입장 직후 ⋯ 버튼 옆 작은 온보딩 말풍선 (누르거나 6.5초 뒤 사라짐) -->
@@ -2943,6 +2945,7 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
             <div class="hand-group" role="group" aria-label="펜 굵기">
               <button class="hand-btn on" id="penThin" type="button" aria-pressed="true">가는 펜</button>
               <button class="hand-btn" id="penBold" type="button" aria-pressed="false">보통 펜</button>
+              <button class="hand-btn" id="penThick" type="button" aria-pressed="false">굵은 펜</button>
             </div>
             <button class="hand-btn guide-toggle on" id="guideToggle" type="button" aria-pressed="true">가이드 ON</button>
           </div>
@@ -3139,7 +3142,7 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
   </div>
 
   <footer id="siteFoot" class="site-foot" aria-label="저작권 및 버전">
-    <span class="site-foot-copy">© 2026 무늬셜 · v6.5 · 풍경·음악 AI 활용</span>
+    <span class="site-foot-copy">© 2026 무늬셜 · v6.5.1 · 풍경·음악 AI 활용</span>
   </footer>
 
   <!-- v5.9 : 모바일 ↔ 밀어 보세요 힌트 (첫 방문 팝업·투어와 무관하게 따로 1회 표시) -->
@@ -4738,8 +4741,8 @@ function createArtStage() {
         try { v.pause(); } catch (e) {}
         v.classList.remove('playing');
         if (key === sceneId) {
-          /* 닫힘: 페이드아웃(.65s) 뒤 처음 자세로 되돌려 둔다 */
-          setTimeout(function () { if (!S.windowOpen && curKey === key) { try { v.currentTime = 0; } catch (e) {} } }, 700);
+          /* 닫힘: 페이드아웃(.28s) 뒤 처음 자세로 되돌려 둔다 */
+          setTimeout(function () { if (!S.windowOpen && curKey === key) { try { v.currentTime = 0; } catch (e) {} } }, 320);
         }
       }
     }
@@ -5029,7 +5032,7 @@ window.DDODDOT_FIREBASE_CONFIG = window.DDODDOT_FIREBASE_CONFIG || {
 };
 
 const ROOM = { NAME: 'main', MAX_SEATED: 70, MAX_QUEUE: 10, STALE_MS: 10 * 60 * 1000, HEARTBEAT_MS: 20000, SDK: 'https://www.gstatic.com/firebasejs/10.12.0/' };
-const ROOM_BASE_TITLE = '또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.5';
+const ROOM_BASE_TITLE = '또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.5.1';
 const ROOM_READY_TITLE = '입장 가능! — 또똣모먼트';
 
 /* v6.5 : 수동 차단 — Firebase banned/{uid} 가 true 일 때만 입장·피드백을 막는다 (자동 차단 없음 · 운영자가 콘솔에서 직접 등록) */
@@ -5682,7 +5685,7 @@ const LS_KEYS = {
   heartDay: 'ddoddot_heart_day_v1', heartLiked: 'pilssa.hall.v2.heartLiked'
 };
 const SEEN_VERSION_KEY = 'pilssa_seen_version';
-const APP_VERSION = 'v6.5';
+const APP_VERSION = 'v6.5.1';
 const SEAT_KEY = 'ddoddot_seat_v1';
 const WIND_RESET_KEY = 'ddoddot_wind_off_v52';
 const LAMP_HINT_KEY = 'ddoddot_lamp_hint_v58';
@@ -7621,7 +7624,9 @@ function startWriting(kind, text, src) {
  *   · 저장·카드 합성 모두 기기 안 캔버스 처리 (Firebase 업로드 0)
  * ============================================================ */
 const HAND_INK = '#41322b';
-const HAND_PEN_THIN = 2.2, HAND_PEN_BOLD = 3.8;
+/* v6.5.1 : 3단계 펜 — 가는(thin) 2.2 / 보통(bold) 3.8 / 굵은(thick) 7.6 = 보통의 정확히 2배 */
+const HAND_PEN_THIN = 2.2, HAND_PEN_BOLD = 3.8, HAND_PEN_THICK = HAND_PEN_BOLD * 2;
+function handPenBase(pen) { return pen === 'thick' ? HAND_PEN_THICK : (pen === 'bold' ? HAND_PEN_BOLD : HAND_PEN_THIN); }
 const HAND_ERASER_W = 16;
 const hand = {
   mode: 'type', tool: 'pen', pen: 'thin', guide: true,
@@ -7742,10 +7747,10 @@ const HAND_SPD_SLOW = 1.40, HAND_SPD_FAST = 0.36;
 const HAND_SPD_V0 = 0.06, HAND_SPD_V1 = 1.15;
 const HAND_W_EMA = 0.34;
 const HAND_TAPER_MIN_LEN = 18, HAND_TAPER_MIN_V = 0.55;
-/* v6.4 : 애플펜슬 2 필압 대수술 — 감마 곡선 + 속도 보조 25% 결합
- *   · lo = base×0.28 (가벼운 획은 날렵) ~ hi = base×2.80 (힘껏 누르면 손가락 최대 1.40의 2배!)
- *   · pressure^1.18 감마로 약한 필압은 더 가늘고, 살짝 힘을 주면 빠르게 도톰해진다 */
-const HAND_PEN_LO = 0.28, HAND_PEN_HI = 2.80, HAND_PEN_GAMMA = 1.18, HAND_PEN_SPD_MIX = 0.25;
+/* v6.5.1 : 애플펜슬 2 필압 강화 — 감마 곡선 + 속도 보조 25% 결합
+ *   · lo = base×0.22 (가벼운 획은 더 날렵) ~ hi = base×4.10 (꾹 누르면 확 도톰 — 손가락 최대 1.40의 약 3배)
+ *   · pressure^1.55 감마로 중간~강 필압 구간 대비를 극대화한다 */
+const HAND_PEN_LO = 0.22, HAND_PEN_HI = 4.10, HAND_PEN_GAMMA = 1.55, HAND_PEN_SPD_MIX = 0.25;
 const HAND_PALM_GUARD_MS = 700;
 function handSpeedFactor(v) {
   let x = (v - HAND_SPD_V0) / (HAND_SPD_V1 - HAND_SPD_V0);
@@ -7848,11 +7853,12 @@ function handUpdateUI() { updateHandUI(); }
 function updateHandUI() {
   const undo = $('handUndo'); if (undo) undo.disabled = hand.strokes.length === 0;
   const er = $('handEraser'); if (er) { er.classList.toggle('on', hand.tool === 'eraser'); er.setAttribute('aria-pressed', hand.tool === 'eraser' ? 'true' : 'false'); }
-  const pt = $('penThin'), pb = $('penBold');
+  const pt = $('penThin'), pb = $('penBold'), pk = $('penThick');
   /* 지우개를 쓰는 동안에는 펜 굵기 버튼을 활성으로 보이지 않게 한다 */
   const penOn = hand.tool === 'pen';
   if (pt) { pt.classList.toggle('on', penOn && hand.pen === 'thin'); pt.setAttribute('aria-pressed', penOn && hand.pen === 'thin' ? 'true' : 'false'); }
   if (pb) { pb.classList.toggle('on', penOn && hand.pen === 'bold'); pb.setAttribute('aria-pressed', penOn && hand.pen === 'bold' ? 'true' : 'false'); }
+  if (pk) { pk.classList.toggle('on', penOn && hand.pen === 'thick'); pk.setAttribute('aria-pressed', penOn && hand.pen === 'thick' ? 'true' : 'false'); }
   const gt = $('guideToggle');
   if (gt) { gt.classList.toggle('on', hand.guide); gt.setAttribute('aria-pressed', hand.guide ? 'true' : 'false'); gt.textContent = hand.guide ? '가이드 ON' : '가이드 OFF'; }
   const fin = $('finishBtn');
@@ -7894,7 +7900,7 @@ function handPointerDown(e) {
   handSizeCanvas();
   hand.pointerId = e.pointerId;
   const tool = hand.tool;
-  const base = tool === 'eraser' ? HAND_ERASER_W : (hand.pen === 'bold' ? HAND_PEN_BOLD : HAND_PEN_THIN);
+  const base = tool === 'eraser' ? HAND_ERASER_W : handPenBase(hand.pen);
   const p = handPos(e);
   const t = (typeof e.timeStamp === 'number' && e.timeStamp > 0) ? e.timeStamp : performance.now();
   const w0 = tool === 'eraser' ? HAND_ERASER_W : handStartWidth(base, e.pressure || 0, ptype);
@@ -8029,7 +8035,7 @@ function handState() {
   const cv = $('handCanvas'), st = $('handStage');
   const box = handInkBox();
   const rects = {};
-  ['modeTypeTab', 'modeHandTab', 'penThin', 'penBold', 'guideToggle', 'handUndo', 'handEraser', 'handClearAll', 'finishBtn'].forEach(function (id) {
+  ['modeTypeTab', 'modeHandTab', 'penThin', 'penBold', 'penThick', 'guideToggle', 'handUndo', 'handEraser', 'handClearAll', 'finishBtn'].forEach(function (id) {
     const e = $(id); if (!e) { rects[id] = null; return; }
     const r = e.getBoundingClientRect();
     rects[id] = { w: Math.round(r.width), h: Math.round(r.height), l: Math.round(r.left), r: Math.round(r.right), t: Math.round(r.top), b: Math.round(r.bottom), text: (e.textContent || '').trim(), disabled: !!e.disabled, on: e.classList.contains('on'), visible: r.width > 0 && r.height > 0 };
@@ -8072,6 +8078,7 @@ function bindHandwritingUI() {
   const tH = $('modeHandTab'); if (tH) tH.addEventListener('click', function () { setWriteMode('hand'); });
   const pt = $('penThin'); if (pt) pt.addEventListener('click', function () { hand.pen = 'thin'; hand.tool = 'pen'; updateHandUI(); });
   const pb = $('penBold'); if (pb) pb.addEventListener('click', function () { hand.pen = 'bold'; hand.tool = 'pen'; updateHandUI(); });
+  const pk = $('penThick'); if (pk) pk.addEventListener('click', function () { hand.pen = 'thick'; hand.tool = 'pen'; updateHandUI(); });
   const er = $('handEraser'); if (er) er.addEventListener('click', function () { hand.tool = (hand.tool === 'eraser') ? 'pen' : 'eraser'; updateHandUI(); });
   const un = $('handUndo'); if (un) un.addEventListener('click', handUndoLast);
   const ca = $('handClearAll'); if (ca) ca.addEventListener('click', function () { handClearAll(false); });
@@ -9692,16 +9699,17 @@ function initGate() {
       sky: 'linear-gradient(180deg, #81aadc 0%, #8fb3dc 100%)'
     }
   };
+  /* v6.5.1 : 지붕 뒤 걸침 깊이 — 영문 마지막 줄 글리프 높이의 29~30%가 지붕 능선 뒤로 (M·o·m 아랫부분이 포근하게 걸침 · v6.5까지는 12~13%) */
   function gatePreset(w, h, landscape) {
     if (landscape) {
-      if (w >= 1200 && h >= 640) return { refW: 1440, refH: 900, scaleW: 1, anchor: 'peak', title: 42, sub: 15, en: 114, peek: 0.13, singleEn: false, sideX: 0.05, sideY: 0.33, welcome: 21, pill: 14, icon: 21, door: 13, bottomPad: 24 };
-      if (w >= 760 && h >= 520) return { refW: 1024, refH: 768, scaleW: 1, anchor: 'peak', title: 34, sub: 13.5, en: 92, peek: 0.13, singleEn: false, sideX: 0.04, sideY: 0.33, welcome: 17, pill: 13, icon: 14, door: 12, bottomPad: 24 };
-      return { refW: 844, refH: 390, scaleW: 1, anchor: 'top', title: 20, sub: 9.5, en: 46, peek: 0.12, singleEn: true, sideX: 0.035, sideY: 0.28, welcome: 13, pill: 11, icon: 12, door: 10.5, bottomPad: 24 };
+      if (w >= 1200 && h >= 640) return { refW: 1440, refH: 900, scaleW: 1, anchor: 'peak', title: 42, sub: 17.5, en: 114, peek: 0.30, singleEn: false, sideX: 0.05, sideY: 0.33, welcome: 21, pill: 14, icon: 21, door: 13, bottomPad: 24 };
+      if (w >= 760 && h >= 520) return { refW: 1024, refH: 768, scaleW: 1, anchor: 'peak', title: 34, sub: 16, en: 92, peek: 0.30, singleEn: false, sideX: 0.04, sideY: 0.33, welcome: 17, pill: 13, icon: 14, door: 12, bottomPad: 24 };
+      return { refW: 844, refH: 390, scaleW: 1, anchor: 'top', title: 20, sub: 11.5, en: 46, peek: 0.29, singleEn: true, sideX: 0.035, sideY: 0.28, welcome: 13, pill: 11, icon: 12, door: 10.5, bottomPad: 24 };
     }
-    if (w >= 700) return { refW: 768, refH: 1024, scaleW: 1.0, title: 48, sub: 20, en: 108, peek: 0.12, singleEn: false, welcome: 22, pill: 17, icon: 24, door: 15, bottomPad: 32 };
-    if (w <= 360) return { refW: 344, refH: 882, scaleW: 1.54, title: 30, sub: 12, en: 66, peek: 0.12, singleEn: false, welcome: 14.5, pill: 12, icon: 13, door: 11, bottomPad: 24 };
-    if (w >= 480) return { refW: 540, refH: 740, scaleW: 1.06, title: 32, sub: 13, en: 70, peek: 0.13, singleEn: false, welcome: 15.5, pill: 13, icon: 14, door: 12, bottomPad: 20 };
-    return { refW: 390, refH: 844, scaleW: 1.40, title: 34, sub: 13.5, en: 76, peek: 0.12, singleEn: false, welcome: 15.5, pill: 13, icon: 20, door: 11, bottomPad: 24 };
+    if (w >= 700) return { refW: 768, refH: 1024, scaleW: 1.0, title: 48, sub: 23, en: 108, peek: 0.29, singleEn: false, welcome: 22, pill: 17, icon: 24, door: 15, bottomPad: 32 };
+    if (w <= 360) return { refW: 344, refH: 882, scaleW: 1.54, title: 30, sub: 14.5, en: 66, peek: 0.29, singleEn: false, welcome: 14.5, pill: 12, icon: 13, door: 11, bottomPad: 24 };
+    if (w >= 480) return { refW: 540, refH: 740, scaleW: 1.06, title: 32, sub: 15.5, en: 70, peek: 0.30, singleEn: false, welcome: 15.5, pill: 13, icon: 14, door: 12, bottomPad: 20 };
+    return { refW: 390, refH: 844, scaleW: 1.40, title: 34, sub: 16, en: 76, peek: 0.29, singleEn: false, welcome: 15.5, pill: 13, icon: 20, door: 11, bottomPad: 24 };
   }
   let gateMctx = null;
   function gateTextMetrics(text, fontCss, size) {
@@ -9796,7 +9804,7 @@ function initGate() {
     /* 제목·영문 — 영문 마지막 줄 글리프 높이의 peek(12~13%)만 지붕 꼭대기에 걸치게 */
     const peakY = py + nh * cfg.peakRatio;
     const enFont = 'italic 600 ' + enSz.toFixed(2) + 'px "Playfair Display", Georgia, "Times New Roman", serif';
-    const subFont = '400 ' + subSz.toFixed(2) + 'px "Gowun Batang", "Noto Serif KR", serif';
+    const subFont = '700 ' + subSz.toFixed(2) + 'px "Gowun Batang", "Noto Serif KR", serif';
     const titleFont = '300 ' + titleSz.toFixed(2) + 'px "Hahmlet", "Noto Serif KR", serif';
     if (g64.en1 && g64.en2 && g64.sub && g64.title) {
       const singleEn = !!p.singleEn;
@@ -9857,7 +9865,7 @@ function initGate() {
     if (document.fonts && document.fonts.load) {
       Promise.all([
         document.fonts.load('300 42px "Hahmlet"', '또똣모먼트'),
-        document.fonts.load('400 15px "Gowun Batang"', '따로 또 같이, 온라인 필사관 마음 녹이다 가세요'),
+        document.fonts.load('700 17.5px "Gowun Batang"', '따로 또 같이, 온라인 필사관 마음 녹이다 가세요'),
         document.fonts.load('700 14px "Gowun Batang"', '링크 공유 앱 설치'),
         document.fonts.load('italic 600 114px "Playfair Display"', 'Ddoddot Moment')
       ].map(function (pr) { return pr.catch(function () { return null; }); })).then(function () { try { layoutGate(); } catch (e) {} });
