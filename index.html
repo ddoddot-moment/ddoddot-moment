@@ -13,8 +13,9 @@
 
 <!--
   ============================================================
-  또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.1
+  또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.2
   "설정은 숨기고, 오직 머뭄만!"
+  · v6.6.2: 청보리(wM) 닫힘 영상(assets/window_M_closed.mp4)을 v6.4 잔잔한 버전으로 복구(frame step diff avg 0.069 · v6.5.1/v6.6.1 0.269 과한 울렁거림 제거) · 캐시 버스터 ?v=651 → ?v=662 · sw 캐시 v662
   · v6.6.1: 쉐어 테이블 세로 구도 최종 시안(v13 fountain 756×1344 · 천장 ~30% 균형 · 상하 확장 제거 후 object-fit: cover) + 커튼 레이어 v13 재추출(깨끗한 좌우 창가 경계 · 닫힘 정적 / 열림 살랑임) · 1.36배 착석 줌·패닝 완전 제거 · 자리 온기 광원 74px(~60%)로 축소·은은하게(의자·`내 자리` 배지 가리지 않음)·자리 변경은 이전 자리 페이드아웃→새 자리 제자리 0.6s 페이드인 · 6석 좌표 v13 의자에 정렬 · 다른 사람 별칭·상태 라벨 자동 충돌 회피(2번 라벨 겹침 0) · 새로 앉는 순간 6석 공통 1회 링 펄스 + 여린 1회 소리 · 야외 유채꽃밭 새 둥근 원목 의자 실사 구도(영상 미사용) + 컵 높이 이하 아주 낮은 머그컵 김 + 은은한 바람·꽃가루 · sw 캐시 v661
   · v6.6: 입장 전환 — 영상 대신 대문 이미지 Ken Burns 줌인+크로스페이드(1.2~1.5s)로 서재 창가에 안착 · 또각또각 발소리 복구(클릭 직후 sound.enterDoor · 음소거 시 무음) · 재방문 자동 단축(Smart Skip 0.5s · localStorage ddoddot_intro_seen_v66) + 시간대별 짧은 인사 + footer 조용한 `인트로 다시 보기` · 쉐어 테이블 모바일 세로 실사 구도(window_share_vert.jpg 풀블리드·하단 마루 바닥까지 꽉 참) + 커튼 분리 레이어(닫힘 정적 / 열림 부드러운 살랑임) + 자리별 상태(빈 자리·내 자리 온기 광원·타인 자리 광원+찻잔 김+조용한 별칭·상태 `필사 중`·`멍 때리는 중`) + 내 자리 선택 시 부드러운 착석 줌인·패닝(자리 해제 시 전체 뷰 복귀) · 카드덱 파스텔 6종(분홍·버터크림·세이지·하늘·라벤더·피치 코튼지 + 생성/미리보기 색 선택·순환, 기존 카드·백업 100% 호환) + 손끝 실시간 스와이프(위치·회전·투명도 추적) · 우아한 크로스페이드(deckInNext/Prev 삭제) · `마음 한 줄`·`위로 한 줄`에 `손글씨로 카드 쓰기` 연결(1080×1080 파스텔 코튼지 카드로 저장·내 마음 서랍 보관) · 대문 웹폰트 3종(Playfair Display·Hahmlet·Gowun Batang) `assets/fonts/*.woff2` 자체 호스팅 · sw 캐시 v66
   · v6.5.1: 대문 `Ddoddot Moment` 지붕 뒤 걸침 깊이 확대(12~13% → 29~30%, M·o·m 아랫부분이 지붕 능선 뒤로) · 손글씨 3단계 펜(가는 2.2 / 보통 3.8 / 굵은 7.6 = 보통의 정확히 2배) + 애플펜슬 필압 lo 0.22~hi 4.10·gamma 1.55 · 창가·쉐어·야외 영상 전면 재제작(왕복 ping-pong 루프로 xfade 고스팅 0·시작=끝 프레임 위치 일치, 창 열기/닫기 페이드 0.65s→0.28s) · 청보리(wM) 닫힘 은은한 바람 재합성(하늘·바다·집·창틀 고정, 청보리밭·오른쪽 나무만) · 야외 버들나무 컵 김 순화 + 95→96 프레임 팝 완화 · sw 캐시 v651 — 실사 사진풍 파노라마 제주 창가
@@ -58,7 +59,7 @@
 <meta name="theme-color" content="#FAF6F0">
 <link rel="preload" as="image" href="assets/window_W.jpg">
 <link rel="preload" as="image" href="assets/entrance_door.jpg">
-<title>또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.1</title>
+<title>또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.2</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <!-- v6.6 : 대문 웹폰트 3종(Playfair Display · Hahmlet · Gowun Batang)은 assets/fonts/*.woff2 로 자체 호스팅 (외부 CDN 지연·차단에도 글꼴 유지). 본문·카드용 Noto 폰트만 Google Fonts 사용 -->
@@ -2739,7 +2740,7 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
         <div class="art-slide" data-scene="wM">
           <!-- v5.8 : 닫힘 = window_M_closed.jpg + window_M_closed.mp4(바깥 풍경이 계속 살아 움직임) / 열림 = window_M.jpg + window_M.mp4 -->
           <img class="wm-img wm-closed" src="assets/window_M_closed.jpg?v=58" alt="" decoding="async" draggable="false">
-          <video id="videoMClosed" class="art-video wm-video-closed" muted loop playsinline preload="none" poster="assets/window_M_closed.jpg?v=64" data-src="assets/window_M_closed.mp4?v=651" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoMClosed" class="art-video wm-video-closed" muted loop playsinline preload="none" poster="assets/window_M_closed.jpg?v=64" data-src="assets/window_M_closed.mp4?v=662" aria-hidden="true" tabindex="-1"></video>
           <img class="wm-img wm-open" src="assets/window_M.jpg?v=58" alt="" decoding="async" draggable="false">
           <video id="videoM" class="art-video wm-video-open" muted loop playsinline preload="none" poster="assets/window_M.jpg?v=64" data-src="assets/window_M.mp4?v=651" aria-hidden="true" tabindex="-1"></video>
         </div>
@@ -2810,8 +2811,8 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
 
   <!-- v5.6 안내 배너 (새 버전 첫 접속 시에만 · 닫으면 기억) -->
   <div id="v4Banner" class="v4-banner" hidden role="status">
-    <span class="v4-banner-txt">또똣모먼트 v6.6.1 — 쉐어 테이블이 더 차분해지고, 유채꽃밭 풍경이 새로워졌어요!</span>
-    <button id="v4BannerClose" class="v4-banner-close" type="button" aria-label="v6.6.1 안내 닫기">✕</button>
+    <span class="v4-banner-txt">또똣모먼트 v6.6.2 — 청보리 창가의 바람이 다시 잔잔해졌어요!</span>
+    <button id="v4BannerClose" class="v4-banner-close" type="button" aria-label="v6.6.2 안내 닫기">✕</button>
   </div>
 
   <!-- v5.2 : 첫 입장 직후 ⋯ 버튼 옆 작은 온보딩 말풍선 (누르거나 6.5초 뒤 사라짐) -->
@@ -3315,7 +3316,7 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
   </div>
 
   <footer id="siteFoot" class="site-foot" aria-label="저작권 및 버전">
-    <span class="site-foot-copy">© 2026 무늬셜 · v6.6.1 · 풍경·음악 AI 활용</span>
+    <span class="site-foot-copy">© 2026 무늬셜 · v6.6.2 · 풍경·음악 AI 활용</span>
     <button id="introReplayBtn" class="site-foot-link" type="button" aria-label="입장 인트로 다시 보기"><span>인트로 다시 보기</span></button>
   </footer>
 
@@ -5380,7 +5381,7 @@ window.DDODDOT_FIREBASE_CONFIG = window.DDODDOT_FIREBASE_CONFIG || {
 };
 
 const ROOM = { NAME: 'main', MAX_SEATED: 70, MAX_QUEUE: 10, STALE_MS: 10 * 60 * 1000, HEARTBEAT_MS: 20000, SDK: 'https://www.gstatic.com/firebasejs/10.12.0/' };
-const ROOM_BASE_TITLE = '또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.1';
+const ROOM_BASE_TITLE = '또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.2';
 const ROOM_READY_TITLE = '입장 가능! — 또똣모먼트';
 
 /* v6.5 : 수동 차단 — Firebase banned/{uid} 가 true 일 때만 입장·피드백을 막는다 (자동 차단 없음 · 운영자가 콘솔에서 직접 등록) */
@@ -6035,7 +6036,7 @@ const LS_KEYS = {
   heartDay: 'ddoddot_heart_day_v1', heartLiked: 'pilssa.hall.v2.heartLiked'
 };
 const SEEN_VERSION_KEY = 'pilssa_seen_version';
-const APP_VERSION = 'v6.6.1';
+const APP_VERSION = 'v6.6.2';
 const SEAT_KEY = 'ddoddot_seat_v1';
 const WIND_RESET_KEY = 'ddoddot_wind_off_v52';
 const LAMP_HINT_KEY = 'ddoddot_lamp_hint_v58';
