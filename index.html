@@ -2,19 +2,20 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<link rel="manifest" href="manifest.json?v=651">
+<link rel="manifest" href="manifest.json?v=66">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="또똣모먼트">
-<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon-180.png?v=651">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=651">
-<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png?v=651">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon-180.png?v=66">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=66">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png?v=66">
 
 <!--
   ============================================================
-  또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.5.1
+  또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6
   "설정은 숨기고, 오직 머뭄만!"
+  · v6.6: 입장 전환 — 영상 대신 대문 이미지 Ken Burns 줌인+크로스페이드(1.2~1.5s)로 서재 창가에 안착 · 또각또각 발소리 복구(클릭 직후 sound.enterDoor · 음소거 시 무음) · 재방문 자동 단축(Smart Skip 0.5s · localStorage ddoddot_intro_seen_v66) + 시간대별 짧은 인사 + footer 조용한 `인트로 다시 보기` · 쉐어 테이블 모바일 세로 실사 구도(window_share_vert.jpg 풀블리드·하단 마루 바닥까지 꽉 참) + 커튼 분리 레이어(닫힘 정적 / 열림 부드러운 살랑임) + 자리별 상태(빈 자리·내 자리 온기 광원·타인 자리 광원+찻잔 김+조용한 별칭·상태 `필사 중`·`멍 때리는 중`) + 내 자리 선택 시 부드러운 착석 줌인·패닝(자리 해제 시 전체 뷰 복귀) · 카드덱 파스텔 6종(분홍·버터크림·세이지·하늘·라벤더·피치 코튼지 + 생성/미리보기 색 선택·순환, 기존 카드·백업 100% 호환) + 손끝 실시간 스와이프(위치·회전·투명도 추적) · 우아한 크로스페이드(deckInNext/Prev 삭제) · `마음 한 줄`·`위로 한 줄`에 `손글씨로 카드 쓰기` 연결(1080×1080 파스텔 코튼지 카드로 저장·내 마음 서랍 보관) · 대문 웹폰트 3종(Playfair Display·Hahmlet·Gowun Batang) `assets/fonts/*.woff2` 자체 호스팅 · sw 캐시 v66
   · v6.5.1: 대문 `Ddoddot Moment` 지붕 뒤 걸침 깊이 확대(12~13% → 29~30%, M·o·m 아랫부분이 지붕 능선 뒤로) · 손글씨 3단계 펜(가는 2.2 / 보통 3.8 / 굵은 7.6 = 보통의 정확히 2배) + 애플펜슬 필압 lo 0.22~hi 4.10·gamma 1.55 · 창가·쉐어·야외 영상 전면 재제작(왕복 ping-pong 루프로 xfade 고스팅 0·시작=끝 프레임 위치 일치, 창 열기/닫기 페이드 0.65s→0.28s) · 청보리(wM) 닫힘 은은한 바람 재합성(하늘·바다·집·창틀 고정, 청보리밭·오른쪽 나무만) · 야외 버들나무 컵 김 순화 + 95→96 프레임 팝 완화 · sw 캐시 v651 — 실사 사진풍 파노라마 제주 창가
   · v6.4: 대문 6규격 개편(청량한 겨울 하늘 배경 entrance_sky_wide/vert + 하늘 투명화 지붕 전경 마스크 entrance_fg_wide/vert.webp로 `Ddoddot Moment` 하단 12~13%만 지붕 걸침 · Hahmlet 300 / Gowun Batang / Playfair Display 600 Italic 웹폰트 · 왼쪽 위주 지글지글 두들 아이콘 반투명 크림 유리 알약 `링크 공유 | 앱 설치` · 문 전체 누르기 + 문 하단 `문을 살짝 눌러 보세요` 칩 · 대문 정원 70명/지금 N명 표시 제거) · 만석·대기 인원 팝업(문 누를 때만 presence/queue 확인 · ①대기 가능 ②대기 중 ③자리+대기 10명 만석 · `대기열`→`대기 인원`) · 아이패드 애플펜슬 2 손글씨(선택 차단 · 팜 리젝션 700ms · 펜 필압 gamma+속도 25% 보조 lo 0.28~hi 2.80 = 손 최대의 2배 · 펜에도 테이퍼) · 서쪽 창가 열림 영상 비대칭 자연 바람 재합성 · 문장 수집 기본=입력칸/[추천 문장] 시 오늘의 문장 상자 1개·공감 하트·첫 1회 2초 안내 · 제주어 자료 출처에 개정·증보 제주어사전(2009) · 마음 남기기 구글 시트 병행 저장 · 필사카드 1080 코튼지 배경 · 청보리(wM) 닫힘 영상 일렁임 보완 · sw 캐시 v64
   · v6.3: 필사 화면 간결화(키보드 열림 kb-open 시 좌상단 브랜드 + 우상단 💌·소리·⋯ 버튼 묶음 함께 숨김 · 따라 쓰기 패널에서 `← 다시 고르기` 숨기고 `← 돌아가기` 하나만 · `#customText` 포커스 이중 테두리 제거 · 문장 수집 입력 중 `오늘의 문장` 카드 숨김 · 자판 모드는 자동 완료라 `✓ 필사 완료` 버튼 숨기고 손글씨 모드에만 1개 유지 · 출처 placeholder `(선택)` 제거) · footer `© 2026 무늬셜 · v6.3 · 풍경·음악 AI 활용` · 운영자의 작은 편지 3줄+서명(가상 공간 · 주인장 기획·감성 + AI 풍경·음악 · 제주어 자료 출처) · 설치 안내 문구(`홈 화면 앱에는 기록이 안 옮겨질 수 있어요. 먼저 백업하세요.`)·버튼 `서랍 백업하기`·`앱처럼` · 조명 순서 `꺼짐(0) → 호박 촛불 · 2200K(1) → 따뜻한 전구 · 2700K(2) → 포근한 실내등 · 3200K(3)` + 1회성 `1↔2` 저장값 스왑(`ddoddot_lamp_order_v63`)·재접속 유지 · 내 마음 서랍 `백업·복원` 통합 팝업 · `전체 선택` 토글 · 선택 체크박스 + 1개 이상 선택 시에만 `삭제` + 전체/일부 확인 문구 분기 · 상단 인원 한 줄 `현재 N명 · 오늘 방문 N명` · 모든 공간 좌상단 위치 표시(`실내 · 감귤 밭` / `야외 · 버들나무` / `쉐어 테이블 · 3번 자리`) · 야외 토스트 `야외 · 장소명` 통일 · 야외 `🌳`·`야외 자리` 소제목 아이콘 없음·`버들나무` `🌿` · PWA `scope`/Apple 메타 보완 · sw 캐시 v63
@@ -56,10 +57,13 @@
 <meta name="theme-color" content="#FAF6F0">
 <link rel="preload" as="image" href="assets/window_W.jpg">
 <link rel="preload" as="image" href="assets/entrance_door.jpg">
-<title>또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.5.1</title>
+<title>또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@300&family=Gowun+Batang:wght@400;700&family=Playfair+Display:ital,wght@1,600&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600;700&display=swap">
+<!-- v6.6 : 대문 웹폰트 3종(Playfair Display · Hahmlet · Gowun Batang)은 assets/fonts/*.woff2 로 자체 호스팅 (외부 CDN 지연·차단에도 글꼴 유지). 본문·카드용 Noto 폰트만 Google Fonts 사용 -->
+<link rel="preload" href="assets/fonts/hahmlet-300.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/gowun-batang-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600;700&display=swap">
 <link rel="preload" as="image" href="assets/entrance_sky_wide.jpg" media="(min-aspect-ratio: 6/5)">
 <link rel="preload" as="image" href="assets/entrance_sky_vert.jpg" media="(max-aspect-ratio: 6/5)">
 <script>
@@ -68,6 +72,11 @@
 try { window.__DD_WIND_RESET_DONE__ = !!localStorage.getItem('ddoddot_wind_off_v52'); } catch (e) { window.__DD_WIND_RESET_DONE__ = false; }
 </script>
 <style>
+/* v6.6 : 대문 웹폰트 자체 호스팅 — 삼성 인터넷 등 외부 CDN 지연·차단 환경에서도 글꼴 고정 */
+@font-face { font-family: 'Hahmlet'; font-style: normal; font-weight: 300; font-display: swap; src: url('assets/fonts/hahmlet-300.woff2') format('woff2'); }
+@font-face { font-family: 'Gowun Batang'; font-style: normal; font-weight: 400; font-display: swap; src: url('assets/fonts/gowun-batang-400.woff2') format('woff2'); }
+@font-face { font-family: 'Gowun Batang'; font-style: normal; font-weight: 700; font-display: swap; src: url('assets/fonts/gowun-batang-700.woff2') format('woff2'); }
+@font-face { font-family: 'Playfair Display'; font-style: italic; font-weight: 600; font-display: swap; src: url('assets/fonts/playfair-display-italic-600.woff2') format('woff2'); }
 
 /* ============================================================
  * styles.css — 고요한 제주 창가 · 온라인 필사관 v2 (파스텔 리모델링)
@@ -1687,19 +1696,46 @@ body.mood-settle #panelToday .mood-gate { margin-bottom: 4px; }
 }
 /* 좁은 세로 모바일 쉐어 테이블 — 16:9 프레임을 의자 6개가 모두 화면 안에 들어오는 크기로 중앙에 두고
  * 나머지 여백은 같은 사진의 은은한 블러 배경으로 채운다 (layoutFrame 의 isNarrowSharePortrait 와 짝) */
-@media (max-width: 640px) and (orientation: portrait) {
-  body.space-share .art-stage { background: #241a12 url(assets/window_share.jpg) center/cover no-repeat; }
-  body.space-share .art-stage::before {
-    content: ""; position: absolute; inset: -26px; z-index: 0; pointer-events: none;
-    background: url(assets/window_share.jpg) center/cover no-repeat;
-    filter: blur(20px) brightness(.58) saturate(1.08); transform: scale(1.06);
-  }
-  body.space-share .art-frame {
-    border-radius: 16px; overflow: hidden;
-    box-shadow: 0 20px 46px rgba(14,8,2,.55), 0 0 0 1px rgba(255,255,255,.24);
-    transition: filter .8s ease, left .4s ease, top .4s ease, width .4s ease, height .4s ease;
-  }
+/* v6.6 : 쉐어 테이블 모바일 세로 — 승인 시안(share_presence_sample_v66) 실사 세로 구도(895×1120)를 풀블리드로
+ *        화면 바닥까지 꽉 채운다. 커튼은 분리 레이어로 얹어 창문 닫힘=정적 / 열림=부드러운 살랑임 */
+.share-vert-layer { display: none; }
+.art-slide .share-vert-base { position: absolute; left: 0; top: 0; right: auto; bottom: auto; width: 100%; height: 100%; object-fit: fill; display: block; pointer-events: none; user-select: none; -webkit-user-drag: none; }
+.art-slide .share-vert-curtain { position: absolute; right: auto; bottom: auto; display: block; object-fit: fill; pointer-events: none; user-select: none; -webkit-user-drag: none; transform-origin: 50% 0%; will-change: transform; }
+.art-slide .share-vert-curtain.cl { left: 5.5866%; top: 31.875%; width: 9.7207%; height: 35.625%; }
+.art-slide .share-vert-curtain.cr { left: 84.1341%; top: 31.875%; width: 9.8324%; height: 35.625%; }
+body.window-open .share-vert-curtain.cl { animation: shareCurtainL 6.2s ease-in-out infinite; }
+body.window-open .share-vert-curtain.cr { animation: shareCurtainR 5.4s ease-in-out infinite; }
+@keyframes shareCurtainL {
+  0%, 100% { transform: rotate(0deg) skewX(0deg) scaleX(1); }
+  18% { transform: rotate(-0.95deg) skewX(-0.50deg) scaleX(1.016); }
+  42% { transform: rotate(-0.28deg) skewX(0.22deg) scaleX(1.004); }
+  68% { transform: rotate(-1.20deg) skewX(-0.62deg) scaleX(1.024); }
+  86% { transform: rotate(-0.42deg) skewX(0.12deg) scaleX(1.008); }
 }
+@keyframes shareCurtainR {
+  0%, 100% { transform: rotate(0deg) skewX(0deg) scaleX(1); }
+  22% { transform: rotate(1.00deg) skewX(0.50deg) scaleX(1.016); }
+  48% { transform: rotate(0.30deg) skewX(-0.20deg) scaleX(1.005); }
+  72% { transform: rotate(1.25deg) skewX(0.60deg) scaleX(1.022); }
+  90% { transform: rotate(0.40deg) skewX(-0.10deg) scaleX(1.006); }
+}
+@media (max-width: 640px) and (orientation: portrait) {
+  body.space-share .art-stage { background: #1d140d; }
+  body.space-share .art-stage::before { display: none; }
+  body.space-share .art-frame { overflow: hidden; border-radius: 0; box-shadow: none; transform-origin: 50% 50%; transition: transform .9s cubic-bezier(.22,.75,.25,1); will-change: transform; }
+  body.share-portrait .share-vert-layer { display: block; position: absolute; z-index: 1; pointer-events: none; }
+  body.share-portrait .art-slide[data-scene="share"] > img, body.share-portrait .art-slide[data-scene="share"] > video { display: none !important; }
+  body.share-portrait .seat-warm { width: 124px; }
+  body.share-portrait .seat-btn { min-width: 26px; height: 26px; font-size: 11px; padding: 0 6px; border-width: 1px; }
+  body.share-portrait .seat-btn.mine { padding: 0 9px; font-size: 11px; }
+  body.share-portrait .seat-btn .seat-mine { font-size: 9px; }
+  body.share-portrait.share-seated .seat-btn:not(.mine) { opacity: .62; }
+  body.share-portrait .seat-other-nick { font-size: 8.5px; padding: 1.5px 5px; }
+  body.share-portrait .seat-other-nick .nk-st { font-size: 7.5px; }
+}
+body.share-portrait .share-vert-layer { display: block; }
+body.share-portrait .art-slide[data-scene="share"] > img, body.share-portrait .art-slide[data-scene="share"] > video { display: none !important; }
+
 
 /* 밭담(wS) 찻잔 김 — 너무 굵고 긴 S자를 줄여 더 은은하게 */
 body[data-art-scene="wS"] .steam-box { width: 4.4%; height: 18%; opacity: .92; }
@@ -2436,10 +2472,7 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
 .deck-slot.is-center { cursor: zoom-in; }
 .deck-slot.is-near { box-shadow: 0 22px 44px rgba(40,26,12,.24), 0 4px 10px rgba(40,26,12,.20); }
 .deck-slot.is-far { box-shadow: 0 14px 30px rgba(40,26,12,.20), 0 3px 8px rgba(40,26,12,.16); }
-.deck-stage.step-next .deck-slot { animation: deckInNext .34s cubic-bezier(.22,.75,.25,1); }
-.deck-stage.step-prev .deck-slot { animation: deckInPrev .34s cubic-bezier(.22,.75,.25,1); }
-@keyframes deckInNext { from { translate: -26px 0; opacity: .45; } to { translate: 0 0; opacity: inherit; } }
-@keyframes deckInPrev { from { translate: 26px 0; opacity: .45; } to { translate: 0 0; opacity: inherit; } }
+.deck-stage.step-next .deck-slot, .deck-stage.step-prev .deck-slot { animation: none; }
 .deck-tip { flex: 0 0 auto; margin: 9px 0 0; font: 500 11px/1.4 var(--sans); color: #8a7768; text-align: center; word-break: keep-all; }
 .deck-nav { flex: 0 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 10px; width: min(100%, 300px); height: 46px; margin-top: 9px; padding: 0 7px; border-radius: 999px; background: rgba(255,252,246,.94); border: 1px solid rgba(141,110,99,.22); box-shadow: 0 8px 22px rgba(50,35,20,.16), inset 0 1px 0 rgba(255,255,255,.8); }
 .deck-nav button { width: 36px; height: 36px; flex: 0 0 auto; border: 0; border-radius: 50%; background: rgba(141,110,99,.10); color: #5a4636; font: 700 20px/1 var(--sans); padding: 0 0 3px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; -webkit-tap-highlight-color: transparent; }
@@ -2464,6 +2497,66 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
   .deck-nav { height: 44px; }
   .deck-idx { font-size: 11.5px; }
 }
+/* ============================================================
+ * v6.6 — 입장 전환(줌인+크로스페이드) · Smart Skip · 인트로 다시 보기
+ *        · 쉐어 테이블 자리별 온기·김 · 카드덱 파스텔 6종·실시간 스와이프 · 손글씨 카드
+ * ============================================================ */
+/* 1) 대문 → 서재 창가 전환 — 영상 비율 점프 없이 대문 이미지 자체를 Ken Burns 줌인 + 크로스페이드 */
+#ddGate.dd-intro-zoom { opacity: 0; transition: opacity .78s ease .62s; pointer-events: none; }
+#ddGate.dd-intro-zoom .g64-scene { transform: scale(1.62) translateY(-0.6%); transition: transform 1.45s cubic-bezier(.22,.62,.24,1), filter .8s ease; filter: brightness(1.04) saturate(1.03); }
+#ddGate.dd-intro-zoom-quick { opacity: 0; transition: opacity .42s ease .10s; pointer-events: none; }
+#ddGate.dd-intro-zoom-quick .g64-scene { transform: scale(1.22); transition: transform .52s cubic-bezier(.25,.6,.25,1), filter .8s ease; filter: brightness(1.02) saturate(1.02); }
+.intro-replay { position: fixed; inset: 0; z-index: 100001; overflow: hidden; background: #9cc2e6; opacity: 1; transition: opacity .9s ease; pointer-events: none; }
+.intro-replay[hidden] { display: none !important; }
+.intro-replay-scene { position: absolute; inset: 0; transform: scale(1); transform-origin: 50% 57%; will-change: transform; }
+.intro-replay.playing .intro-replay-scene { transform: scale(1.62); transition: transform 1.45s cubic-bezier(.22,.62,.24,1); }
+.intro-replay img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; user-select: none; -webkit-user-drag: none; }
+.intro-replay.fading { opacity: 0; }
+
+/* 2) footer + 조용한 `인트로 다시 보기` 링크 */
+.site-foot { display: inline-flex; align-items: center; justify-content: center; gap: 6px; max-width: calc(100vw - 16px); }
+.site-foot-copy { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.site-foot-link { flex: 0 0 auto; pointer-events: auto; display: inline-flex; align-items: center; gap: 4px; border: 0; background: none; padding: 2px 0; margin: 0; color: rgba(255,255,255,.80); font: 600 10.5px/1.3 var(--sans); letter-spacing: -.005em; text-shadow: 0 1px 4px rgba(0,0,0,.65); cursor: pointer; -webkit-tap-highlight-color: transparent; opacity: .88; }
+.site-foot-link::before { content: "·"; opacity: .6; margin-right: 1px; }
+.site-foot-link span { text-decoration: underline; text-decoration-color: rgba(255,255,255,.42); text-underline-offset: 2px; }
+.site-foot-link:active { opacity: .6; }
+
+/* 3) 쉐어 테이블 타인 자리 — 은은한 찻잔 김 호흡 + 조용한 상태 한 줄 */
+.seat-other-steam { position: absolute; left: 50%; top: 26%; width: 44%; height: 84%; transform: translate(-50%, -72%); pointer-events: none; filter: blur(2.2px); mix-blend-mode: screen; }
+.seat-other-steam i { position: absolute; bottom: 0; width: 40%; height: 72%; border-radius: 50%; background: linear-gradient(to top, rgba(255,250,240,0), rgba(255,250,240,.52) 40%, rgba(255,250,240,0)); opacity: 0; animation: steamRise 5.8s ease-in-out infinite; }
+.seat-other-steam i:nth-child(2) { left: 42%; width: 30%; animation-delay: 1.9s; }
+.seat-other-steam i:nth-child(3) { left: 22%; width: 26%; animation-delay: 3.6s; }
+.seat-other-nick .nk-st { display: block; margin-top: 2px; font: 600 8.5px/1.2 var(--sans); color: rgba(255,248,236,.88); letter-spacing: .01em; text-align: center; }
+@media (max-width: 640px) { .seat-other-nick .nk-st { font-size: 8px; } }
+
+/* 4) 필사카드 파스텔 색 선택 (손글씨 모드 · 미리보기 모달) */
+.card-color-row { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; margin: 8px 2px 0; }
+.card-color-lab { font: 600 11px var(--sans); color: #6b5a4d; margin-right: 1px; }
+.card-swatch { width: 26px; height: 26px; flex: 0 0 auto; border-radius: 50%; border: 1.5px solid rgba(255,255,255,.92); padding: 0; margin: 0; cursor: pointer; box-shadow: 0 2px 6px rgba(60,42,24,.18), inset 0 0 0 1px rgba(141,110,99,.18); background: var(--sw, #F5D7DA); -webkit-tap-highlight-color: transparent; }
+.card-swatch[aria-pressed="true"] { box-shadow: 0 0 0 2.5px #6d8a63, 0 2px 6px rgba(60,42,24,.22); }
+.card-swatch.cycle { width: auto; height: 26px; border-radius: 999px; padding: 0 10px; background: rgba(255,252,246,.92); border: 1px solid rgba(141,110,99,.28); font: 600 10.5px var(--sans); color: #5a4636; }
+.preview-color-row { justify-content: center; padding: 2px 4px 8px; margin-top: 4px; }
+.preview-color-row .card-swatch { width: 24px; height: 24px; }
+.preview-color-row .card-swatch.cycle { width: auto; height: 24px; }
+
+/* 5) 마음 한 줄 · 위로 한 줄 → 손글씨로 카드 쓰기 버튼 */
+.hand-card-btn { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
+.comfort-hand-row { display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 0 2px 2px; }
+.comfort-hand-btn { display: inline-flex; align-items: center; gap: 4px; border: 1px solid #D6B4A7; background: #F7EAE5; color: #5C413A; font: 700 11px var(--sans); padding: 5px 10px; border-radius: 999px; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.comfort-hand-btn:active { transform: scale(.97); }
+#panelWrite.card-write-mode .write-mode-tabs { display: none; }
+#panelWrite.card-write-mode .write-meta .write-tip { display: none; }
+
+/* 6) 마음 한 줄 · 위로 한 줄 손글씨 캔버스 모드 — 카드 색 선택 줄이 도구 아래 자연스럽게 */
+#handMode .card-color-row { margin: 7px 2px 0; }
+@media (max-width: 640px) { #handMode .card-color-row { gap: 6px; margin-top: 5px; } #handMode .card-swatch { width: 24px; height: 24px; } #handMode .card-swatch.cycle { width: auto; height: 24px; } }
+
+/* 7) 카드덱 — 겹친 두 장 크로스페이드 + 손끝 실시간 스와이프 */
+.deck-slot .deck-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; opacity: 0; transition: opacity .30s ease; pointer-events: none; -webkit-user-drag: none; }
+.deck-slot .deck-img.on { opacity: 1; }
+.deck-stage.is-dragging .deck-slot { transition: none !important; }
+.deck-stage.is-out .deck-slot.is-center { transition: transform .18s cubic-bezier(.3,.1,.55,1), opacity .18s ease !important; }
+
 </style>
 </head>
 <body class="wx-morning space-study wdir-W">
@@ -2476,6 +2569,14 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
   <!-- v5.7 : 입장 영상 첫 프레임(playing)이 나올 때까지 은은한 유리 알약 로딩 안내 -->
   <div id="walkInLoading" class="walk-in-loading" role="status" aria-live="polite" hidden><span class="walk-in-loading-pill"><i class="walk-in-loading-dot" aria-hidden="true"></i><span>문을 여는 중…</span></span></div>
   <button id="walkInSkip" class="walk-in-skip" type="button" aria-label="입장 영상 건너뛰기">건너뛰기</button>
+</div>
+
+<!-- 🌿 v6.6 : `인트로 다시 보기` — 대문 이미지 Ken Burns 줌인 + 크로스페이드 + 또각또각 발소리를 다시 재생 -->
+<div id="introReplay" class="intro-replay" hidden aria-hidden="true">
+  <div class="intro-replay-scene">
+    <img id="introReplayBg" alt="" draggable="false">
+    <img id="introReplayFg" alt="" draggable="false">
+  </div>
 </div>
 
 <!-- 🌿 또똣모먼트 v6.5 — 만석 · 대기 인원 안내 오버레이 (실제 Firebase presence/queue 기준 · 가짜 인원 없음 · v6.5 : 이모지 없이 담백한 타이포) -->
@@ -2579,7 +2680,7 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
           <img class="wm-img wm-open" src="assets/window_M.jpg?v=58" alt="" decoding="async" draggable="false">
           <video id="videoM" class="art-video wm-video-open" muted loop playsinline preload="none" poster="assets/window_M.jpg?v=64" data-src="assets/window_M.mp4?v=651" aria-hidden="true" tabindex="-1"></video>
         </div>
-        <div class="art-slide" data-scene="share"><img src="assets/window_share.jpg" alt="" decoding="async" draggable="false"><video id="videoShare" class="art-video" muted loop playsinline preload="none" poster="assets/window_share.jpg" data-src="assets/window_share.mp4?v=651" aria-hidden="true" tabindex="-1"></video><video id="videoShareOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_share.jpg" data-src="assets/window_share_open.mp4?v=651" aria-hidden="true" tabindex="-1"></video></div>
+        <div class="art-slide" data-scene="share"><img src="assets/window_share.jpg" alt="" decoding="async" draggable="false"><video id="videoShare" class="art-video" muted loop playsinline preload="none" poster="assets/window_share.jpg" data-src="assets/window_share.mp4?v=651" aria-hidden="true" tabindex="-1"></video><video id="videoShareOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_share.jpg" data-src="assets/window_share_open.mp4?v=651" aria-hidden="true" tabindex="-1"></video><div id="shareVertLayer" class="share-vert-layer" aria-hidden="true"><img class="share-vert-base" src="assets/window_share_vert.jpg" alt="" decoding="async" draggable="false"><img class="share-vert-curtain cl" src="assets/window_share_vert_curtain_l.png" alt="" draggable="false"><img class="share-vert-curtain cr" src="assets/window_share_vert_curtain_r.png" alt="" draggable="false"></div></div>
         <div class="art-slide" data-scene="willow"><img src="assets/outdoor_willow.jpg" alt="" decoding="async" draggable="false"><video id="videoWillow" class="art-video" muted loop playsinline preload="none" poster="assets/outdoor_willow.jpg" data-src="assets/outdoor_willow.mp4?v=651" aria-hidden="true" tabindex="-1"></video></div>
         <div class="art-slide" data-scene="canola"><img src="assets/outdoor_canola.jpg" alt="" decoding="async" draggable="false"><video id="videoCanola" class="art-video" muted loop playsinline preload="none" poster="assets/outdoor_canola.jpg" data-src="assets/outdoor_canola.mp4?v=651" aria-hidden="true" tabindex="-1"></video></div>
         <div id="seatLayer" class="seat-layer" hidden aria-label="쉐어 테이블 자리 선택">
@@ -2644,8 +2745,8 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
 
   <!-- v5.6 안내 배너 (새 버전 첫 접속 시에만 · 닫으면 기억) -->
   <div id="v4Banner" class="v4-banner" hidden role="status">
-    <span class="v4-banner-txt">또똣모먼트 v6.5.1 — 손글씨 펜이 세 가지 굵기로, 창가 영상이 더 부드러워졌어요!</span>
-    <button id="v4BannerClose" class="v4-banner-close" type="button" aria-label="v6.5.1 안내 닫기">✕</button>
+    <span class="v4-banner-txt">또똣모먼트 v6.6 — 입장이 더 부드러워지고, 쉐어 테이블과 카드덱이 새로워졌어요!</span>
+    <button id="v4BannerClose" class="v4-banner-close" type="button" aria-label="v6.6 안내 닫기">✕</button>
   </div>
 
   <!-- v5.2 : 첫 입장 직후 ⋯ 버튼 옆 작은 온보딩 말풍선 (누르거나 6.5초 뒤 사라짐) -->
@@ -2954,6 +3055,8 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
             <button class="hand-btn eraser" id="handEraser" type="button" aria-pressed="false">지우개</button>
             <button class="hand-btn" id="handClearAll" type="button">모두 지우기</button>
           </div>
+          <!-- v6.6 : 필사카드 파스텔 종이 색 6종(분홍·버터크림·세이지·하늘·라벤더·피치) + 순환 -->
+          <div id="handColorRow" class="card-color-row" role="group" aria-label="카드 종이 색"></div>
         </div>
         <div class="write-actions">
           <button class="btn ghost" id="clearBtn" type="button">↺ 다시 쓰기</button>
@@ -2998,6 +3101,8 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
               <span class="reco-idx" id="comfortIdx">1 / 7</span>
               <button id="comfortNext" type="button" aria-label="다음 위로 문장">›</button>
             </div>
+            <!-- v6.6 : 위로 한 줄 → 손글씨로 카드 쓰기 -->
+            <button class="comfort-hand-btn" id="comfortHandBtn" type="button"><i class="dd-ico ico-pen" aria-hidden="true"></i> 손글씨로 카드 쓰기</button>
           </div>
         </div>
         <!-- v6.0 : 입력칸은 한 줄 전체 폭 · 저장은 하단 주요 버튼 `서랍에 담기` -->
@@ -3007,6 +3112,7 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
         <div class="custom-foot drawer-foot">
           <span id="drawerCharCount" class="cnt">0 / 140</span>
           <div class="panel-actions">
+            <button class="btn ghost hand-card-btn" id="drawerHandBtn" type="button"><i class="dd-ico ico-pen" aria-hidden="true"></i> 손글씨로 카드 쓰기</button>
             <button class="drawer-save btn primary" id="drawerSaveBtn" type="button">서랍에 담기</button>
           </div>
         </div>
@@ -3095,6 +3201,8 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
           <!-- v5.5 : 모바일·카톡 인앱 저장 대응 — 길게 눌러 저장 안내 + 공유(Web Share API) -->
           <p id="previewSaveGuide" class="preview-save-guide" hidden><i class="dd-ico ico-phone" aria-hidden="true"></i> 이미지를 길게 눌러 사진 저장<span>또는 아래 ‘공유’ 버튼으로 사진 앱에 저장할 수 있어요.</span></p>
         </div>
+        <!-- v6.6 : 미리보기에서 파스텔 종이 색 바꾸기 (다시 그려 저장 · 순환) -->
+        <div id="previewColorRow" class="card-color-row preview-color-row" role="group" aria-label="카드 종이 색 고르기"></div>
         <div class="preview-actions">
           <button class="btn ghost" id="previewCloseBtn" type="button">닫기</button>
           <button class="btn primary" id="previewSaveBtn" type="button"><i class="dd-ico ico-camera" aria-hidden="true"></i> 이미지 저장</button>
@@ -3142,7 +3250,8 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
   </div>
 
   <footer id="siteFoot" class="site-foot" aria-label="저작권 및 버전">
-    <span class="site-foot-copy">© 2026 무늬셜 · v6.5.1 · 풍경·음악 AI 활용</span>
+    <span class="site-foot-copy">© 2026 무늬셜 · v6.6 · 풍경·음악 AI 활용</span>
+    <button id="introReplayBtn" class="site-foot-link" type="button" aria-label="입장 인트로 다시 보기"><span>인트로 다시 보기</span></button>
   </footer>
 
   <!-- v5.9 : 모바일 ↔ 밀어 보세요 힌트 (첫 방문 팝업·투어와 무관하게 따로 1회 표시) -->
@@ -3986,9 +4095,9 @@ class PilssaSound {
     }
   }
 
-  enterDoor() {
+  enterDoor(count) {
     this.doorSound();
-    this.footsteps(5);
+    this.footsteps(count || 5);
   }
 
   getRms() {
@@ -4087,24 +4196,97 @@ function koDate(iso) {
  *   · 따뜻한 미색 종이(#FAF6EF) + 아주 얇은 구분선 1개만, 엽서 같은 넓은 여백의 미니멀 레이아웃 */
 /* v6.4 : 필사카드 1080×1080 배경 이미지(코튼지·한지 질감) 미리 로드 — 미로드·실패 시 기존 #F8ECEE 폴백 */
 const CARD_BG_URL = 'assets/card_bg_1080.jpg';
-let CARD_BG_IMG = null, CARD_BG_P = null;
-function ensureCardBg() {
-  if (CARD_BG_P) return CARD_BG_P;
-  CARD_BG_P = new Promise(function (resolve) {
+/* v6.6 : 파스텔 톤 6종(분홍·버터크림·세이지·하늘·라벤더·피치) — 코튼지 질감은 그대로, 색만 파스텔로.
+ *   · 저장 카드·백업 JSON 호환: entry.color 가 없으면 기본 `pink`(card_bg_1080.jpg) */
+const CARD_PALETTES = [
+  { id: 'pink', name: '분홍', sw: '#f3d3d6', bg: 'assets/card_bg_1080.jpg', flat: '#F8ECEE' },
+  { id: 'butter', name: '버터크림', sw: '#f5e8c0', bg: 'assets/card_bg_butter_1080.jpg', flat: '#F6ECCC' },
+  { id: 'sage', name: '세이지', sw: '#d9e7d2', bg: 'assets/card_bg_sage_1080.jpg', flat: '#E1EADA' },
+  { id: 'sky', name: '하늘', sw: '#cfe2f3', bg: 'assets/card_bg_sky_1080.jpg', flat: '#D8E7F3' },
+  { id: 'lavender', name: '라벤더', sw: '#ded2ef', bg: 'assets/card_bg_lavender_1080.jpg', flat: '#E7E0F2' },
+  { id: 'peach', name: '피치', sw: '#f5d9c5', bg: 'assets/card_bg_peach_1080.jpg', flat: '#FAE2D0' }
+];
+const CARD_COLOR_KEY = 'ddoddot_card_color_v66';
+function cardColorId(c) { for (let i = 0; i < CARD_PALETTES.length; i++) if (CARD_PALETTES[i].id === c) return c; return 'pink'; }
+function cardPaletteOf(c) { const id = cardColorId(c); for (let i = 0; i < CARD_PALETTES.length; i++) if (CARD_PALETTES[i].id === id) return CARD_PALETTES[i]; return CARD_PALETTES[0]; }
+function nextCardColorId(c) { const id = cardColorId(c); for (let i = 0; i < CARD_PALETTES.length; i++) if (CARD_PALETTES[i].id === id) return CARD_PALETTES[(i + 1) % CARD_PALETTES.length].id; return 'pink'; }
+const CARD_BG_IMGS = {}; const CARD_BG_PROMS = {};
+function ensureCardBg(color) {
+  const pal = cardPaletteOf(color);
+  if (CARD_BG_IMGS[pal.id]) return Promise.resolve(true);
+  if (CARD_BG_PROMS[pal.id]) return CARD_BG_PROMS[pal.id];
+  CARD_BG_PROMS[pal.id] = new Promise(function (resolve) {
     try {
       const img = new Image();
       img.decoding = 'async';
-      img.onload = function () { if ((img.naturalWidth || img.width) > 0) CARD_BG_IMG = img; resolve(!!CARD_BG_IMG); };
+      img.onload = function () { if ((img.naturalWidth || img.width) > 0) CARD_BG_IMGS[pal.id] = img; resolve(!!CARD_BG_IMGS[pal.id]); };
       img.onerror = function () { resolve(false); };
-      img.src = CARD_BG_URL;
-      if (img.complete && (img.naturalWidth || img.width) > 0) { CARD_BG_IMG = img; resolve(true); }
+      img.src = pal.bg;
+      if (img.complete && (img.naturalWidth || img.width) > 0) { CARD_BG_IMGS[pal.id] = img; resolve(true); }
     } catch (e) { resolve(false); }
   });
-  return CARD_BG_P;
+  return CARD_BG_PROMS[pal.id];
+}
+/* v6.6 : 파스텔 종이 색 선택 UI (손글씨 모드 #handColorRow · 미리보기 #previewColorRow) */
+function buildColorSwatches(container, onPick, opts) {
+  if (!container) return;
+  opts = opts || {};
+  container.innerHTML = '';
+  const lab = document.createElement('span'); lab.className = 'card-color-lab'; lab.textContent = opts.label || '카드 색';
+  container.appendChild(lab);
+  CARD_PALETTES.forEach(function (p) {
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'card-swatch';
+    b.style.setProperty('--sw', p.sw); b.setAttribute('data-color', p.id);
+    b.setAttribute('aria-label', p.name + ' 카드'); b.title = p.name;
+    b.setAttribute('aria-pressed', state.cardColor === p.id ? 'true' : 'false');
+    b.addEventListener('click', function () { onPick(p.id); });
+    container.appendChild(b);
+  });
+  const cyc = document.createElement('button'); cyc.type = 'button'; cyc.className = 'card-swatch cycle';
+  cyc.textContent = '다른 색'; cyc.setAttribute('aria-label', '다음 색으로 순환');
+  cyc.addEventListener('click', function () { onPick(nextCardColorId(opts.current ? opts.current() : state.cardColor)); });
+  container.appendChild(cyc);
+}
+function syncCardColorUI() {
+  document.querySelectorAll('#handColorRow .card-swatch[data-color]').forEach(function (b) {
+    b.setAttribute('aria-pressed', b.getAttribute('data-color') === state.cardColor ? 'true' : 'false');
+  });
+  const cur = state.previewEntry ? cardColorId(state.previewEntry.color) : '';
+  document.querySelectorAll('#previewColorRow .card-swatch[data-color]').forEach(function (b) {
+    b.setAttribute('aria-pressed', b.getAttribute('data-color') === cur ? 'true' : 'false');
+  });
+}
+function setCardColor(id) {
+  state.cardColor = cardColorId(id);
+  try { localStorage.setItem(CARD_COLOR_KEY, state.cardColor); } catch (e) {}
+  syncCardColorUI();
+}
+function initCardColorUI() {
+  buildColorSwatches($('handColorRow'), function (id) { setCardColor(id); }, { label: '카드 색' });
+  syncCardColorUI();
+}
+/* v6.6 : 미리보기 모달에서 종이 색 바꾸기 — 다시 그려 저장 · 썸네일 갱신 */
+function applyPreviewColor(id) {
+  const entry = state.previewEntry || state.lastDone; if (!entry) return;
+  entry.color = cardColorId(id);
+  Promise.all([ensureCardFonts(entry.text, entry.color), loadHandwritingImage(entry)]).then(function (res) {
+    try {
+      const cv = renderPilssaCard(entry, res[1]);
+      state.saveCanvas = cv;
+      try { state.previewUrl = cv.toDataURL('image/png'); } catch (e) {}
+      const big = $('previewBig'); if (big && state.previewUrl) big.src = state.previewUrl;
+      try { entry.thumb = makeCardThumb(cv, 200); if (entry.id && cardThumbCache[entry.id]) cardThumbCache[entry.id] = makeCardThumb(cv, 540); } catch (e) {}
+      saveArchive();
+      const am = $('archiveModal');
+      if (am && !am.hidden) { if (shelfSegNow() === 'deck') updateDeck(); else if (shelfSegNow() === 'gallery') renderArchive(); }
+      else { const p = $('cardPreview'); if (p && state.lastDone === entry && state.previewUrl) p.src = state.previewUrl; }
+      syncCardColorUI();
+    } catch (e) {}
+  });
 }
 /* v5.5 : 카드 PNG를 그리기 전에 필요한 웹폰트 서브셋을 먼저 불러온다 — Noto Serif KR은 한글을 유니코드 범위별 조각으로 나눠 받기 때문에,
  *        화면에 없던 낱글자('앉'·'흘' 등)는 로딩 전에 캔버스에 그리면 비트맵 대체 폰트로 깨진다. */
-function ensureCardFonts(sampleText) {
+function ensureCardFonts(sampleText, colorId) {
   return new Promise(function (resolve) {
     let done = false;
     const fin = function () { if (!done) { done = true; resolve(true); } };
@@ -4121,7 +4303,7 @@ function ensureCardFonts(sampleText) {
         document.fonts.load('500 27px "Noto Sans KR"', '0123456789. ()월화수목금토일'),
         document.fonts.load('500 23px "Noto Sans KR"', nickSample)
       ];
-      jobs.push(ensureCardBg());
+      jobs.push(ensureCardBg(colorId));
       Promise.all(jobs.map(function (p) { return p.catch(function () { return null; }); }))
         .then(function () { return document.fonts.ready; })
         .then(function () { clearTimeout(timer); fin(); }, function () { clearTimeout(timer); fin(); });
@@ -4134,15 +4316,17 @@ function renderPilssaCard(entry, hwImg) {
   cv.width = W; cv.height = H;
   const ctx = cv.getContext('2d');
 
-  /* 1) v6.4 : 1080×1080 코튼지·한지 질감 배경 (미로드 시 여리한 로즈 밀크 #F8ECEE 폴백) */
-  ctx.fillStyle = '#F8ECEE';
+  /* 1) v6.4 : 1080×1080 코튼지·한지 질감 배경 · v6.6 : entry.color 파스텔 6종 (없으면 분홍 · 미로드 시 flat 폴백) */
+  const palette = cardPaletteOf(entry && entry.color);
+  const bgImg = CARD_BG_IMGS[palette.id] || (palette.id === 'pink' ? null : null);
+  ctx.fillStyle = palette.flat;
   ctx.fillRect(0, 0, W, H);
-  if (CARD_BG_IMG && (CARD_BG_IMG.naturalWidth || CARD_BG_IMG.width) > 0) {
+  if (bgImg && (bgImg.naturalWidth || bgImg.width) > 0) {
     try {
       ctx.save();
       ctx.imageSmoothingEnabled = true;
       if ('imageSmoothingQuality' in ctx) ctx.imageSmoothingQuality = 'high';
-      ctx.drawImage(CARD_BG_IMG, 0, 0, W, H);
+      ctx.drawImage(bgImg, 0, 0, W, H);
       ctx.restore();
     } catch (e) {}
   }
@@ -4421,11 +4605,23 @@ const ART_SCENES = {
   share: { space: 'share', windowDir: null, steam: [0.471, 0.628], lamp: null,
         glass: { rects: [[0.152, 0.188, 0.846, 0.775]],
                  /* evenodd 클립은 holes가 서로 겹치면 두 번 토글돼 다시 그려지므로 세로로 맞닿은 3개(좌 의자 / 가운데 테이블 / 우 의자)만 둔다 */
-                 holes: [[0.224, 0.608, 0.382, 0.775], [0.382, 0.618, 0.626, 0.800], [0.626, 0.608, 0.776, 0.775]], r: 0 } },
+                 holes: [[0.224, 0.608, 0.382, 0.775], [0.382, 0.618, 0.626, 0.800], [0.626, 0.608, 0.776, 0.775]], r: 0 },
+        /* v6.6 : 모바일 세로 실사 구도(window_share_vert.jpg 895×1120)용 좌표 — 중앙 찻잔 김 · 창문 유리(가구 제외) */
+        vert: { steam: [0.538, 0.604],
+                glass: { rects: [[0.145, 0.327, 0.850, 0.665]], holes: [[0.190, 0.572, 0.820, 0.665]], r: 0 } } },
   /* 야외 2곳 — 유리창이 없으므로 빗줄기·반딧불이를 화면 전체 배경에 표시 */
   willow: { space: 'willow', windowDir: null, steam: [0.475, 0.715], lamp: null, glass: null },
   canola: { space: 'canola', windowDir: null, steam: [0.128, 0.743], lamp: null, glass: null }
 };
+
+/* v6.6 : 쉐어 테이블 자리 좌표 — 넓은 화면(16:9 원본 1344×756) / 모바일 세로 실사 구도(895×1120) */
+const SHARE_WIDE_SEATS = { 1: [35.57, 65.87], 2: [31.55, 73.81], 3: [31.25, 89.15], 4: [64.43, 66.14], 5: [68.15, 71.16], 6: [66.22, 89.42] };
+const SHARE_PORTRAIT_SEATS = { 1: [37.32, 58.21], 2: [33.07, 63.93], 3: [31.51, 74.11], 4: [64.80, 58.21], 5: [67.37, 63.93], 6: [70.39, 74.11] };
+const SHARE_VERT_IW = 895, SHARE_VERT_IH = 1120;
+/* v6.6 : 세로가 긴 휴대폰(화면 비 < 0.71)용 상하 확장 실사 구도 — 승인 시안(895×1120) 아래에 그대로 두고 위로 천장(능선 보) 700px 확장 */
+const SHARE_VERT_TALL_IH = 1820, SHARE_VERT_YOFF = 700;
+const SHARE_VERT_CURTAIN_Y = 357, SHARE_VERT_CURTAIN_H = 399;
+const SHARE_SEATED_ZOOM = 1.36;
 
 
 /* ---------- 캔버스 파티클 (먼지 · 빗줄기 · 반딧불 · 바람결) ----------
@@ -4677,6 +4873,64 @@ function createArtStage() {
   let started = false;
   /* v5.8 : #5 모바일 좌우 드래그 패닝 — layoutFrame 이 계산한 기준 left(panBaseLeft) + panX */
   let panBaseLeft = 0, panMin = 0, panMax = 0, panX = 0, panW = 0, panViewW = 0;
+  let sharePortraitOn = false;
+  let sharePortraitTall = false;
+  function shareVertTallFor(w, h) { return (w / Math.max(1, h)) < 0.71; }
+  function shareVertCfg() {
+    return sharePortraitTall
+      ? { ih: SHARE_VERT_TALL_IH, yOff: SHARE_VERT_YOFF, src: 'assets/window_share_vert_tall.jpg',
+          curtainTop: ((SHARE_VERT_CURTAIN_Y + SHARE_VERT_YOFF) / SHARE_VERT_TALL_IH * 100), curtainH: (SHARE_VERT_CURTAIN_H / SHARE_VERT_TALL_IH * 100) }
+      : { ih: SHARE_VERT_IH, yOff: 0, src: 'assets/window_share_vert.jpg',
+          curtainTop: (SHARE_VERT_CURTAIN_Y / SHARE_VERT_IH * 100), curtainH: (SHARE_VERT_CURTAIN_H / SHARE_VERT_IH * 100) };
+  }
+  /* 시안(895×1120) 기준 정규화 y → 현재 세로 이미지(표준/확장) 기준 정규화 y */
+  function shareVertY(nySample) { const c = shareVertCfg(); return (c.yOff + nySample * SHARE_VERT_IH) / c.ih; }
+  function shareVertLayout(w, h) {
+    const c = shareVertCfg();
+    const sc = Math.max(w / SHARE_VERT_IW, h / c.ih);
+    const dw = SHARE_VERT_IW * sc, dh = c.ih * sc;
+    return { s: sc, dw: dw, dh: dh, ox: (w - dw) / 2, oy: (h - dh) / 2, w: w, h: h };
+  }
+  /* 현재 세로 이미지 기준 좌표(찻잔 김 · 창문 유리) — 비/반딧불이 마스킹용 */
+  function shareVertMeta() {
+    const v = ART_SCENES.share.vert;
+    function cy(r) { return [r[0], shareVertY(r[1]), r[2], shareVertY(r[3])]; }
+    return { steam: [v.steam[0], shareVertY(v.steam[1])], glass: { rects: v.glass.rects.map(cy), holes: v.glass.holes.map(cy), r: 0 } };
+  }
+  function applyShareSeatedZoom() {
+    if (!isNarrowSharePortrait()) {
+      document.body.classList.remove('share-seated');
+      frame.style.transform = ''; frame.style.transformOrigin = '50% 50%'; return;
+    }
+    const seat = state.shareSeat;
+    document.body.classList.toggle('share-seated', !!(seat >= 1 && seat <= 6));
+    if (!(seat >= 1 && seat <= 6)) { frame.style.transform = 'translate3d(0,0,0) scale(1)'; return; }
+    const w = window.innerWidth || 390, h = window.innerHeight || 844;
+    const lay = shareVertLayout(w, h);
+    const pt = SHARE_PORTRAIT_SEATS[seat];
+    const sx = lay.ox + (pt[0] / 100) * lay.dw, sy = lay.oy + shareVertY(pt[1] / 100) * lay.dh;
+    const S = SHARE_SEATED_ZOOM, cx = w / 2, cy = h / 2;
+    const tx0 = cx - (cx + S * (sx - cx));
+    const ty0 = (h * 0.55) - (cy + S * (sy - cy));
+    const limX = Math.max(0, cx * (S - 1) - 0.5), limY = Math.max(0, cy * (S - 1) - 0.5);
+    const tx = clampN(tx0, -limX, limX), ty = clampN(ty0, -limY, limY);
+    frame.style.transform = 'translate3d(' + tx.toFixed(1) + 'px,' + ty.toFixed(1) + 'px,0) scale(' + S + ')';
+  }
+  function shareSeatCoords(portrait) {
+    const map = portrait ? SHARE_PORTRAIT_SEATS : SHARE_WIDE_SEATS;
+    const w = window.innerWidth || 390, h = window.innerHeight || 844;
+    const lay = portrait ? shareVertLayout(w, h) : null;
+    document.querySelectorAll('.seat-btn').forEach(function (b) {
+      const n = parseInt(b.getAttribute('data-seat'), 10); const pt = map[n];
+      if (!pt) return;
+      let lx = pt[0], ty = pt[1];
+      if (portrait) {
+        lx = (lay.ox + (pt[0] / 100) * lay.dw) / w * 100; ty = (lay.oy + shareVertY(pt[1] / 100) * lay.dh) / h * 100;
+      }
+      b.style.left = lx.toFixed(2) + '%';
+      b.style.top = ty.toFixed(2) + '%';
+    });
+  }
 
   /* v5.3 : 5개 창가 테마(W·N·E·S·M) 5초 살랑임 루프 영상 — 창문 열림/닫힘과 관계없이 늘 재생.
    *   · 지연 로딩: 지금 보고 있는 테마 1개의 영상만 src 를 붙여 재생하고, 테마를 옮기면 이전 영상은 pause().
@@ -4718,6 +4972,7 @@ function createArtStage() {
       const key = ks[i];
       const v = windowOpenVideoMap[key];
       if (!v) continue;
+      if (key === 'share' && isNarrowSharePortrait()) { try { v.pause(); } catch (e) {} v.classList.remove('playing'); continue; }
       const want = (S.windowOpen && key === sceneId);
       if (want) {
         if (windowOpenFailed[key]) { v.classList.remove('playing'); continue; }
@@ -4778,6 +5033,8 @@ function createArtStage() {
       const key = windowVideoKeys[i];
       const v = windowVideoMap[key];
       if (!v) continue;
+      /* v6.6 : 모바일 세로 쉐어 테이블은 실사 세로 구도+커튼 레이어(정적/살랑임 CSS)로 처리 — 16:9 영상은 쉬어 둔다 */
+      if (key === 'share' && isNarrowSharePortrait()) { try { v.pause(); } catch (e) {} v.classList.remove('playing'); continue; }
       if (key === sceneId) {
         if (windowVideoFailed[key]) { v.classList.remove('playing'); continue; }
         if (!v.getAttribute('src')) {
@@ -4807,7 +5064,7 @@ function createArtStage() {
 
   /* v5.4 : 장면별 창문 유리 영역을 fx 캔버스에 전달 (빗줄기·반딧불이 유리 안쪽 마스킹) */
   function syncFxGlass() {
-    const meta = ART_SCENES[curKey] || ART_SCENES.wW;
+    const meta = (curKey === 'share' && isNarrowSharePortrait()) ? shareVertMeta() : (ART_SCENES[curKey] || ART_SCENES.wW);
     const box = {
       l: parseFloat(frame.style.left) || 0, t: parseFloat(frame.style.top) || 0,
       w: parseFloat(frame.style.width) || window.innerWidth, h: parseFloat(frame.style.height) || window.innerHeight
@@ -4829,8 +5086,10 @@ function createArtStage() {
         setTimeout(function () { el.classList.remove('instant'); }, 30);
       }
     }
-    steamBox.style.left = (meta.steam[0] * 100).toFixed(2) + '%';
-    steamBox.style.top = (meta.steam[1] * 100).toFixed(2) + '%';
+    if (!(id === 'share' && isNarrowSharePortrait())) {
+      steamBox.style.left = (meta.steam[0] * 100).toFixed(2) + '%';
+      steamBox.style.top = (meta.steam[1] * 100).toFixed(2) + '%';
+    }
     stage.setAttribute('data-scene', id);
     document.body.setAttribute('data-art-scene', id);
     document.body.classList.remove('scene-study', 'scene-willow', 'scene-canola', 'scene-share');
@@ -4930,21 +5189,46 @@ function createArtStage() {
   function layoutFrame(w, h) {
     w = w || window.innerWidth; h = h || window.innerHeight;
     layoutW = w; layoutH = h;
-    if (isNarrowSharePortrait()) {
-      const PAR = 1.045;
-      const fwT = Math.max(560, Math.min(ART_IW, (w - 12 - 88) / (0.369 * PAR)));
-      const fhT = fwT * ART_IH / ART_IW;
-      frame.style.width = fwT.toFixed(1) + 'px';
-      frame.style.height = fhT.toFixed(1) + 'px';
-      panBaseLeft = (w - fwT) / 2; panW = fwT; panViewW = w; panMin = 0; panMax = 0; panX = 0;
-      frame.style.left = ((w - fwT) / 2).toFixed(1) + 'px';
-      const screenTop = h * 0.56 - 0.7765 * fhT * PAR;
-      const topT = h / 2 + (screenTop - h / 2) / PAR;
-      frame.style.top = topT.toFixed(1) + 'px';
+    const nowPortrait = isNarrowSharePortrait();
+    if (nowPortrait !== sharePortraitOn || document.body.classList.contains('share-portrait') !== nowPortrait) {
+      sharePortraitOn = nowPortrait;
+      document.body.classList.toggle('share-portrait', nowPortrait);
+      if (!nowPortrait) document.body.classList.remove('share-seated');
+      shareSeatCoords(nowPortrait);
+      try { if (curKey === 'share') { syncWindowVideo('share'); syncOpenVideo('share'); } } catch (e) {}
+      try { renderOtherSeats(); } catch (e) {}
+    }
+    if (nowPortrait) {
+      /* v6.6 : 모바일 세로 — 승인 실사 구도(895×1120) 또는 상하 확장 구도(895×1820)를 화면 끝(바닥)까지 풀블리드 */
+      sharePortraitTall = shareVertTallFor(w, h);
+      const ccfg = shareVertCfg();
+      const lay = shareVertLayout(w, h);
+      frame.style.width = w + 'px'; frame.style.height = h + 'px';
+      frame.style.left = '0px'; frame.style.top = '0px';
+      const vl = $('shareVertLayer');
+      if (vl) {
+        vl.style.left = lay.ox.toFixed(1) + 'px'; vl.style.top = lay.oy.toFixed(1) + 'px';
+        vl.style.width = lay.dw.toFixed(1) + 'px'; vl.style.height = lay.dh.toFixed(1) + 'px';
+        const vb = vl.querySelector('.share-vert-base');
+        if (vb && vb.getAttribute('src') !== ccfg.src) vb.setAttribute('src', ccfg.src);
+        vl.querySelectorAll('.share-vert-curtain').forEach(function (el) {
+          el.style.top = ccfg.curtainTop.toFixed(3) + '%';
+          el.style.height = ccfg.curtainH.toFixed(3) + '%';
+        });
+      }
+      shareSeatCoords(true);
+      const meta = shareVertMeta();
+      steamBox.style.left = ((lay.ox + meta.steam[0] * lay.dw) / w * 100).toFixed(2) + '%';
+      steamBox.style.top = ((lay.oy + meta.steam[1] * lay.dh) / h * 100).toFixed(2) + '%';
+      panBaseLeft = 0; panW = w; panViewW = w; panMin = 0; panMax = 0; panX = 0;
+      applyShareSeatedZoom();
       syncFxGlass();
       try { syncMineSeatOffset(); } catch (e) {}
       return;
     }
+    shareSeatCoords(false);
+    frame.style.transform = '';
+    frame.style.transformOrigin = '50% 50%';
     const s = Math.max(w / ART_IW, h / ART_IH);
     const fw = ART_IW * s, fh = ART_IH * s;
     frame.style.width = fw.toFixed(1) + 'px';
@@ -5001,6 +5285,7 @@ function createArtStage() {
     setWindowOpen: setWindowOpen, setLampLevel: setLampLevel, getLampLevel: function () { return S.lampLevel; },
     hitLampAt: hitLampAt, projectLampAnchor: projectLampAnchor, lampScreenPoint: lampScreenPoint,
     setPanX: setPanX, getPan: getPan, panBy: function (dx) { return setPanX(panX + (Number(dx) || 0)); },
+    shareReframe: function () { try { applyShareSeatedZoom(); } catch (e) {} },
     setReward: function () {},
     getState: function () {
       return { space: S.space, windowDir: S.windowDir, weather: S.weather, lampLevel: S.lampLevel, windowOpen: S.windowOpen, switching: S.switching, scene: S.scene, fx: fx.getState(), pan: getPan() };
@@ -5032,7 +5317,7 @@ window.DDODDOT_FIREBASE_CONFIG = window.DDODDOT_FIREBASE_CONFIG || {
 };
 
 const ROOM = { NAME: 'main', MAX_SEATED: 70, MAX_QUEUE: 10, STALE_MS: 10 * 60 * 1000, HEARTBEAT_MS: 20000, SDK: 'https://www.gstatic.com/firebasejs/10.12.0/' };
-const ROOM_BASE_TITLE = '또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.5.1';
+const ROOM_BASE_TITLE = '또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6';
 const ROOM_READY_TITLE = '입장 가능! — 또똣모먼트';
 
 /* v6.5 : 수동 차단 — Firebase banned/{uid} 가 true 일 때만 입장·피드백을 막는다 (자동 차단 없음 · 운영자가 콘솔에서 직접 등록) */
@@ -5365,7 +5650,7 @@ class CoPresence {
     for (const k in p) {
       const v = p[k];
       if (!this._fresh(v, now)) continue;
-      out.push({ uid: k, ts: Number(v.ts || 0), seat: (v.seat >= 1 && v.seat <= 6) ? v.seat : null, space: v.space || '', theme: v.theme || '', nick: (typeof v.nick === 'string') ? v.nick.slice(0, 24) : '' });
+      out.push({ uid: k, ts: Number(v.ts || 0), seat: (v.seat >= 1 && v.seat <= 6) ? v.seat : null, space: v.space || '', theme: v.theme || '', nick: (typeof v.nick === 'string') ? v.nick.slice(0, 24) : '', status: (typeof v.status === 'string') ? v.status.slice(0, 12) : '' });
     }
     return out;
   }
@@ -5463,7 +5748,9 @@ class CoPresence {
       space: state.space,
       theme: state.windowDir,
       /* v5.7 : 랜덤 제주·필사 별칭 — 규칙은 ts만 필수라 추가 규칙 없이 바로 동작 */
-      nick: getMyNick()
+      nick: getMyNick(),
+      /* v6.6 : 쉐어 테이블 동석감 — 조용한 상태 한 줄(`필사 중` · `멍 때리는 중`) · 규칙 변경 불필요(문자열 필드) */
+      status: myPresenceStatus()
     };
   }
   _claimSeat() {
@@ -5564,7 +5851,7 @@ class CoPresence {
       if (o.space !== 'share') continue;
       if (!(o.seat >= 1 && o.seat <= 6)) continue;
       if (seen[o.seat]) continue;
-      seen[o.seat] = 1; out.push({ seat: o.seat, nick: (typeof o.nick === 'string') ? o.nick : '' });
+      seen[o.seat] = 1; out.push({ seat: o.seat, nick: (typeof o.nick === 'string') ? o.nick : '', status: (typeof o.status === 'string') ? o.status : '' });
     }
     return out;
   }
@@ -5600,7 +5887,7 @@ class CoPresence {
     for (let i = 0; i < s.otherSeats.length; i++) {
       const st = s.otherSeats[i];
       const sp = (st && typeof st === 'object') ? st : { seat: st, space: 'share' };
-      others.push({ uid: 'sim-other-' + i, seat: sp.seat, space: sp.space || 'share', theme: 'W', nick: (typeof sp.nick === 'string') ? sp.nick : '' });
+      others.push({ uid: 'sim-other-' + i, seat: sp.seat, space: sp.space || 'share', theme: 'W', nick: (typeof sp.nick === 'string') ? sp.nick : '', status: (typeof sp.status === 'string') ? sp.status : '' });
     }
     this.others = others;
     this.live = s.seated;
@@ -5685,7 +5972,7 @@ const LS_KEYS = {
   heartDay: 'ddoddot_heart_day_v1', heartLiked: 'pilssa.hall.v2.heartLiked'
 };
 const SEEN_VERSION_KEY = 'pilssa_seen_version';
-const APP_VERSION = 'v6.5.1';
+const APP_VERSION = 'v6.6';
 const SEAT_KEY = 'ddoddot_seat_v1';
 const WIND_RESET_KEY = 'ddoddot_wind_off_v52';
 const LAMP_HINT_KEY = 'ddoddot_lamp_hint_v58';
@@ -5926,6 +6213,8 @@ const state = {
   tab: 'today', prevTab: 'today',
   target: '', targetSrc: '', targetKind: 'today', targetDirect: false, typedNow: '',
   writeMode: 'type', /* v6.1 : ⌨ 자판 / ✍️ 손글씨 — 같은 방문 중 고른 방식을 다음 따라 쓰기에도 이어서 */
+  cardColor: (function () { try { return cardColorId(localStorage.getItem(CARD_COLOR_KEY)); } catch (e) { return 'pink'; } })(), /* v6.6 : 필사카드 파스텔 종이 색 */
+  cardWrite: null, previewEntry: null, /* v6.6 : 마음 한 줄·위로 한 줄 손글씨 카드 모드 · 미리보기 중인 카드 */
   customDraft: '',
   completing: false, pendingComplete: null,
   lastDone: null, saveCanvas: null, previewUrl: '',
@@ -6193,6 +6482,10 @@ function bumpLocalHeartDay(delta) {
   return state.heartDay.count;
 }
 
+/* v6.6 : 내 조용한 상태 — 따라 쓰기/문장 수집 작성 중이면 `필사 중`, 그 외 `멍 때리는 중` */
+function myPresenceStatus() {
+  try { return (state.tab === 'write' || state.tab === 'custom' || (state.tab === 'today' && state.mood === 'collect')) ? '필사 중' : '멍 때리는 중'; } catch (e) { return '멍 때리는 중'; }
+}
 const coPresence = new CoPresence(function () { renderPresence(); });
 function renderPresence() {
   const n = coPresence.count();
@@ -6240,20 +6533,26 @@ function renderOtherSeats() {
   function escNick(s) { return String(s).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]; }); }
   let html = '';
   for (let i = 0; i < spots.length; i++) {
-    const seat = spots[i].seat, nick = spots[i].nick || '';
+    const seat = spots[i].seat, nick = spots[i].nick || '', status = spots[i].status || '';
     const btn = document.querySelector('.seat-btn[data-seat="' + seat + '"]');
     const left = btn ? btn.style.left : '50%';
     const top = btn ? btn.style.top : '50%';
-    const below = (seat === 2 || seat === 3 || seat === 5); /* v5.7-2 : 바로 위 의자와 겹胅지 않게 별칭을 빛 점 아래로 */
-    /* v5.8 : #10 별칭은 형용사 / 명사 두 줄로 나뉘어 깔끔하게 */
-    function nickHtml(nk) {
+    /* v5.7-2 : 바로 위 의자와 겹胅지 않게 별칭을 빛 점 아래로 · v6.6 : 세로 구도에서는 자리들이 가까워 모두 위쪽에 조용히 */
+    const below = !document.body.classList.contains('share-portrait') && (seat === 2 || seat === 3 || seat === 5);
+    /* v5.8 : #10 별칭은 형용사 / 명사 두 줄로 나뉘어 깔끔하게 · v6.6 : 그 아래 조용한 상태 한 줄(`필사 중` · `멍 때리는 중`) */
+    function nickHtml(nk, st) {
       const parts = String(nk || '').trim().split(/\s+/).filter(function (x) { return !!x; });
-      if (parts.length <= 1) return '<span class="seat-other-nick"><span class="nk-a">' + escNick(nk) + '</span></span>';
-      return '<span class="seat-other-nick"><span class="nk-a">' + escNick(parts[0]) + '</span><span class="nk-b">' + escNick(parts.slice(1).join(' ')) + '</span></span>';
+      let h = '<span class="seat-other-nick">';
+      if (parts.length <= 1) h += '<span class="nk-a">' + escNick(nk) + '</span>';
+      else h += '<span class="nk-a">' + escNick(parts[0]) + '</span><span class="nk-b">' + escNick(parts.slice(1).join(' ')) + '</span>';
+      if (st) h += '<span class="nk-st">' + escNick(st) + '</span>';
+      return h + '</span>';
     }
-    html += '<div class="seat-other' + (below ? ' nick-below' : '') + '" data-seat="' + seat + '" data-nick="' + escNick(nick) + '" style="left:' + left + ';top:' + top + '" aria-hidden="true">' +
+    const showLabel = !!(nick || status);
+    html += '<div class="seat-other' + (below ? ' nick-below' : '') + '" data-seat="' + seat + '" data-nick="' + escNick(nick) + '" data-status="' + escNick(status) + '" style="left:' + left + ';top:' + top + '" aria-hidden="true">' +
       '<span class="seat-other-halo"></span><span class="seat-other-dot"></span>' +
-      (nick ? nickHtml(nick) : '') + '</div>';
+      '<span class="seat-other-steam" aria-hidden="true"><i></i><i></i><i></i></span>' +
+      (showLabel ? nickHtml(nick, status) : '') + '</div>';
   }
   layer.innerHTML = html;
   layer.hidden = false;
@@ -7237,6 +7536,7 @@ function applySeatUI() {
       warm.setAttribute('data-seat', '0');
     }
   }
+  try { if (api3d && api3d.shareReframe) api3d.shareReframe(); } catch (e) {}
   renderOtherSeats();
   try { syncMineSeatOffset(); } catch (e) {}
   try { renderMySeatText(); } catch (e) {}
@@ -7509,6 +7809,7 @@ function setCardCollapsed(collapsed, opts) {
 function setTab(name) {
   /* v5.5 : `오늘의 문장 / 내 문장` 탭 삭제 — 내부 패널 전환만 담당 (`today` = 마음 챙김·오늘의 문장, `custom` = 📖 문장 수집 내 문장 적기) */
   state.tab = name;
+  try { if (state.entered) coPresence.publish(); } catch (e) {}
   /* v6.3 : 따라 쓰기 패널 열림 동안 카드 헤더의 `← 다시 고르기` 숨김 (← 돌아가기 하나만) */
   document.body.classList.toggle('write-tab', name === 'write');
   $('panelToday').hidden = name !== 'today';
@@ -7598,6 +7899,7 @@ function focusTypeInput() {
 function startWriting(kind, text, src) {
   const t = normText(text);
   if (!t) { toast(CUSTOM_EMPTY_TOAST); return; }
+  try { if (state.cardWrite) closeCardWriteMode(); } catch (e) {}
   const srcTxt = (src == null ? '' : String(src)).trim();
   state.prevTab = (state.tab === 'custom') ? 'custom' : 'today';
   state.targetKind = kind;
@@ -8092,6 +8394,85 @@ function bindHandwritingUI() {
 }
 
 /* ============================================================
+ * v6.6 : 마음 한 줄 · 위로 한 줄 → `손글씨로 카드 쓰기`
+ *   · 따라 쓰기의 ✍️ 손글씨 캔버스(3단계 펜 · 애플펜슬 필압 · 팜 리젝션 700ms · 테이퍼 · 한지 질감)를 그대로 재사용
+ *   · 완성하면 고른 파스텔 코튼지 1080×1080 필사카드로 저장 + 내 마음 서랍(갤러리·카드덱)에 보관
+ * ============================================================ */
+function closeCardWriteMode() {
+  const pw = $('panelWrite'); if (pw) pw.classList.remove('card-write-mode');
+  const fin = $('finishBtn'); if (fin) fin.textContent = '✓ 필사 완료';
+  const clr = $('clearBtn'); if (clr) clr.textContent = '↺ 다시 쓰기';
+  state.cardWrite = null;
+}
+function openHandCardWrite(from) {
+  let text = '', src = '', kind = '마음 한 줄';
+  if (from === 'comfort') {
+    const list = comfortList(); const s = list.length ? list[comfortIdx % list.length] : null;
+    if (!s || !s.t) { toast('위로 한 줄을 불러오지 못했어요'); return; }
+    text = s.t; src = s.src || '또똣모먼트'; kind = '위로 한 줄';
+  } else {
+    const noteEl = $('drawerNote');
+    const t = ((noteEl && noteEl.value) || '').trim();
+    if (!t) { toast('마음을 먼저 한 줄 적어 주세요'); if (noteEl) noteEl.focus(); return; }
+    text = t; src = ''; kind = '마음 한 줄';
+  }
+  state.cardWrite = { from: (from === 'comfort') ? 'comfort' : 'settle', text: text, src: src, kind: kind };
+  state.prevTab = 'today';
+  state.targetKind = state.cardWrite.from;
+  state.target = normText(text);
+  state.targetSrc = src;
+  state.targetDirect = false;
+  state.typedNow = '';
+  if (state.pendingComplete) { clearTimeout(state.pendingComplete); state.pendingComplete = null; }
+  $('typeInput').value = '';
+  $('writeLabel').textContent = kind + (src ? ' — ' + src : '');
+  handResetForTarget();
+  const pw = $('panelWrite'); if (pw) pw.classList.add('card-write-mode');
+  setTab('write');
+  renderGrid();
+  setWriteMode('hand');
+  const fin = $('finishBtn'); if (fin) fin.textContent = '✓ 카드 완성';
+  try { sound.resume(); } catch (e) {}
+}
+function completeCardWrite() {
+  if (state.completing) return;
+  const cw = state.cardWrite; if (!cw) return;
+  const hwUrl = extractHandwritingPNG();
+  if (!hwUrl) { toast('먼저 글씨를 써 보세요'); return; }
+  state.completing = true;
+  const colorId = cardColorId(state.cardColor);
+  const text = cw.text, src = cw.src, kind = cw.kind;
+  Promise.all([ensureCardFonts(text, colorId), loadHandwritingImage({ handwriting: hwUrl })]).then(function (res) {
+    const hwImg = res[1];
+    try {
+      const space = state.space;
+      sound.chime();
+      const entry = {
+        id: 'p' + Date.now().toString(36) + Math.floor(Math.random() * 46656).toString(36),
+        text: text, src: src, kind: kind, direct: false,
+        dateISO: new Date().toISOString(), space: space,
+        windowDir: space === 'study' ? state.windowDir : null, weather: state.weather,
+        rewardNo: 0, thumb: '', handwriting: hwUrl, color: colorId
+      };
+      let canvas = null;
+      try { canvas = renderPilssaCard(entry, hwImg); entry.thumb = makeCardThumb(canvas, 200); } catch (e) { console.error('[pilssa] card render error', e); }
+      state.archive.unshift(entry);
+      if (state.archive.length > 300) state.archive.length = 300;
+      saveArchive();
+      state.lastDone = entry; state.saveCanvas = canvas; state.previewEntry = entry;
+      renderDone(entry, canvas);
+      closeCardWriteMode();
+      setTab('done');
+      spawnPetals();
+      toast('내 마음 서랍에 담았어요', 1800);
+      try { coPresence.recordCompletion(space); } catch (e) {}
+    } finally {
+      state.completing = false;
+    }
+  }, function () { state.completing = false; });
+}
+
+/* ============================================================
  * 완료 · 보관함 · 카드
  * ============================================================ */
 function completeTranscription(mode) {
@@ -8120,7 +8501,7 @@ function completeTranscription(mode) {
         text: target, src: targetSrc, kind: targetKind, direct: direct,
         dateISO: new Date().toISOString(), space: space,
         windowDir: space === 'study' ? state.windowDir : null, weather: state.weather,
-        rewardNo: state.rewards[space], thumb: ''
+        rewardNo: state.rewards[space], thumb: '', color: cardColorId(state.cardColor)
       };
       /* v6.1 : 손글씨로 완료한 경우에만 handwriting(투명 PNG dataURL) — 기존 항목에는 없는 선택 필드라 100% 호환 */
       if (hwUrl) entry.handwriting = hwUrl;
@@ -8156,14 +8537,14 @@ function completeTranscription(mode) {
   };
   /* v5.5 : 필사 카드 PNG를 웹폰트(Noto Serif KR) 로딩 전에 그리면 '앉'·'흘' 같은 낱글자가 대체 폰트로 깨진다 → 필요한 글꼴 서브셋 로딩을 기다린 뒤 렌더
    * v6.1 : 손글씨 PNG(dataURL)도 같은 시점에 미리 디코드해 두고 카드에 합성 */
-  Promise.all([ensureCardFonts(target), loadHandwritingImage({ handwriting: hwUrl })]).then(function (res) { hwImg = res[1]; finish(); }, function () { finish(); });
+  Promise.all([ensureCardFonts(target, cardColorId(state.cardColor)), loadHandwritingImage({ handwriting: hwUrl })]).then(function (res) { hwImg = res[1]; finish(); }, function () { finish(); });
 }
 function renderDone(entry, canvas) {
   $('doneTitle').innerHTML = '<i class="dd-ico ico-sprout" aria-hidden="true"></i> 필사 완료!';
   /* v5.8 : #11 '감귤나무에 노란 열매가 N개 열렸어요' 문장 삭제 · 완료 카드 축소 */
   const dr = $('doneReward'); if (dr) { dr.textContent = ''; dr.hidden = true; }
   $('doneText').textContent = entry.text;
-  $('doneSrc').textContent = '— ' + (entry.src || (entry.kind === 'custom' ? '내 문장' : '또똣모먼트')) + ' · ' + fmtDateShort(entry.dateISO);
+  $('doneSrc').textContent = '— ' + (entry.src || (entry.kind === 'custom' ? '내 문장' : (entry.kind === 'settle' ? '마음 한 줄' : (entry.kind === 'comfort' ? '위로 한 줄' : '또똣모먼트')))) + ' · ' + fmtDateShort(entry.dateISO);
   let url = '';
   if (canvas) { try { url = canvas.toDataURL('image/png'); } catch (e) { url = ''; } }
   state.previewUrl = url;
@@ -8694,7 +9075,7 @@ function scheduleGalleryThumbUpgrades() {
       if (!entry) { setTimeout(next, 0); return; }
       if (cardThumbCache[entry.id]) { if (img.isConnected) img.src = cardThumbCache[entry.id]; setTimeout(next, 0); return; }
       (function (en, el) {
-        Promise.all([ensureCardFonts(en.text), loadHandwritingImage(en)]).then(function (res) {
+        Promise.all([ensureCardFonts(en.text, en.color), loadHandwritingImage(en)]).then(function (res) {
           try {
             const cv = renderPilssaCard(en, res[1]);
             const t = makeCardThumb(cv, 540);
@@ -8763,10 +9144,14 @@ function buildDeckSlots() {
     el.type = 'button'; el.className = 'deck-slot';
     el.setAttribute('data-k', String(k));
     el.setAttribute('aria-label', (k === 0) ? '가운데 카드 크게 보기' : (k < 0 ? '이전 카드 보기' : '다음 카드 보기'));
-    const img = document.createElement('img'); img.alt = ''; img.draggable = false;
-    el.appendChild(img);
+    /* v6.6 : 겹친 두 장(img.on)으로 부드러운 크로스페이드 */
+    const imgA = document.createElement('img'); imgA.alt = ''; imgA.draggable = false; imgA.className = 'deck-img a on';
+    const imgB = document.createElement('img'); imgB.alt = ''; imgB.draggable = false; imgB.className = 'deck-img b';
+    el.appendChild(imgA); el.appendChild(imgB);
+    el.setAttribute('data-show', 'a');
     el.addEventListener('click', function () {
       if (Date.now() - deckSwipedAt < 380) return;
+      if (stage.classList.contains('is-dragging') || stage.classList.contains('is-out')) return;
       if (k === 0) { openCardPreview(state.archive[deckIdx]); return; }
       deckGo(k > 0 ? 1 : -1);
     });
@@ -8777,7 +9162,7 @@ function upgradeDeckCenter() {
   const e = state.archive[deckIdx]; if (!e || !e.id) return;
   if (cardThumbCache[e.id]) return;
   (function (entry) {
-    Promise.all([ensureCardFonts(entry.text), loadHandwritingImage(entry)]).then(function (res) {
+    Promise.all([ensureCardFonts(entry.text, entry.color), loadHandwritingImage(entry)]).then(function (res) {
       try {
         const cv = renderPilssaCard(entry, res[1]);
         const t = makeCardThumb(cv, 540);
@@ -8809,43 +9194,110 @@ function updateDeck() {
     el.style.zIndex = String(30 - Math.abs(k) * 8);
     el.style.opacity = (k === 0) ? '1' : (Math.abs(k) === 1 ? '0.92' : '0.62');
     el.style.pointerEvents = 'auto';
-    const img = el.querySelector('img');
-    if (img) {
-      const want = String(e.id || '');
-      if (img.getAttribute('data-src-id') !== want || !img.getAttribute('src')) {
-        img.setAttribute('data-src-id', want);
-        img.src = cardThumbCache[e.id] || e.thumb || '';
-      } else if (cardThumbCache[e.id] && img.src !== cardThumbCache[e.id]) {
-        img.src = cardThumbCache[e.id];
-      }
-    }
+    setDeckSlotSrc(el, cardThumbCache[e.id] || e.thumb || '');
   });
   const di = $('deckIdx'); if (di) di.textContent = (deckIdx + 1) + ' / ' + n + ' · 좌우 원형';
   const pb = $('deckPrev'), nb = $('deckNext');
   if (pb) pb.disabled = (n < 2); if (nb) nb.disabled = (n < 2);
   upgradeDeckCenter();
 }
+/* v6.6 : 슬롯 한 장에 겹친 두 img(a/b) — 새 카드는 부드럽게 페이드 인, 이전 카드는 페이드 아웃 */
+function setDeckSlotSrc(el, src) {
+  const curKey = el.getAttribute('data-show') === 'b' ? 'b' : 'a';
+  const curImg = el.querySelector('.deck-img.' + curKey);
+  const nextKey = curKey === 'a' ? 'b' : 'a';
+  const nextImg = el.querySelector('.deck-img.' + nextKey);
+  if (!curImg || !nextImg) return;
+  if (curImg.getAttribute('src') === src && curImg.classList.contains('on')) return;
+  nextImg.src = src;
+  void nextImg.offsetWidth;
+  nextImg.classList.add('on');
+  curImg.classList.remove('on');
+  el.setAttribute('data-show', nextKey);
+  setTimeout(function () { if (!curImg.classList.contains('on')) curImg.removeAttribute('src'); }, 340);
+}
 function deckGo(delta) {
   const n = state.archive.length; if (n < 2) return;
   deckIdx = ((deckIdx + delta) % n + n) % n;
   updateDeck();
-  const stage = $('deckStage');
-  if (stage) {
-    stage.classList.remove('step-next', 'step-prev'); void stage.offsetWidth;
-    stage.classList.add(delta > 0 ? 'step-next' : 'step-prev');
-    setTimeout(function () { stage.classList.remove('step-next', 'step-prev'); }, 380);
-  }
 }
+/* v6.6 : 손끝 실시간 스와이프 — pointermove 동안 카드가 손끝을 따라 이동·미세 회전·투명도 변화,
+ *        손을 떼면 임계값(≥ 최소 72px)이면 그 방향으로 빠지며 다음 카드 크로스페이드, 아니면 제자리로 감속 안착 */
+let deckDrag = { active: false, pid: -1, sx: 0, sy: 0, dx: 0, dragging: false };
 function bindDeckSwipe(stage) {
   if (!stage) return;
-  let sx = 0, sy = 0, pid = -1;
-  stage.addEventListener('pointerdown', function (e) { if (e.pointerType === 'mouse' && e.button !== 0) return; sx = e.clientX; sy = e.clientY; pid = e.pointerId; });
-  stage.addEventListener('pointerup', function (e) {
-    if (e.pointerId !== pid) return; pid = -1;
-    const dx = e.clientX - sx, dy = e.clientY - sy;
-    if (Math.abs(dx) >= 30 && Math.abs(dx) > Math.abs(dy) * 1.1) { deckSwipedAt = Date.now(); deckGo(dx < 0 ? 1 : -1); }
+  function applyDrag(dx) {
+    const sw = stage.clientWidth || 320;
+    const k = Math.max(-1, Math.min(1, dx / (sw * 0.55)));
+    if (!deckSlots) return;
+    deckSlots.forEach(function (el) {
+      const kk = parseInt(el.getAttribute('data-k'), 10) || 0;
+      if (kk === 0) {
+        el.style.transform = 'translate(-50%,-50%) translateX(' + dx.toFixed(1) + 'px) rotate(' + (dx * 0.045).toFixed(2) + 'deg) scale(' + (1 - Math.abs(k) * 0.05).toFixed(3) + ')';
+        el.style.opacity = String(Math.max(0.16, 1 - Math.abs(k) * 0.82));
+      } else if (kk * dx > 0) {
+        el.style.transform = deckTransformFor(kk) + ' translateX(' + (-dx * 0.14).toFixed(1) + 'px)';
+      } else if (kk * dx < 0) {
+        el.style.transform = deckTransformFor(kk) + ' translateX(' + (-dx * 0.04).toFixed(1) + 'px)';
+      }
+    });
+  }
+  function endDrag() {
+    deckDrag.active = false; deckDrag.pid = -1; deckDrag.dragging = false; deckDrag.dx = 0;
+    stage.classList.remove('is-dragging', 'is-out');
+  }
+  stage.addEventListener('pointerdown', function (e) {
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    if (!deckSlots || deckSlots.length < 2) return;
+    deckDrag.active = true; deckDrag.pid = e.pointerId; deckDrag.sx = e.clientX; deckDrag.sy = e.clientY; deckDrag.dx = 0; deckDrag.dragging = false;
   });
-  stage.addEventListener('pointercancel', function () { pid = -1; });
+  stage.addEventListener('pointermove', function (e) {
+    if (!deckDrag.active || e.pointerId !== deckDrag.pid) return;
+    const dx = e.clientX - deckDrag.sx, dy = e.clientY - deckDrag.sy;
+    if (!deckDrag.dragging) {
+      if (Math.abs(dx) < 7 || Math.abs(dx) < Math.abs(dy) * 1.05) return;
+      deckDrag.dragging = true;
+      stage.classList.add('is-dragging');
+      try { stage.setPointerCapture(e.pointerId); } catch (err) {}
+    }
+    deckDrag.dx = dx;
+    applyDrag(dx);
+  });
+  function finishSwipe(e) {
+    if (!deckDrag.active || (e && e.pointerId !== deckDrag.pid)) return;
+    const wasDrag = deckDrag.dragging, dx = deckDrag.dx;
+    try { if (deckDrag.pid >= 0) stage.releasePointerCapture(deckDrag.pid); } catch (err) {}
+    const sw = stage.clientWidth || 320;
+    if (!wasDrag) { endDrag(); return; }
+    deckSwipedAt = Date.now();
+    const center = stage.querySelector('.deck-slot[data-k="0"]');
+    if (Math.abs(dx) >= Math.min(72, sw * 0.18)) {
+      const dir = dx < 0 ? 1 : -1;
+      stage.classList.remove('is-dragging');
+      stage.classList.add('is-out');
+      if (center) {
+        center.style.transition = 'transform .18s cubic-bezier(.3,.1,.55,1), opacity .18s ease';
+        center.style.transform = 'translate(-50%,-50%) translateX(' + (dir * -1 * (sw * 0.95)).toFixed(1) + 'px) rotate(' + (dx * 0.09).toFixed(2) + 'deg) scale(.94)';
+        center.style.opacity = '0';
+      }
+      setTimeout(function () {
+        endDrag();
+        if (center) center.style.transition = '';
+        deckGo(dir);
+      }, 185);
+    } else {
+      /* 임계값 미만 — 제자리로 감속 안착 */
+      stage.classList.remove('is-dragging');
+      try { updateDeck(); } catch (err) {}
+      endDrag();
+    }
+  }
+  stage.addEventListener('pointerup', finishSwipe);
+  stage.addEventListener('pointercancel', function (e) {
+    if (!deckDrag.active || (e && e.pointerId !== deckDrag.pid)) return;
+    if (deckDrag.dragging) { try { updateDeck(); } catch (err) {} }
+    endDrag();
+  });
 }
 function renderDeck() {
   const view = $('deckView'); if (!view) return;
@@ -8878,7 +9330,8 @@ function renderDeck() {
 /* --- 1080×1080 미리보기 모달 (갤러리 카드 · 카드덱 가운데 카드 클릭 → 다운로드 대신 미리보기 우선) --- */
 function openCardPreview(entry) {
   if (!entry) return;
-  Promise.all([ensureCardFonts(entry.text), loadHandwritingImage(entry)]).then(function (res) {
+  state.previewEntry = entry;
+  Promise.all([ensureCardFonts(entry.text, entry.color), loadHandwritingImage(entry)]).then(function (res) {
     try {
       const cv = renderPilssaCard(entry, res[1]);
       state.lastDone = entry; state.saveCanvas = cv;
@@ -8901,6 +9354,12 @@ function openPreview() {
   const guide = $('previewSaveGuide'); if (guide) guide.hidden = !mob;
   const shareB = $('previewShareBtn'); if (shareB) shareB.hidden = !canShareCard();
   const dlB = $('previewSaveBtn'); if (dlB) dlB.hidden = false;
+  /* v6.6 : 미리보기에서도 파스텔 종이 색을 바꿀 수 있게 스와치 구성 */
+  state.previewEntry = (state.previewEntry && state.lastDone && state.previewEntry.id === state.lastDone.id) ? state.previewEntry : state.lastDone;
+  try {
+    buildColorSwatches($('previewColorRow'), applyPreviewColor, { label: '종이 색', current: function () { return (state.previewEntry && state.previewEntry.color) || state.cardColor; } });
+    syncCardColorUI();
+  } catch (e) {}
   $('previewModal').hidden = false;
 }
 function closePreview() { $('previewModal').hidden = true; }
@@ -9419,6 +9878,8 @@ function bindUI() {
   const cText = $('comfortText'); if (cText) cText.addEventListener('click', copyComfortToInput);
   $('writeBack').addEventListener('click', function () {
     if (state.pendingComplete) { clearTimeout(state.pendingComplete); state.pendingComplete = null; }
+    /* v6.6 : 마음 한 줄·위로 한 줄 손글씨 카드 모드에서 돌아가면 원래 화면으로 */
+    if (state.cardWrite) { closeCardWriteMode(); setTab(state.prevTab || 'today'); return; }
     setTab(state.prevTab || 'today');
   });
   $('clearBtn').addEventListener('click', function () {
@@ -9428,6 +9889,8 @@ function bindUI() {
     updateTyped(); focusTypeInput();
   });
   $('finishBtn').addEventListener('click', function () {
+    /* v6.6 : 마음 한 줄·위로 한 줄 손글씨 카드 모드 — 파스텔 코튼지 1080×1080 카드로 저장 */
+    if (state.cardWrite) { completeCardWrite(); return; }
     /* v6.1 : ✍️ 손글씨 모드에서는 손글씨 획만 투명 PNG 로 추출해 저장 · 획이 비면 `먼저 글씨를 써 보세요` 안내 */
     if (hand.mode === 'hand') { completeTranscription('hand'); return; }
     const val = normText($('typeInput').value);
@@ -9473,6 +9936,9 @@ function bindUI() {
   const sdBtn = $('shelfDeleteBtn'); if (sdBtn) sdBtn.addEventListener('click', deleteShelfSelected);
   const impF = $('importFile'); if (impF) impF.addEventListener('change', function () { const f = impF.files && impF.files[0]; if (f) importShelfFile(f); else return; try { impF.value = ''; } catch (e) {} });
   $('drawerSaveBtn').addEventListener('click', saveDrawerEntry);
+  /* v6.6 : 마음 한 줄 · 위로 한 줄 → 손글씨로 카드 쓰기 */
+  const dhBtn = $('drawerHandBtn'); if (dhBtn) dhBtn.addEventListener('click', function () { openHandCardWrite('settle'); });
+  const chBtn = $('comfortHandBtn'); if (chBtn) chBtn.addEventListener('click', function () { openHandCardWrite('comfort'); });
   /* v5.8 : 마음 챙김 글자 수 + 첫 방문 안내(투어) 버튼
    * v5.9 : 적는 중인 초안 자동 저장 */
   const dnInput = $('drawerNote'); if (dnInput) dnInput.addEventListener('input', function () { updateDrawerCharCount(); persistSettleDraft(); });
@@ -9634,6 +10100,38 @@ function applyInitialUI() {
   updateStayUI();
 }
 
+/* ============================================================
+ * v6.6 : 재방문 자동 단축(Smart Skip) + `인트로 다시 보기`
+ *   · 첫 방문: 1.2~1.5초 Ken Burns 줌인 + 크로스페이드 + 발소리 + 환영 인사
+ *   · 재방문: localStorage(ddoddot_intro_seen_v66) 기록 → 0.5초 빠른 입장 + 시간대별 짧은 인사
+ *   · `인트로 다시 보기`: 대문 이미지 오버레이로 같은 전환을 다시 재생
+ * ============================================================ */
+const INTRO_SEEN_KEY = 'ddoddot_intro_seen_v66';
+function introSeenBefore() { try { return localStorage.getItem(INTRO_SEEN_KEY) === '1'; } catch (e) { return false; } }
+function markIntroSeen() { try { localStorage.setItem(INTRO_SEEN_KEY, '1'); } catch (e) {} }
+function returningGreetingLine() {
+  const h = new Date().getHours();
+  if (h >= 5 && h < 11) return '좋은 아침이에요 — 오늘도 편히 머물다 가세요';
+  if (h >= 11 && h < 17) return '어서 오세요 — 잠시 쉬어 가세요';
+  if (h >= 17 && h < 22) return '오늘도 수고했어요 — 편히 머물다 가세요';
+  return '늦은 밤에도 어서 오세요 — 천천히 쉬어 가세요';
+}
+let introReplayBusy = false;
+function playIntroReplay() {
+  const ov = $('introReplay'); if (!ov || introReplayBusy) return;
+  const w = window.innerWidth || 390, h = window.innerHeight || 844;
+  const wide = w >= h * 1.15;
+  const bg = $('introReplayBg'), fg = $('introReplayFg');
+  if (bg) bg.src = wide ? 'assets/entrance_sky_wide.jpg' : 'assets/entrance_sky_vert.jpg';
+  if (fg) fg.src = wide ? 'assets/entrance_fg_wide.webp' : 'assets/entrance_fg_vert.webp';
+  introReplayBusy = true;
+  ov.hidden = false; ov.classList.remove('playing', 'fading');
+  void ov.offsetWidth;
+  ov.classList.add('playing');
+  try { sound.ensure(); sound.resume(); if (state.sound.master) sound.enterDoor(5); } catch (e) {}
+  setTimeout(function () { ov.classList.add('fading'); }, 640);
+  setTimeout(function () { ov.hidden = true; ov.classList.remove('playing', 'fading'); introReplayBusy = false; }, 1560);
+}
 function enterSanctuary(opts) {
   opts = opts || {};
   if (state.entered) return;
@@ -9655,7 +10153,7 @@ function enterSanctuary(opts) {
       state.sound.bgm = state.sound.track;
       bgm.playTrack(state.sound.track, true);
     }
-    if (!opts.skipDoorSound) sound.enterDoor();
+    if (!opts.skipDoorSound) sound.enterDoor(opts.doorSteps || 5);
   } catch (e) { console.warn('[pilssa] enter audio', e); }
   /* v6.3 : 저장된 조명 단계 유지(재접속 유지 · 첫 방문은 0단계 꺼짐) */
   setLampLevel(state.lampLevel, { silent: true });
@@ -10121,6 +10619,8 @@ function initGate() {
   function checkDoorAndGo() {
     if (opening || doorChecking) return;
     doorChecking = true;
+    /* v6.6 : 클릭(사용자 제스처) 안에서 오디오를 먼저 깨워 둔다 — 발소리·피아노가 언락 지연 없이 시작되게 */
+    try { sound.ensure(); sound.resume(); } catch (e) {}
     gateRoom.init().then(function (ok) {
       doorChecking = false;
       if (!ok) { proceedToDoor(); return; }
@@ -10132,6 +10632,7 @@ function initGate() {
   }
   if (g64.doorBtn) g64.doorBtn.addEventListener('click', checkDoorAndGo);
   if (g64.doorChip) g64.doorChip.addEventListener('click', checkDoorAndGo);
+  const introReplayBtn = $('introReplayBtn'); if (introReplayBtn) introReplayBtn.addEventListener('click', function () { try { playIntroReplay(); } catch (e) {} });
   const ddShareBtn = $('ddShareBtn'); if (ddShareBtn) ddShareBtn.addEventListener('click', ddShareLink);
   const ddInstallBtn = $('ddInstallBtn'); if (ddInstallBtn) ddInstallBtn.addEventListener('click', ddInstallApp);
   const ddInstallClose = $('ddInstallClose'); if (ddInstallClose) ddInstallClose.addEventListener('click', ddHideInstallSheet);
@@ -10165,6 +10666,7 @@ function initGate() {
   let walkState = 'idle'; /* idle | walking | done */
   let walkTimers = [];
   let walkStarted = false;
+  let doorLeadTimer = 0;
 
   function clearWalkTimers() { for (var i = 0; i < walkTimers.length; i++) clearTimeout(walkTimers[i]); walkTimers = []; }
   /* v5.7 : 입장 영상 첫 프레임(playing)이 나올 때까지 화면 중앙에 은은한 유리 알약 `문을 여는 중…` */
@@ -10211,76 +10713,55 @@ function initGate() {
     /* v5.9 : 입장 후 대기 시간 단축 (첫 방문 안내 팝업) */
     try { scheduleTourAsk(1900); } catch (e) {}
   }
-  /* POV 영상이 끝났거나 건너뛰기 → 착석한 창가 서재로 부드럽게 페이드 */
+  /* v6.6 : 입장 전환 — 영상(walk_in.mp4) 대신 대문 이미지 Ken Burns 줌인 + 크로스페이드로 서재 창가에 안착
+   *   · 첫 방문: 1.45초 줌인 + 크로스페이드 + 또각또각 발소리 5걸음 + 환영 인사
+   *   · 재방문: 0.52초 빠른 입장(짧은 줌 + 3걸음 + 시간대별 짧은 한 줄)
+   *   · Esc/건너뛰기 → finishWalk() 즉시 마무리 */
   function finishWalk() {
     if (walkState !== 'walking') return;
     walkState = 'done'; clearWalkTimers();
-    hideWalkLoading();
-    try { if (walkInVideo) walkInVideo.pause(); } catch (e) {}
-    document.documentElement.classList.add('dd-entered');
-    gate.classList.add('dd-gate-entering');
-    if (walkIn) {
-      walkIn.classList.add('fading');
-      setTimeout(function () { walkIn.hidden = true; walkIn.classList.remove('fading'); }, 900);
-    }
-    removeGateLater(1000);
-    if (!state.entered) { try { enterSanctuary({ delayWelcome: true }); } catch (e) { console.error('[pilssa] enter failed', e); } }
-    setTimeout(function () { if (state.entered) toast('또똣모먼트에 오신 걸 환영해요', 1800); }, 1050);
-    /* v5.5 : 환영 토스트(약 2.85초까지)가 사라진 뒤 ⋯ 말풍선을 띄워 겹치지 않게 */
-    setTimeout(function () { try { showDrawerHint(); } catch (e) {} }, 2950);
-    /* v5.8 : #26 첫 방문이면 '이곳에 처음 오셨나요?' 팝업 · v5.9 대기 시간 단축 */
-    try { scheduleTourAsk(1700); } catch (e) {}
+    hideWalkLoading(true);
+    if (doorLeadTimer) { clearTimeout(doorLeadTimer); doorLeadTimer = 0; }
+    if (!state.entered) { try { enterSanctuary({ delayWelcome: true, doorSteps: 3 }); } catch (e) { console.error('[pilssa] enter failed', e); } }
+    gate.classList.remove('dd-door-opening');
+    gate.classList.add('dd-intro-zoom-quick');
+    removeGateLater(680);
   }
   function startWalkIn() {
     walkState = 'walking'; walkStarted = false;
-    walkIn.hidden = false;
-    walkIn.classList.remove('fading');
-    showWalkLoading();
-    if (!walkInVideo.getAttribute('src')) {
-      walkInVideo.setAttribute('src', walkInVideo.getAttribute('data-src') || 'assets/walk_in.mp4');
-      try { walkInVideo.load(); } catch (e) {}
+    const returning = introSeenBefore();
+    markIntroSeen();
+    if (walkIn) { walkIn.hidden = true; walkIn.classList.remove('fading'); }
+    try { if (walkInVideo) walkInVideo.pause(); } catch (e) {}
+    hideWalkLoading(true);
+    /* 문 열고 들어가기 클릭 직후(사용자 제스처 언락 상태) — 창가 서재 안착 + 또각또각 발소리 복구(음소거 시 무음) */
+    try { enterSanctuary({ delayWelcome: true, doorSteps: returning ? 3 : 5 }); } catch (e) { console.error('[pilssa] enter failed', e); }
+    document.documentElement.classList.add('dd-entered');
+    const zoomCls = returning ? 'dd-intro-zoom-quick' : 'dd-intro-zoom';
+    const dur = returning ? 560 : 1480;
+    if (returning) {
+      gate.classList.add(zoomCls);
+    } else {
+      gate.classList.add('dd-door-opening');
+      doorLeadTimer = setTimeout(function () { doorLeadTimer = 0; gate.classList.add(zoomCls); }, 150);
     }
-    try { walkInVideo.currentTime = 0; } catch (e) {}
-    /* v5.2 : 입장 영상은 항상 음소거 — AI 현장음(훅훅 바람)이 들리지 않게 muted 고정 (오디오 트랙도 제거됨) */
-    try { walkInVideo.volume = 0; } catch (e) {}
-    walkInVideo.muted = true;
-    try { walkInVideo.setAttribute('muted', ''); } catch (e) {}
-    /* 영상 뒤에서 창가 서재가 미리 안착해, 영상이 끝나면 바로 고요한 창가가 드러납니다 */
-    try { enterSanctuary({ delayWelcome: true, skipDoorSound: true }); } catch (e) { console.error('[pilssa] enter failed', e); }
-    gate.classList.add('dd-gate-entering');
-    try { walkInVideo.setAttribute('playsinline', ''); walkInVideo.setAttribute('webkit-playsinline', ''); } catch (e) {}
-    walkInVideo.addEventListener('playing', function () { walkStarted = true; hideWalkLoading(); }, { once: true });
-    /* v5.8 : #23 재생이 시작되면 timeupdate 로도 즉시 감지 — 모바일에서 첫 프레임 대기 중 조기 건너뛰기 방지 */
-    walkInVideo.addEventListener('timeupdate', function () { if (!walkStarted && walkInVideo.currentTime > 0.05) { walkStarted = true; hideWalkLoading(); } });
-    walkInVideo.addEventListener('ended', finishWalk, { once: true });
-    walkInVideo.addEventListener('error', doorFallback, { once: true });
-    function tryPlay() {
-      walkInVideo.muted = true;
-      var p = null;
-      try { p = walkInVideo.play(); } catch (e) { p = null; }
-      if (p && typeof p.then === 'function') {
-        p.then(function () { walkStarted = true; hideWalkLoading(); }).catch(function () { doorFallback(); });
-      } else if (!p) { doorFallback(); }
+    removeGateLater(dur + 260);
+    walkTimers.push(setTimeout(function () { walkState = 'done'; }, dur));
+    if (returning) {
+      /* 재방문 : 환영 토스트 대신 시간대별 짧은 한 줄 */
+      setTimeout(function () { if (state.entered) toast(returningGreetingLine(), 1600); }, 760);
+      setTimeout(function () { try { showDrawerHint(); } catch (e) {} }, dur + 1500);
+      try { scheduleTourAsk(1700); } catch (e) {}
+    } else {
+      setTimeout(function () { if (state.entered) toast('또똣모먼트에 오신 걸 환영해요', 1800); }, 1900);
+      setTimeout(function () { try { showDrawerHint(); } catch (e) {} }, 2950);
+      try { scheduleTourAsk(1700); } catch (e) {}
     }
-    tryPlay();
-    /* v5.6 : 첫 프레임 대기 2200ms → 6000ms → v5.8 : 8000ms — 모바일·카톡 인앱 버퍼링 지연으로 동그란 창문(2~4초) 구간을 통째로 건너뛰지 않게 */
-    walkTimers.push(setTimeout(function () { if (walkState === 'walking' && !walkStarted) { tryPlay(); } }, 4200));
-    walkTimers.push(setTimeout(function () { if (walkState === 'walking' && !walkStarted) doorFallback(); }, 8000));
-    walkTimers.push(setTimeout(function () { if (walkState === 'walking') finishWalk(); }, 14000));
   }
   if (walkInSkip) walkInSkip.addEventListener('click', function () { if (walkState === 'walking') finishWalk(); });
   document.addEventListener('keydown', function (e) { if (e.key !== 'Escape') return; if (walkState === 'walking') finishWalk(); const sh = $('ddInstallSheet'); if (sh && !sh.hidden) sh.hidden = true; });
-  /* v5.6 : 게이트 화면이 열려 있는 동안 입장 영상(7초)을 미리 준비 — 버퍼링 지연으로 건너뛰지 않게 */
-  function preloadWalkIn() {
-    try {
-      if (!walkInVideo) return;
-      if (!walkInVideo.getAttribute('src')) {
-        walkInVideo.setAttribute('preload', 'auto');
-        walkInVideo.setAttribute('src', walkInVideo.getAttribute('data-src') || 'assets/walk_in.mp4');
-        try { walkInVideo.load(); } catch (e) {}
-      }
-    } catch (e) {}
-  }
+  /* v6.6 : 입장 영상(walk_in.mp4)은 기본 입장 동선에서 제외 — 미리 받지 않는다 (파일은 호환용으로 남겨 둠) */
+  function preloadWalkIn() { /* no-op */ }
   preloadWalkIn();
   function enterAndOpenDoor() {
     if (opening) return; opening = true;
@@ -10300,7 +10781,8 @@ function init() {
   initBanner();
   initKeyboardCompact();
   initSeatBarGuard();
-  try { ensureCardBg(); } catch (e) {}
+  try { ensureCardBg('pink'); } catch (e) {}
+  try { initCardColorUI(); } catch (e) {}
   try { window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); window.__DD_BIP__ = e; }); } catch (e) {}
   try { applySrcPlaceholder(); } catch (e) {}
   try { syncMobileTopSpacing(); } catch (e) {}
@@ -10663,7 +11145,45 @@ window.PilssaDebug = {
   setAutoWeather: function () { setAutoWeather({ silent: true }); return { weather: state.weather, manual: state.weatherManual }; },
   setWeatherManual: function (wx) { setWeather(wx, { silent: true, manual: true }); return { weather: state.weather, manual: state.weatherManual }; },
   startTimer: function (min) { startTimer(min); },
-  finishTimerNow: function () { if (state.timer.running) { state.timer.endAt = Date.now() - 1; tickSecond(); } return !!($('wrapCard') && !$('wrapCard').hidden); }
+  finishTimerNow: function () { if (state.timer.running) { state.timer.endAt = Date.now() - 1; tickSecond(); } return !!($('wrapCard') && !$('wrapCard').hidden); },
+  /* v6.6 : 입장 전환 · 스마트 스킵 · 쉐어 테이블 세로 구도 · 카드덱 · 파스텔 카드 점검용 */
+  resetIntroSeen: function () { try { localStorage.removeItem(INTRO_SEEN_KEY); } catch (e) {} return introSeenBefore(); },
+  playIntroReplay: function () { playIntroReplay(); return true; },
+  v66: function () {
+    const f = $('artFrame');
+    const seats = {};
+    document.querySelectorAll('.seat-btn').forEach(function (b) {
+      const r = b.getBoundingClientRect();
+      seats[b.getAttribute('data-seat')] = { l: b.style.left, t: b.style.top, mine: b.classList.contains('mine'), x: Math.round(r.left + r.width / 2), y: Math.round(r.top + r.height / 2) };
+    });
+    const cl = document.querySelector('.share-vert-curtain.cl'), cr = document.querySelector('.share-vert-curtain.cr');
+    const vl = $('shareVertLayer');
+    const toastEl = $('toast');
+    return {
+      version: APP_VERSION, introSeen: introSeenBefore(), introKeyStored: (function () { try { return localStorage.getItem(INTRO_SEEN_KEY); } catch (e) { return null; } })(),
+      replayVisible: !!($('introReplay') && !$('introReplay').hidden), replayPlaying: !!($('introReplay') && $('introReplay').classList.contains('playing')),
+      walkInHidden: !!($('walkIn') ? $('walkIn').hidden : true), gatePresent: !!$('ddGate'),
+      bodyClass: document.body.className,
+      sharePortrait: document.body.classList.contains('share-portrait'), space: state.space, shareSeat: state.shareSeat,
+      frame: f ? { w: Math.round(f.getBoundingClientRect().width), h: Math.round(f.getBoundingClientRect().height), left: f.style.left, top: f.style.top, transform: f.style.transform || '' } : null,
+      vertLayer: vl ? { l: vl.style.left, t: vl.style.top, w: vl.style.width, h: vl.style.height, display: getComputedStyle(vl).display } : null,
+      seats: seats,
+      curtainL: cl ? getComputedStyle(cl).animationName + '/' + getComputedStyle(cl).animationDuration : null,
+      curtainR: cr ? getComputedStyle(cr).animationName + '/' + getComputedStyle(cr).animationDuration : null,
+      curtainLTransform: cl ? getComputedStyle(cl).transform : null,
+      curtainRTransform: cr ? getComputedStyle(cr).transform : null,
+      steamStyle: (function () { const sb = $('steamBox'); return sb ? { left: sb.style.left, top: sb.style.top } : null; })(),
+      cardColor: state.cardColor, cardWrite: state.cardWrite ? state.cardWrite.from : null,
+      previewEntryColor: (state.previewEntry && state.previewEntry.color) || null,
+      handColorRow: Array.from(document.querySelectorAll('#handColorRow .card-swatch')).map(function (b) { return (b.getAttribute('data-color') || 'cycle') + ':' + b.getAttribute('aria-pressed'); }),
+      previewColorRow: Array.from(document.querySelectorAll('#previewColorRow .card-swatch')).map(function (b) { return (b.getAttribute('data-color') || 'cycle') + ':' + b.getAttribute('aria-pressed'); }),
+      deck: { stageClass: ($('deckStage') || {}).className || '', idx: deckIdx, n: state.archive.length, slotTransforms: Array.from(document.querySelectorAll('.deck-slot')).map(function (el) { return { k: el.getAttribute('data-k'), op: el.style.opacity, tr: el.style.transform }; }) },
+      otherSeats: Array.from(document.querySelectorAll('#seatOther .seat-other')).map(function (el) { return { seat: el.getAttribute('data-seat'), nick: el.getAttribute('data-nick'), status: el.getAttribute('data-status'), text: el.innerText.replace(/\s+/g, ' ').trim(), steam: !!el.querySelector('.seat-other-steam') }; }),
+      fontFaces: Array.from((document.fonts && document.fonts.forEach) ? (function () { const a = []; document.fonts.forEach(function (ff) { a.push(ff); }); return a; })() : []).filter(function (ff) { return /Hahmlet|Gowun Batang|Playfair Display/.test(ff.family); }).map(function (ff) { return ff.family + ' ' + ff.weight + ' ' + ff.status; }),
+      toastText: toastEl ? toastEl.textContent : '',
+      footText: ($('siteFoot') || {}).innerText || ''
+    };
+  }
 };
 
 init();

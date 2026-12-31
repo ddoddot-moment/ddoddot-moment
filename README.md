@@ -1,8 +1,8 @@
-# 또똣모먼트 (DDODDOT MOMENT) v6.3
+# 또똣모먼트 (DDODDOT MOMENT) v6.6
 
 또똣 = 제주어로 ‘따뜻함’ · 따로 또 같이, 온라인 필사관
 
-고요한 제주 창가의 온라인 필사관 v6.3 — 실사 사진풍 파노라마 창가 원화로 단장한 `index.html` + `assets/` 구성으로, GitHub Pages에서 바로 열립니다.
+고요한 제주 창가의 온라인 필사관 v6.6 — 실사 사진풍 파노라마 창가 원화로 단장한 `index.html` + `assets/` 구성으로, GitHub Pages에서 바로 열립니다.
 개인 테스트용 · 검색엔진 노출 방지 설정됨 (`noindex, nofollow` 메타 태그 + `robots.txt` Disallow).
 
 ## 구성
@@ -22,6 +22,19 @@
 - `assets/outdoor_willow.jpg` + `assets/outdoor_willow.mp4`, `assets/outdoor_canola.jpg` + `assets/outdoor_canola.mp4` — 야외 필사 자리 2곳 (**v5.6: 버들가지·유채꽃과 풀잎이 바람에 살랑이는 4.417초 무음 루프 영상** · `오름 정상`은 v5.1에서 제거, `숲속 전망(window_F)`은 v5.2에서 제거)
 - `assets/pilssa-piano-jeju.mp3` — 배경음악 1 `따뜻한 펠트 피아노` (HTML5 `<audio loop>`, 무한 반복 · 기본값)
 - `assets/pilssa-meditation-pure.mp3` — 배경음악 2 `순수 치유 명상` (2분 54초 · 새소리/자연음 없는 순수 치유 명상 · `<audio loop preload="none">`)
+
+## v6.6 변경 사항 (입장 전환·또각또각 발소리 복구 · Smart Skip · 쉐어 테이블 세로 실사 구도 · 카드덱 파스텔 6색·실시간 스와이프 · 손글씨 카드 · 대문 웹폰트 자체 호스팅)
+
+- **입장 전환 (새 영상 X) + 또각또각 발소리 복구**: 기본 입장 동선에서 `walk_in.mp4`(16:9)를 빼고, 대문 이미지 자체의 Ken Burns 줌인 + 크로스페이드(첫 방문 1.45s)로 서재 창가에 안착한다. `문을 살짝 눌러 보세요` 클릭 직후(사용자 제스처 언락) `sound.enterDoor()`(`doorSound` + `footsteps(5)`)가 정상 재생된다(음소거 시 무음). `walk_in.mp4` 파일은 호환용으로 남겨 두되 미리 받지 않는다.
+- **재방문 자동 단축(Smart Skip) + `인트로 다시 보기`**: `localStorage` 키 `ddoddot_intro_seen_v66` 로 첫 방문(풀 연출 + 환영 인사)과 재방문(0.52s 빠른 줌 + 3걸음 + 시간대별 짧은 한 줄)을 구분한다. footer 오른쪽에 조용한 `인트로 다시 보기` 링크 — 대문 이미지 오버레이(`#introReplay`)로 같은 줌인+발소리 전환을 다시 재생한다.
+- **쉐어 테이블 모바일 세로 실사 구도**: 승인 시안(`share_presence_sample_v66.png`)을 `assets/window_share_vert.jpg`(895×1120)와 상하 확장 구도 `assets/window_share_vert_tall.jpg`(895×1820, 위로 천장 700px 확장)로 최적화해 넣었다. 화면비 0.71 미만(세로가 긴 휴대폰)은 tall, 그보다 넓은 세로 화면은 표준 시안을 풀블리드(cover)로 채워 화면 하단이 블러로 비거나 잘리지 않고 원목 마루가 바닥까지 이어진다. `isNarrowSharePortrait()` 구도·좌석 1~6 좌표를 세로 구도에 맞게 보정했다.
+- **커튼 분리 레이어(닫힘 정적 / 열림 살랑임)**: 세로 구도의 커튼을 `assets/window_share_vert_curtain_l.png`·`_r.png` 레이어로 분리했다(원본에서 커튼을 뺀 바탕은 자연스럽게 인페인트). 창문을 닫으면 커튼이 정적으로 가라앉고, 열면 `shareCurtainL`/`shareCurtainR` CSS 애니메이션으로 왼쪽·오른쪽 커튼이 서로 다른 주기(6.2s / 5.4s)로 부드럽게 살랑인다(세로 구도에서는 16:9 영상 대신 이 레이어가 재생, 가로/PC는 기존 `window_share(_open).mp4` 유지).
+- **자리별 온기·동석감 + 착석 줌인**: 빈 자리는 조용한 번호 마커, 내 자리는 따뜻한 원형 온기 헤일로 + 미세한 착석 줌인·패닝(scale 1.36, 자리 해제 시 전체 뷰 복귀), 타인 자리는 은은한 광원 + 찻잔 김 호흡(`.seat-other-steam`) + 조용한 별칭·상태(`필사 중` · `멍 때리는 중`, 세로 구도에서는 라벨을 위쪽에 조용히). 상태는 presence `status` 필드로 함께 보낸다(규칙 변경 불필요).
+- **카드덱 파스텔 6색**: `분홍(card_bg_1080.jpg)` · `버터크림` · `세이지` · `하늘` · `라벤더` · `피치` 코튼지(`assets/card_bg_*_1080.jpg`, 기존 질감 유지·색만 파스텔). 손글씨 모드의 `카드 색` 스와치와 미리보기 모달의 `종이 색` 스와치(+`다른 색` 순환)로 고른다. 저장 카드·백업 JSON은 `color` 선택 필드(없으면 기본 분홍)라 100% 호환.
+- **손끝 실시간 스와이프 + 크로스페이드**: `bindDeckSwipe()`가 `pointermove` 동안 카드 위치·미세 회전·투명도를 손끝에 맞춰 실시간으로 따라오고, 손을 떼면 임계값 이상이면 그 방향으로 빠지며 다음 카드가 겹친 두 장(`.deck-img a/b on`)으로 부드럽게 크로스페이드된다. 딱딱하게 튀던 `@keyframes deckInNext/Prev`는 삭제.
+- **`마음 한 줄` · `위로 한 줄` → `손글씨로 카드 쓰기`**: 두 곳에 버튼을 추가해 따라 쓰기의 손글씨 캔버스(3단계 펜 · 애플펜슬 필압 · 팜 리젝션 700ms · 끝점 테이퍼 · 한지 질감)를 그대로 재사용한다. 완성하면 고른 파스텔 코튼지 `1080×1080` 카드로 저장되고 `내 마음 서랍`(갤러리·카드덱)에 보관된다.
+- **대문 웹폰트 자체 호스팅**: `Playfair Display`(Italic 600, Latin) · `Hahmlet`(300) · `Gowun Batang`(400·700)을 `assets/fonts/*.woff2`(총 ~64KB)로 넣고 `@font-face`로 자체 호스팅한다. Google Fonts CDN을 차단해도 대문 글꼴이 그대로 로드된다(본문·카드용 Noto 폰트만 Google Fonts 사용).
+- **캐시·버전**: footer `© 2026 무늬셜 · v6.6 · 풍경·음악 AI 활용` · `APP_VERSION='v6.6'` · `manifest.json` 아이콘 `?v=66` · `sw.js` 캐시 `ddoddot-moment-v66`(폰트·세로 쉐어 테이블 에셋 프리캐시 + 캐시 우선).
 
 ## v6.3 변경 사항 (필사 화면 간결화 · 조명 순서·이전 · 내 마음 서랍 정리 · 상단 인원 한 줄 · 위치 표시 · PWA 점검)
 

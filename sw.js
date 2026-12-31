@@ -1,20 +1,28 @@
-/* 또똣모먼트(DDODDOT MOMENT) v6.5.1 — 최소 Service Worker
+/* 또똣모먼트(DDODDOT MOMENT) v6.6 — 최소 Service Worker
  * · 홈 화면에 추가(PWA standalone) 가능하게 하는 최소 구성
  * · HTML 내비게이션만 네트워크 우선 + 오프라인 폴백 (영상·음악·이미지는 브라우저 기본 처리)
- * · v6.5.1: 캐시 키 ddoddot-moment-v651 — 구버전 CSS·HTML 캐시 잔존 방지
- * · v6.5.1: 앱 아이콘 세트(any 192/512 · maskable 192/512 · apple-touch 180 · favicon 32/16) 프리캐시 */
-const CACHE = 'ddoddot-moment-v651';
+ * · v6.6: 캐시 키 ddoddot-moment-v66 — 구버전 CSS·HTML 캐시 잔존 방지
+ * · v6.6: 앱 아이콘 세트 · 대문 자체 호스팅 폰트(assets/fonts/*.woff2 4종) · 쉐어 테이블 세로 실사 구도(assets/window_share_vert*.{jpg,png}) 프리캐시 */
+const CACHE = 'ddoddot-moment-v66';
 const APP_SCOPE = './';
 const PRECACHE = [
   APP_SCOPE,
-  'manifest.json?v=651',
-  'icon-192.png?v=651',
-  'icon-512.png?v=651',
-  'icon-maskable-192.png?v=651',
-  'icon-maskable-512.png?v=651',
-  'apple-touch-icon-180.png?v=651',
-  'favicon-32.png?v=651',
-  'favicon-16.png?v=651'
+  'manifest.json?v=66',
+  'icon-192.png?v=66',
+  'icon-512.png?v=66',
+  'icon-maskable-192.png?v=66',
+  'icon-maskable-512.png?v=66',
+  'apple-touch-icon-180.png?v=66',
+  'favicon-32.png?v=66',
+  'favicon-16.png?v=66',
+  'assets/window_share_vert.jpg',
+  'assets/window_share_vert_tall.jpg',
+  'assets/window_share_vert_curtain_l.png',
+  'assets/window_share_vert_curtain_r.png',
+  'assets/fonts/hahmlet-300.woff2',
+  'assets/fonts/gowun-batang-400.woff2',
+  'assets/fonts/gowun-batang-700.woff2',
+  'assets/fonts/playfair-display-italic-600.woff2'
 ];
 self.addEventListener('install', function (e) {
   self.skipWaiting();
@@ -32,6 +40,15 @@ self.addEventListener('activate', function (e) {
 self.addEventListener('fetch', function (e) {
   const req = e.request;
   if (req.method !== 'GET') return;
-  if (req.mode !== 'navigate') return;
+  if (req.mode !== 'navigate') {
+    /* v6.6 : 자체 호스팅 폰트·쉐어 테이블 세로 에셋은 캐시 우선(실패 시 네트워크) — 외부 CDN 차단·오프라인에도 글꼴·구도 유지 */
+    try {
+      const u = new URL(req.url);
+      if (u.origin === self.location.origin && (/\/assets\/fonts\//.test(u.pathname) || /window_share_vert/.test(u.pathname))) {
+        e.respondWith(caches.match(req).then(function (hit) { return hit || fetch(req); }));
+      }
+    } catch (err) {}
+    return;
+  }
   e.respondWith(fetch(req).catch(function () { return caches.match(APP_SCOPE); }));
 });
