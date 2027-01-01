@@ -13,8 +13,9 @@
 
 <!--
   ============================================================
-  또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.5
+  또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.6
   "설정은 숨기고, 오직 머뭄만!"
+  · v6.6.6: 공간 설정 드로어 전면 개편 — 헤더 `⋯` 삭제 + 고딕체(Noto Sans KR) `공간 설정` + 컴팩트 `넓게 보기` 토글 헤더 이동(하단 #ddWideSec 삭제 · localStorage ddoddot_wide_view_v664 유지) · 드로어 폭 min(304px, 100vw-20px) 통일 · 아코디언 7→5개(`공간`·`날씨/시간대`·`조명`·`소리 조절`·`머물 시간` — `분위기`·`주기적 싱잉볼` 삭제 후 통합) · `공간` = 장소 네모 아이콘 박스 3열(실내 5: 감귤밭·북쪽 바다·앞담·밭담·청보리 / 야외 2: 버드나무·유채꽃밭 / 쉐어 테이블 1) + `창문 닫기` 토글(기본 창문 열림 · OFF=열림/ON=닫힘 · 첫 방문자 windowOpen:true) + `집중 블러` 한 줄 · `소리 조절` = 3×2 네모 아이콘 박스(배경음악·바람·빗소리·새소리·필사소리·싱잉볼) · 박스 본체 터치=ON/OFF(활성 #9e7856 테두리 + #f6ecdc 배경 + 우상단 점) · 상태 알약(58%·10분·꺼짐) 터치=아래 세부 패널 1개만 펼침(배경음악=볼륨+곡 선택 / 바람·빗소리·새소리·필사소리=볼륨 / 싱잉볼=끔·5분·10분·15분+미리 듣기) · 드로어 내부 시스템 이모지 0개(전부 2px #5d4d3e + #ccae88 28% 인라인 SVG) · 드로어 열림 기본 `공간` 확장
   · v6.6.5: 입장 영상(walk_in.mp4 7초 POV) 복구 — 첫 방문·재방문·`인트로 다시 보기` 모두 처음부터 끝까지 재생(또각또각 5걸음·건너뛰기/Esc·로딩 알약·실패 시에만 폴백) · 창가·야외 영상 10종 = 원본(v6.4)의 순방향 구간만 사용한 한 방향 루프(반전·핑퐁 없음 · 꼬리→머리 정방향 크로스페이드) · 청보리 닫힘 왼쪽 창 띠 잔차 보정 + 네이티브 1344×756 CRF16 · 쉐어 테이블 가로 = 새 v13 fountain 6석 구도(assets/window_share.jpg 교체) + 분리 커튼 레이어(닫힘 잔잔·열림 강한 살랑임 · 세로·가로 동일) + 정적 바다(바다 영상 미재생) + 자리별 찻잔 바로 위 온기 광원·김(내 자리·타인 자리 · 세로/가로 좌표) · 필사 완료 카드 하단 중복 `내 마음 서랍` 버튼 제거 · 밝은 바닥 위 footer 가독성 보정 · footer·APP_VERSION·ROOM_BASE_TITLE v6.6.5 · sw 캐시 ddoddot-moment-v665
   · v6.6.4: 공간 설정 드로어 — 시스템 이모지 7개 + 하단 3버튼 → 면 채움 2px 베이지 브라운 벡터 SVG(#5d4d3e · rgba(204,174,136,.28) · 조명·해 rgba(232,198,132,.34)) · 항목 이름·하단 버튼 대문 명조체(var(--serif)) / 현재 값·펼친 설명은 고딕체 유지 · `공간` 요약 선행 가운뎃점 제거 · `인트로 다시 보기` → 진짜 첫 대문(제목·환영 문구·지붕 마스크·`문 열고 들어가기`)부터 다시 보고 누르면 첫 방문과 같은 풀 줌인 + `또각또각` 발소리 5걸음 · 모바일 `넓게 보기` 토글(공간 설정 · 원본 구도 ↔ 넓게 보기 · 부드러운 좌우 패닝) · 창가·야외·쉐어 영상 10초 핑퐁 → 전반부 정방향 4.75s 순방향 루프(6프레임 짧은 디졸브 · 역재생·고스팅 제거) · 청보리 닫힘 = window_M 자연 청보리·나무 움직임을 유리문 창 안쪽 마스크에만 잔차 합성 · window_E/E_open 머리 크로스페이드 고스팅 제거 · 헤더 `DDODDOT MOMENT` 말줄임표 0(중간 폭 이하 깔끔한 `또똣모먼트 ▾`) · 소개 카드 맨 앞 `또똣모먼트 = 제주어 ‘또똣’(따뜻함) + ‘Moment’(순간)` · 첫 방문 팝업 마크 귤 이모지 → 로고 타일(assets/logo-badge.png) · footer v6.6.4 · sw 캐시 v664
   · v6.6.3: 헤더 로고 안 B(앱 아이콘 D를 안고 있는 귤 타일 `assets/logo-badge.png`을 좌측 3줄 높이 통합 로고로 · 배지 소개 줄 정리) · 내 마음 서랍 카드덱 → 삼성 브라우저 탭 목록식 세로 스택(겹겹이 쌓임 · 스크롤·드래그·관성·스냅 · 위치따라 scale·opacity·그림자 · 클릭 시 1080×1080 미리보기) · 하단 카피라이트 인트로처럼 연하게 · footer v6.6.3 · sw 캐시 v663
@@ -62,7 +63,7 @@
 <meta name="theme-color" content="#FAF6F0">
 <link rel="preload" as="image" href="assets/window_W.jpg">
 <link rel="preload" as="image" href="assets/entrance_door.jpg">
-<title>또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.5</title>
+<title>또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.6</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <!-- v6.6 : 대문 웹폰트 3종(Playfair Display · Hahmlet · Gowun Batang)은 assets/fonts/*.woff2 로 자체 호스팅 (외부 CDN 지연·차단에도 글꼴 유지). 본문·카드용 Noto 폰트만 Google Fonts 사용 -->
@@ -943,7 +944,7 @@ html.dd-gate-returning #ddGateForm { display: none; } /* v6.5 : 입장코드 입
 /* ---------- 3. ⋯ 설정 드로어 ---------- */
 .dd-drawer {
   position: fixed; z-index: 34; top: calc(66px + var(--safe-t)); right: 10px;
-  width: min(308px, calc(100vw - 20px)); max-height: calc(100dvh - 88px - var(--safe-t));
+  width: min(304px, calc(100vw - 20px)); max-height: calc(100dvh - 88px - var(--safe-t));
   overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin;
   background: rgba(249,245,239,.965); backdrop-filter: blur(16px) saturate(1.04); -webkit-backdrop-filter: blur(16px) saturate(1.04);
   border: 1px solid rgba(141,110,99,.28); border-radius: 22px;
@@ -956,7 +957,7 @@ html.dd-gate-returning #ddGateForm { display: none; } /* v6.5 : 입장코드 입
   border-bottom: 1px solid rgba(141,110,99,.22); border-top-left-radius: 21px; border-top-right-radius: 21px;
   font-family: var(--serif); font-size: 16.5px; font-weight: 700; color: #3A2E2B;
 }
-.dd-drawer-close { border: 0; width: 32px; height: 32px; border-radius: 50%; background: rgba(141,110,99,.12); color: #5c4d43; font-size: 15px; cursor: pointer; }
+.dd-drawer-close { display: inline-flex; align-items: center; justify-content: center; border: 0; width: 32px; height: 32px; border-radius: 50%; background: rgba(141,110,99,.12); color: #5c4d43; font-size: 15px; cursor: pointer; flex: 0 0 auto; }
 .dd-drawer-body { padding: 2px 14px 6px; }
 /* v5.1 : 드로어 아코디언 — 접힌 요약만 보이고 누른 항목만 펼쳐짐 */
 .dd-acc { border-bottom: 1px dashed rgba(141,110,99,.22); }
@@ -1020,7 +1021,7 @@ html.dd-gate-returning #ddGateForm { display: none; } /* v6.5 : 입장코드 입
 .dd-link:hover { background: #fffdf8; }
 .dd-ver-badge { margin-left: auto; font-size: 10.5px; font-weight: 700; letter-spacing: .08em; color: #7c6b5e; background: rgba(244,239,234,.8); border: 1px solid rgba(141,110,99,.26); padding: 3px 9px; border-radius: 999px; }
 @media (max-width: 560px) {
-  .dd-drawer { left: auto; right: 10px; width: min(296px, calc(100vw - 20px)); top: calc(62px + var(--safe-t)); max-height: calc(100dvh - 74px - var(--safe-t)); }
+  .dd-drawer { left: auto; right: 10px; width: min(304px, calc(100vw - 20px)); top: calc(62px + var(--safe-t)); max-height: calc(100dvh - 74px - var(--safe-t)); }
 }
 
 /* ---------- 4. 화면 안착 (v5.4 : 2D CSS 가짜 커튼·sideWriter 사람 실루엣 완전 삭제) ---------- */
@@ -1901,7 +1902,7 @@ body.card-collapsed .card-reopen:active { transform: translate(-50%, 0); }
 @media (max-width: 640px) {
   .dd-drawer,
   body.drawer-open .dd-drawer {
-    left: auto; right: 10px; width: min(296px, calc(100vw - 20px));
+    left: auto; right: 10px; width: min(304px, calc(100vw - 20px));
     top: var(--dd-below-top, calc(98px + var(--safe-t)));
     max-height: var(--dd-drawer-maxh, calc(100dvh - 112px - var(--safe-t)));
   }
@@ -2797,6 +2798,83 @@ body.share-portrait .seat-other-cup, body.space-share .seat-other-cup { width: 7
 .seat-warm-glow { background: radial-gradient(circle, rgba(255,198,124,.56) 0%, rgba(255,172,92,.32) 36%, rgba(255,160,80,.12) 60%, rgba(255,160,80,0) 78%); }
 .seat-warm-glow.ring { background: radial-gradient(circle, rgba(255,252,244,0) 56%, rgba(255,244,220,.44) 71%, rgba(255,236,200,0) 86%); }
 
+
+
+/* ============================================================
+ * v6.6.6 — 공간 설정 드로어 전면 개편
+ *   · 헤더: `⋯` 삭제 · 고딕체 `공간 설정` · 컴팩트 `넓게 보기` 토글(헤더 오른쪽)
+ *   · 슬림 폭 304px 통일 · 5개 아코디언(공간 · 날씨/시간대 · 조명 · 소리 조절 · 머물 시간)
+ *   · 공간 = 장소 네모 아이콘 박스(실내 5 · 야외 2 · 쉐어 1) + `창문 닫기`(기본 열림) + `집중 블러`
+ *   · 소리 조절 = 3×2 네모 아이콘 박스 6개(싱잉볼 통합) + 상태 알약 → 아래 세부 패널 1개만 펼침
+ *   · 모든 아이콘 = 2px 브라운(#5d4d3e) + 베이지 면(#ccae88 28%) 인라인 SVG (시스템 이모지 0)
+ * ============================================================ */
+/* 1) 헤더 */
+.dd-drawer-head { gap: 6px; padding: 11px 12px 10px 14px; font-family: var(--sans); }
+.dd-drawer-title { font: 700 16px/1.2 var(--sans); letter-spacing: -.03em; color: #3A2E2B; white-space: nowrap; }
+.dd-head-tools { display: flex; align-items: center; gap: 6px; margin-left: auto; flex: 0 0 auto; }
+.dd-drawer-close .dd-svg { width: 14px; height: 14px; }
+.dd-drawer .dd-wide-sw { padding: 3px 7px 3px 8px; gap: 5px; font-size: 10px; flex: 0 0 auto; border-radius: 999px; }
+.dd-drawer .dd-wide-sw .dd-wide-txt { font: 700 11px/1 var(--sans); letter-spacing: -.03em; color: #5d4d3e; white-space: nowrap; }
+.dd-drawer .dd-wide-sw i { width: 28px; height: 16px; }
+.dd-drawer .dd-wide-sw i::after { width: 12px; height: 12px; top: 2px; left: 2px; }
+.dd-drawer .dd-wide-sw[aria-checked="true"] i::after { transform: translateX(12px); }
+/* 2) 고딕 통일 — 아코디언 항목 이름·하단 3버튼의 명조체(var(--serif)) 제거 */
+.dd-acc > summary { gap: 7px; padding: 11px 2px; font-family: var(--sans); font-size: 14.5px; font-weight: 700; letter-spacing: -.025em; line-height: 1.25; color: #46362d; }
+.dd-acc > summary .dd-svg { width: 20px; height: 20px; }
+.dd-acc-sum { font-family: var(--sans); letter-spacing: -.01em; }
+.dd-quick .dd-link-ico { font-family: var(--sans); font-weight: 700; letter-spacing: -.025em; }
+/* 3) 공간 — 장소 네모 아이콘 박스 */
+.dd-space-stack { display: flex; flex-direction: column; gap: 7px; }
+.dd-space-stack .dd-sub-title { margin: 2px 0 0; font: 700 11.5px var(--sans); letter-spacing: -.02em; color: #6b5646; }
+.dd-place-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.dd-place { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; min-width: 0; min-height: 58px; padding: 7px 2px 6px; border-radius: 11px; border: 1.5px solid rgba(141,110,99,.20); background: rgba(255,253,249,.58); color: #46362d; font: 600 11.5px/1.15 var(--sans); letter-spacing: -.03em; text-align: center; cursor: pointer; -webkit-tap-highlight-color: transparent; transition: background .18s, border-color .18s, box-shadow .18s; }
+.dd-place input { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; pointer-events: none; }
+.dd-place .dd-svg { width: 21px; height: 21px; }
+.dd-place-name { display: block; max-width: 100%; white-space: nowrap; }
+.dd-place:has(input:checked), .dd-place.on, .dd-place[aria-pressed="true"] { background: #f6ecdc; border-color: #9e7856; box-shadow: 0 2px 8px rgba(120,84,48,.16); font-weight: 700; color: #3A2E2B; }
+.dd-place:has(input:focus-visible), .dd-place:focus-visible { outline: 2px solid rgba(158,120,86,.55); outline-offset: 1px; }
+.dd-place-btn { width: 100%; appearance: none; -webkit-appearance: none; }
+.dd-seat-grid[hidden], .dd-seat-note[hidden] { display: none !important; }
+.dd-space-stack .dd-seat-grid { margin-top: 1px; }
+/* 창문 닫기 · 집중 블러 토글 (공간 하단) */
+.dd-pref-rows { margin-top: 10px; padding-top: 3px; border-top: 1px dashed rgba(141,110,99,.22); }
+.dd-pref-rows .dd-switch-row { min-height: 38px; font-size: 13px; }
+.dd-switch-label { display: inline-flex; align-items: center; gap: 7px; }
+.dd-switch-label .dd-svg { width: 18px; height: 18px; }
+/* 4) 소리 조절 — 3×2 네모 아이콘 박스 */
+.dd-snd-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.dd-snd-box { position: relative; display: flex; flex-direction: column; align-items: stretch; min-width: 0; border-radius: 12px; border: 1.5px solid rgba(141,110,99,.22); background: rgba(255,253,249,.62); transition: background .18s, border-color .18s, box-shadow .18s; }
+.dd-snd-box.on { border-color: #9e7856; background: #f6ecdc; box-shadow: 0 3px 10px rgba(120,84,48,.16); }
+.dd-snd-dot { position: absolute; top: 6px; right: 6px; width: 7px; height: 7px; border-radius: 50%; background: #9e7856; opacity: 0; transition: opacity .18s; }
+.dd-snd-box.on .dd-snd-dot { opacity: 1; }
+.dd-snd-main { flex: 1 1 auto; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 46px; padding: 7px 2px 2px; border: 0; background: transparent; color: #46362d; font: 600 11.5px/1.15 var(--sans); letter-spacing: -.03em; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.dd-snd-main .dd-svg { width: 22px; height: 22px; }
+.dd-snd-box.on .dd-snd-main { font-weight: 700; color: #3A2E2B; }
+.dd-snd-pill { display: block; margin: 0 auto 6px; min-width: 54px; max-width: calc(100% - 12px); padding: 3px 8px; border-radius: 999px; border: 1px solid rgba(141,110,99,.22); background: rgba(255,253,249,.86); color: #8a7768; font: 600 10.5px/1.25 var(--sans); letter-spacing: -.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.dd-snd-box.on .dd-snd-pill { background: #fffdf8; color: #5d4d3e; border-color: rgba(158,120,86,.48); }
+.dd-snd-pill[aria-expanded="true"] { border-color: #9e7856; box-shadow: 0 0 0 2px rgba(158,120,86,.16); }
+.dd-snd-main:focus-visible, .dd-snd-pill:focus-visible { outline: 2px solid rgba(158,120,86,.55); outline-offset: 1px; }
+.dd-snd-detail { margin-top: 8px; padding: 9px 10px 10px; border-radius: 12px; border: 1.5px solid rgba(158,120,86,.42); background: rgba(255,253,249,.80); }
+.dd-snd-detail[hidden] { display: none !important; }
+.dd-snd-detail-title { margin: 0 0 6px; display: flex; align-items: center; gap: 6px; font: 700 11.5px var(--sans); letter-spacing: -.02em; color: #6b4832; }
+.dd-snd-detail-title .dd-svg { width: 15px; height: 15px; }
+.dd-snd-detail-row { display: flex; align-items: center; gap: 8px; }
+.dd-snd-detail-row input[type=range] { flex: 1 1 auto; min-width: 0; width: auto; accent-color: #9e7856; height: 22px; margin: 0; }
+.dd-snd-detail .dd-vol-val { width: 34px; text-align: right; font-size: 11.5px; color: #7c6a5a; font-variant-numeric: tabular-nums; }
+.dd-snd-detail .dd-bgm-title { margin: 8px 0 5px; }
+.dd-snd-detail .dd-bgm-opts { gap: 5px; }
+.dd-snd-detail .dd-radio { min-height: 34px; padding: 4px 8px; font-size: 12px; gap: 6px; }
+.dd-snd-detail .dd-radio input { width: 15px; height: 15px; }
+.dd-snd-detail .dd-bar-grid, .dd-snd-detail .dd-radio-grid { gap: 5px 6px; }
+.dd-snd-detail .dd-bowl-preview { margin-top: 9px; }
+/* 5) 인라인 SVG 보조 (작은 아이콘 · 아이콘 붙은 버튼/문구) */
+.dd-svg.dd-svg-sm { width: 15px; height: 15px; }
+.dd-mini-ico { display: inline-flex; align-items: center; gap: 5px; }
+.dd-note-ico { display: flex; align-items: flex-start; gap: 6px; }
+.dd-note-ico > .dd-svg { margin-top: 1px; }
+.dd-note-ico > span { min-width: 0; }
+.dd-timer-line { display: inline-flex; align-items: center; gap: 5px; min-width: 0; }
+
 </style>
 </head>
 <body class="wx-morning space-study wdir-W">
@@ -2895,35 +2973,35 @@ body.share-portrait .seat-other-cup, body.space-share .seat-other-cup { width: 7
         <!-- v5.3 : 5개 창가 테마 모두 5초 살랑임 루프 영상 — 창문 열림/닫힘과 무관하게 늘 재생 (지연 로딩: 지금 보는 테마 1개만 src 부착) -->
         <div class="art-slide active" data-scene="wW">
           <img src="assets/window_W.jpg" alt="" decoding="async" fetchpriority="high" draggable="false">
-          <video id="videoW" class="art-video" muted loop playsinline preload="none" poster="assets/window_W.jpg" data-src="assets/window_W.mp4?v=665" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoW" class="art-video" muted loop playsinline preload="none" poster="assets/window_W.jpg" data-src="assets/window_W.mp4?v=666" aria-hidden="true" tabindex="-1"></video>
           <!-- v5.5 : 창문 열림 전용 — 실사 커튼 살랑임 5초 루프 (닫힘 = 커튼 정지 / 열림 = 커튼 살랑임) -->
-          <video id="videoWOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_W.jpg" data-src="assets/window_W_open.mp4?v=665" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoWOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_W.jpg" data-src="assets/window_W_open.mp4?v=666" aria-hidden="true" tabindex="-1"></video>
         </div>
         <div class="art-slide" data-scene="wN">
           <img src="assets/window_N.jpg" alt="" decoding="async" draggable="false">
-          <video id="videoN" class="art-video" muted loop playsinline preload="none" poster="assets/window_N.jpg" data-src="assets/window_N.mp4?v=665" aria-hidden="true" tabindex="-1"></video>
-          <video id="videoNOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_N.jpg" data-src="assets/window_N_open.mp4?v=665" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoN" class="art-video" muted loop playsinline preload="none" poster="assets/window_N.jpg" data-src="assets/window_N.mp4?v=666" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoNOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_N.jpg" data-src="assets/window_N_open.mp4?v=666" aria-hidden="true" tabindex="-1"></video>
         </div>
         <div class="art-slide" data-scene="wE">
           <img src="assets/window_E.jpg" alt="" decoding="async" draggable="false">
-          <video id="videoE" class="art-video" muted loop playsinline preload="none" poster="assets/window_E.jpg" data-src="assets/window_E.mp4?v=665" aria-hidden="true" tabindex="-1"></video>
-          <video id="videoEOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_E.jpg" data-src="assets/window_E_open.mp4?v=665" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoE" class="art-video" muted loop playsinline preload="none" poster="assets/window_E.jpg" data-src="assets/window_E.mp4?v=666" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoEOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_E.jpg" data-src="assets/window_E_open.mp4?v=666" aria-hidden="true" tabindex="-1"></video>
         </div>
         <div class="art-slide" data-scene="wS">
           <!-- v5.7.1 : 에셋 URL에 `?v=58` 캐시 버스터 — 옛 v4/v5 캐시 이미지·영상이 남지 않게 -->
           <img src="assets/window_S.jpg?v=58" alt="" decoding="async" draggable="false">
-          <video id="videoS" class="art-video" muted loop playsinline preload="none" poster="assets/window_S.jpg?v=58" data-src="assets/window_S.mp4?v=665" aria-hidden="true" tabindex="-1"></video>
-          <video id="videoSOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_S.jpg?v=58" data-src="assets/window_S_open.mp4?v=665" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoS" class="art-video" muted loop playsinline preload="none" poster="assets/window_S.jpg?v=58" data-src="assets/window_S.mp4?v=666" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoSOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_S.jpg?v=58" data-src="assets/window_S_open.mp4?v=666" aria-hidden="true" tabindex="-1"></video>
         </div>
         <div class="art-slide" data-scene="wM">
           <!-- v5.8 : 닫힘 = window_M_closed.jpg + window_M_closed.mp4(바깥 풍경이 계속 살아 움직임) / 열림 = window_M.jpg + window_M.mp4 -->
           <img class="wm-img wm-closed" src="assets/window_M_closed.jpg?v=58" alt="" decoding="async" draggable="false">
-          <video id="videoMClosed" class="art-video wm-video-closed" muted loop playsinline preload="none" poster="assets/window_M_closed.jpg?v=64" data-src="assets/window_M_closed.mp4?v=665" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoMClosed" class="art-video wm-video-closed" muted loop playsinline preload="none" poster="assets/window_M_closed.jpg?v=64" data-src="assets/window_M_closed.mp4?v=666" aria-hidden="true" tabindex="-1"></video>
           <img class="wm-img wm-open" src="assets/window_M.jpg?v=58" alt="" decoding="async" draggable="false">
-          <video id="videoM" class="art-video wm-video-open" muted loop playsinline preload="none" poster="assets/window_M.jpg?v=64" data-src="assets/window_M.mp4?v=665" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoM" class="art-video wm-video-open" muted loop playsinline preload="none" poster="assets/window_M.jpg?v=64" data-src="assets/window_M.mp4?v=666" aria-hidden="true" tabindex="-1"></video>
         </div>
-        <div class="art-slide" data-scene="share"><img src="assets/window_share.jpg?v=665" alt="" decoding="async" draggable="false"><img class="share-wide-curtain cl" src="assets/window_share_wide_curtain_l.png?v=665" alt="" draggable="false" aria-hidden="true"><img class="share-wide-curtain cr" src="assets/window_share_wide_curtain_r.png?v=665" alt="" draggable="false" aria-hidden="true"><video id="videoShare" class="art-video" muted loop playsinline preload="none" poster="assets/window_share.jpg?v=665" aria-hidden="true" tabindex="-1"></video><video id="videoShareOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_share.jpg?v=665" aria-hidden="true" tabindex="-1"></video><div id="shareVertLayer" class="share-vert-layer" aria-hidden="true"><img class="share-vert-base" src="assets/window_share_vert.jpg" alt="" decoding="async" draggable="false"><img class="share-vert-curtain cl" src="assets/window_share_vert_curtain_l.png" alt="" draggable="false"><img class="share-vert-curtain cr" src="assets/window_share_vert_curtain_r.png" alt="" draggable="false"></div></div>
-        <div class="art-slide" data-scene="willow"><img src="assets/outdoor_willow.jpg" alt="" decoding="async" draggable="false"><video id="videoWillow" class="art-video" muted loop playsinline preload="none" poster="assets/outdoor_willow.jpg" data-src="assets/outdoor_willow.mp4?v=665" aria-hidden="true" tabindex="-1"></video></div>
+        <div class="art-slide" data-scene="share"><img src="assets/window_share.jpg?v=666" alt="" decoding="async" draggable="false"><img class="share-wide-curtain cl" src="assets/window_share_wide_curtain_l.png?v=666" alt="" draggable="false" aria-hidden="true"><img class="share-wide-curtain cr" src="assets/window_share_wide_curtain_r.png?v=666" alt="" draggable="false" aria-hidden="true"><video id="videoShare" class="art-video" muted loop playsinline preload="none" poster="assets/window_share.jpg?v=666" aria-hidden="true" tabindex="-1"></video><video id="videoShareOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_share.jpg?v=666" aria-hidden="true" tabindex="-1"></video><div id="shareVertLayer" class="share-vert-layer" aria-hidden="true"><img class="share-vert-base" src="assets/window_share_vert.jpg" alt="" decoding="async" draggable="false"><img class="share-vert-curtain cl" src="assets/window_share_vert_curtain_l.png" alt="" draggable="false"><img class="share-vert-curtain cr" src="assets/window_share_vert_curtain_r.png" alt="" draggable="false"></div></div>
+        <div class="art-slide" data-scene="willow"><img src="assets/outdoor_willow.jpg" alt="" decoding="async" draggable="false"><video id="videoWillow" class="art-video" muted loop playsinline preload="none" poster="assets/outdoor_willow.jpg" data-src="assets/outdoor_willow.mp4?v=666" aria-hidden="true" tabindex="-1"></video></div>
         <!-- v6.6.1 : 야외 유채꽃밭 — 둥근 원목 의자가 담긴 새 실사 구도(정지 이미지) + 은은한 바람·꽃가루(.canola-ambient). 옛 영상(의자 없음)은 재생하지 않는다 -->
         <div class="art-slide" data-scene="canola"><img src="assets/outdoor_canola.jpg?v=661" alt="" decoding="async" draggable="false"><div class="canola-ambient" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="petal"></i><i></i><i></i><i class="petal"></i><i></i><i></i><i class="petal"></i><i></i></div></div>
         <div id="seatLayer" class="seat-layer" hidden aria-label="쉐어 테이블 자리 선택">
@@ -2995,8 +3073,8 @@ body.share-portrait .seat-other-cup, body.space-share .seat-other-cup { width: 7
 
   <!-- v5.6 안내 배너 (새 버전 첫 접속 시에만 · 닫으면 기억) -->
   <div id="v4Banner" class="v4-banner" hidden role="status">
-    <span class="v4-banner-txt">또똣모먼트 v6.6.5 — 입장 영상 복구·한 방향 바다 루프·새 쉐어 테이블이 도착했어요!</span>
-    <button id="v4BannerClose" class="v4-banner-close" type="button" aria-label="v6.6.5 안내 닫기">✕</button>
+    <span class="v4-banner-txt">또똣모먼트 v6.6.6 — 공간 설정이 깔끔해졌어요! 장소·소리 네모 박스 · 창문 열림 기본</span>
+    <button id="v4BannerClose" class="v4-banner-close" type="button" aria-label="v6.6.6 안내 닫기">✕</button>
   </div>
 
   <!-- v5.2 : 첫 입장 직후 ⋯ 버튼 옆 작은 온보딩 말풍선 (누르거나 6.5초 뒤 사라짐) -->
@@ -3006,52 +3084,54 @@ body.share-portrait .seat-other-cup, body.space-share .seat-other-cup { width: 7
 
   <!-- ⋯ 하나로 모은 공간 설정 드로어 -->
   <aside id="ddDrawer" class="dd-drawer" hidden aria-label="공간 설정">
+    <!-- v6.6.6 : 헤더 — `⋯` 아이콘 삭제 · 고딕체 `공간 설정` · 오른쪽에 컴팩트 `넓게 보기` 토글 + 닫기 -->
     <div class="dd-drawer-head">
-      <strong><i class="dd-ico ico-dots" aria-hidden="true"></i> 공간 설정</strong>
-      <button id="drawerClose" class="dd-drawer-close" type="button" aria-label="설정 닫기">✕</button>
+      <strong class="dd-drawer-title">공간 설정</strong>
+      <div class="dd-head-tools">
+        <button class="switch dd-wide-sw" id="swWide" type="button" role="switch" aria-checked="false" aria-label="넓게 보기"><b class="dd-wide-txt">넓게 보기</b><i aria-hidden="true"></i><span>OFF</span></button>
+        <button id="drawerClose" class="dd-drawer-close" type="button" aria-label="설정 닫기"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.6 6.6l10.8 10.8"/><path d="M17.4 6.6L6.6 17.4"/></svg></button>
+      </div>
     </div>
     <div class="dd-drawer-body">
-      <!-- v5.4 : 공간 3단 선택 — 상위 `실내 (창가)` · `야외` · `쉐어 테이블`, 고른 상위에 맞는 하위 선택지만 표시 -->
-      <details class="dd-acc" id="accSpace">
-        <summary><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5.2 20.3V6.1A1.6 1.6 0 0 1 6.8 4.5h10.4a1.6 1.6 0 0 1 1.6 1.6v14.2"/><path d="M9.6 6.4l6.6-1.1v13.6l-6.6-1.1z" fill="#ccae88" fill-opacity=".28"/><circle cx="11" cy="12.3" r=".95" fill="#5d4d3e" stroke="none"/><path d="M3.4 20.3h17.2"/></svg>공간 <span class="dd-acc-sum" id="sumSpace">실내 (창가) · 감귤 밭</span></summary>
+      <!-- v6.6.6 : `공간` — 장소 네모 아이콘 박스(실내 5 · 야외 2 · 쉐어 1) + `창문 닫기`(기본 열림) · `집중 블러` 통합 -->
+      <details class="dd-acc" id="accSpace" open>
+        <summary><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5.2 20.3V6.1A1.6 1.6 0 0 1 6.8 4.5h10.4a1.6 1.6 0 0 1 1.6 1.6v14.2"/><path d="M9.6 6.4l6.6-1.1v13.6l-6.6-1.1z" fill="#ccae88" fill-opacity=".28"/><circle cx="11" cy="12.3" r=".95" fill="#5d4d3e" stroke="none"/><path d="M3.4 20.3h17.2"/></svg>공간 <span class="dd-acc-sum" id="sumSpace">실내 (창가) · 감귤밭</span></summary>
         <div class="dd-acc-body">
-          <!-- v5.6 : 상위 선택지 바로 밑에 그 하위 테마를 인라인 종속 배치 (선택 즉시 눈에 들어오게) -->
           <div class="dd-space-stack" role="group" aria-label="공간">
-            <label class="dd-radio dd-space-top"><input type="radio" name="dd-space-top" value="indoor" checked><span>🏠 실내 (창가)</span></label>
-            <div class="dd-sub dd-sub-inline" id="subIndoor">
-              <div class="dd-sub-title">🪟 창가 테마</div>
-              <div class="dd-radio-grid" role="radiogroup" aria-label="창가 테마">
-                <label class="dd-radio"><input type="radio" name="dd-wdir" value="W" checked><span>🍊 감귤 밭</span></label>
-                <label class="dd-radio"><input type="radio" name="dd-wdir" value="N"><span>🌿 버들나무</span></label>
-                <label class="dd-radio"><input type="radio" name="dd-wdir" value="S"><span>🪨 밭담</span></label>
-                <label class="dd-radio"><input type="radio" name="dd-wdir" value="M"><span>🏡 청보리</span></label>
-              </div>
+            <div class="dd-sub-title">실내 (창가)</div>
+            <div class="dd-place-grid" role="radiogroup" aria-label="실내 (창가) 테마">
+                <label class="dd-place"><input type="radio" name="dd-wdir" value="W" checked><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="13.8" r="5.4" fill="#ccae88" fill-opacity=".28"/><path d="M12 8.4V6"/><path d="M12.4 6.8c1.8-2 4.2-1.8 5.2-1.2-.8 2-3 2.6-5.2 1.2Z" fill="#ccae88" fill-opacity=".28"/></svg><span class="dd-place-name">감귤밭</span></label>
+                <label class="dd-place"><input type="radio" name="dd-wdir" value="N"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="17.4" cy="6.4" r="2.3" fill="#e8c684" fill-opacity=".34"/><path d="M3.4 10.8c1.5-1.4 3-1.4 4.6 0s3.1 1.4 4.6 0 3.1-1.4 4.6 0 2.1 1.2 2.8.6"/><path d="M3.4 15c1.5-1.4 3-1.4 4.6 0s3.1 1.4 4.6 0 3.1-1.4 4.6 0 2.1 1.2 2.8.6"/><path d="M3.4 19.2c1.5-1.4 3-1.4 4.6 0s3.1 1.4 4.6 0 3.1-1.4 4.6 0 2.1 1.2 2.8.6"/></svg><span class="dd-place-name">북쪽 바다</span></label>
+                <label class="dd-place"><input type="radio" name="dd-wdir" value="E"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 19.2h17.2"/><rect x="4.2" y="13.8" width="5.4" height="5.4" rx="2.2" fill="#ccae88" fill-opacity=".28"/><rect x="9.8" y="13.8" width="5.4" height="5.4" rx="2.2" fill="#ccae88" fill-opacity=".28"/><rect x="15.4" y="14.4" width="4.4" height="4.8" rx="2" fill="#ccae88" fill-opacity=".28"/><circle cx="12" cy="6.8" r="2.3" fill="#e8c684" fill-opacity=".34"/><path d="M12 9.2v4.6"/><path d="M12 11.4c-1.9 0-3.1-.8-3.7-2 1.7-.2 3 .6 3.7 2Z" fill="#ccae88" fill-opacity=".28"/></svg><span class="dd-place-name">앞담</span></label>
+                <label class="dd-place"><input type="radio" name="dd-wdir" value="S"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 19.6h17.2"/><rect x="4" y="13.4" width="5" height="6.2" rx="2.1" fill="#ccae88" fill-opacity=".28"/><rect x="9.5" y="13.4" width="5" height="6.2" rx="2.1" fill="#ccae88" fill-opacity=".28"/><rect x="15" y="13.4" width="5" height="6.2" rx="2.1" fill="#ccae88" fill-opacity=".28"/><rect x="6.8" y="9.2" width="4.6" height="4.2" rx="1.9" fill="#ccae88" fill-opacity=".28"/><rect x="12.2" y="9.2" width="4.6" height="4.2" rx="1.9" fill="#ccae88" fill-opacity=".28"/></svg><span class="dd-place-name">밭담</span></label>
+                <label class="dd-place"><input type="radio" name="dd-wdir" value="M"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20.6V7"/><path d="M12 10.4c-2-1.3-3-2.8-3.2-4.7 2.1.4 3.2 1.9 3.2 4.7Z" fill="#ccae88" fill-opacity=".28"/><path d="M12 10.4c2-1.3 3-2.8 3.2-4.7-2.1.4-3.2 1.9-3.2 4.7Z" fill="#ccae88" fill-opacity=".28"/><path d="M12 14.6c-2-1.3-3-2.8-3.2-4.7 2.1.4 3.2 1.9 3.2 4.7Z" fill="#ccae88" fill-opacity=".28"/><path d="M12 14.6c2-1.3 3-2.8 3.2-4.7-2.1.4-3.2 1.9-3.2 4.7Z" fill="#ccae88" fill-opacity=".28"/><path d="M12 18.8c-2-1.3-3-2.8-3.2-4.7 2.1.4 3.2 1.9 3.2 4.7Z" fill="#ccae88" fill-opacity=".28"/><path d="M12 18.8c2-1.3 3-2.8 3.2-4.7-2.1.4-3.2 1.9-3.2 4.7Z" fill="#ccae88" fill-opacity=".28"/></svg><span class="dd-place-name">청보리</span></label>
             </div>
-            <label class="dd-radio dd-space-top"><input type="radio" name="dd-space-top" value="outdoor"><span>🌳 야외</span></label>
-            <div class="dd-sub dd-sub-inline" id="subOutdoor" hidden>
-              <!-- v6.3 : 야외 아이콘 중복 해소 — 야외 🌳 / 야외 자리 소제목 아이콘 없음 / 버들나무 🌿 -->
-              <div class="dd-sub-title">야외 자리</div>
-              <div class="dd-radio-grid" role="radiogroup" aria-label="야외 자리">
-                <label class="dd-radio"><input type="radio" name="dd-outdoor" value="willow"><span>🌿 버들나무</span></label>
-                <label class="dd-radio"><input type="radio" name="dd-outdoor" value="canola"><span>🌼 유채꽃밭</span></label>
-              </div>
+            <div class="dd-sub-title">야외</div>
+            <div class="dd-place-grid" role="radiogroup" aria-label="야외 자리">
+                <label class="dd-place"><input type="radio" name="dd-outdoor" value="willow"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.4 9.2c2.2-3.1 5-4.6 7.6-4.6s5.4 1.5 7.6 4.6Z" fill="#ccae88" fill-opacity=".28"/><path d="M4.4 9.2c2.2-3.1 5-4.6 7.6-4.6s5.4 1.5 7.6 4.6"/><path d="M7.4 9.5c-.9 1.7-1.2 3.5-.8 5.5"/><path d="M12 9.8c-.9 1.9-1 4-.4 6"/><path d="M16.6 9.5c.9 1.7 1.2 3.5.8 5.5"/><path d="M12 15.8v4.8"/></svg><span class="dd-place-name">버드나무</span></label>
+                <label class="dd-place"><input type="radio" name="dd-outdoor" value="canola"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20.6v-7.2"/><circle cx="12" cy="11" r="1.8" fill="#e8c684" fill-opacity=".34"/><path d="M12 9.2c-2.3-1.5-2.4-3.5-.2-4.6 2.3 1.1 2.3 3.1.2 4.6Z" fill="#ccae88" fill-opacity=".28"/><path d="M12.4 10.8c1.4-2.4 3.4-2.7 4.9-.9-.8 2.4-2.8 2.9-4.9.9Z" fill="#ccae88" fill-opacity=".28"/><path d="M11.6 10.8c-1.4-2.4-3.4-2.7-4.9-.9.8 2.4 2.8 2.9 4.9.9Z" fill="#ccae88" fill-opacity=".28"/><path d="M12 14.6c-2.1 0-3.6-1-4.4-2.4 2-.2 3.6.7 4.4 2.4Z" fill="#ccae88" fill-opacity=".28"/></svg><span class="dd-place-name">유채꽃밭</span></label>
             </div>
-            <label class="dd-radio dd-space-top"><input type="radio" name="dd-space-top" value="share"><span>🪑 쉐어 테이블</span></label>
-            <div class="dd-sub dd-sub-inline" id="subShare" hidden>
-              <div class="dd-sub-title">🪑 긴 원목 테이블 · 6석 자리</div>
-              <div class="dd-seat-grid" role="group" aria-label="쉐어 테이블 자리 선택">
+            <div class="dd-sub-title">쉐어 테이블</div>
+            <div class="dd-place-grid" role="radiogroup" aria-label="쉐어 테이블">
+              <button class="dd-place dd-place-btn" id="placeShareBtn" type="button" data-space="share" aria-pressed="false"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.6 12.2h16.8"/><path d="M6.6 12.2v7.6"/><path d="M17.4 12.2v7.6"/><circle cx="9.2" cy="8.6" r="2" fill="#ccae88" fill-opacity=".28"/><circle cx="14.8" cy="8.6" r="2" fill="#ccae88" fill-opacity=".28"/></svg><span class="dd-place-name">쉐어 테이블</span></button>
+            </div>
+            <div class="dd-seat-grid" id="shareSeatGrid" role="group" aria-label="쉐어 테이블 자리 선택" hidden>
                 <button class="seat-chip dd-seat" type="button" data-seat="1" aria-label="1번 자리" aria-pressed="false">1</button>
                 <button class="seat-chip dd-seat" type="button" data-seat="2" aria-label="2번 자리" aria-pressed="false">2</button>
                 <button class="seat-chip dd-seat" type="button" data-seat="3" aria-label="3번 자리" aria-pressed="false">3</button>
                 <button class="seat-chip dd-seat" type="button" data-seat="4" aria-label="4번 자리" aria-pressed="false">4</button>
                 <button class="seat-chip dd-seat" type="button" data-seat="5" aria-label="5번 자리" aria-pressed="false">5</button>
                 <button class="seat-chip dd-seat" type="button" data-seat="6" aria-label="6번 자리" aria-pressed="false">6</button>
-              </div>
-              <p class="dd-sub-note">자리를 고르면 그 자리에 은은한 온기가 놓여요.</p>
             </div>
+            <p class="dd-sub-note dd-seat-note" id="shareSeatNote" hidden>자리를 고르면 그 자리에 은은한 온기가 놓여요.</p>
+          </div>
+          <div class="dd-pref-rows">
+            <div class="dd-switch-row"><span class="dd-switch-label"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4.6" y="4" width="14.8" height="16" rx="2.2" fill="#ccae88" fill-opacity=".28"/><path d="M12 4v16"/><path d="M4.6 12h14.8"/><circle cx="12" cy="12" r="1.5" fill="#5d4d3e" stroke="none"/></svg>창문 닫기</span><button class="switch" id="swWindowClose" type="button" role="switch" aria-checked="false" aria-label="창문 닫기"><i aria-hidden="true"></i><span>OFF</span></button></div>
+            <div class="dd-switch-row"><span class="dd-switch-label"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="3.8" fill="#ccae88" fill-opacity=".28"/><circle cx="12" cy="12" r="7.2" stroke-dasharray="1.6 2.6"/><path d="M12 2.6v.8"/><path d="M12 20.6v.8"/><path d="M2.6 12h.8"/><path d="M20.6 12h.8"/></svg>집중 블러</span><button class="switch" id="swFocus" type="button" role="switch" aria-checked="false" aria-label="집중 블러"><i aria-hidden="true"></i><span>OFF</span></button></div>
           </div>
         </div>
       </details>
+
       <details class="dd-acc" id="accWx">
         <summary><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="14.9" cy="8.5" r="3.1" fill="#e8c684" fill-opacity=".34"/><path d="M14.9 2.5v1.3"/><path d="M19.7 3.8l-.9.9"/><path d="M20.9 8.5h1.3"/><path d="M17.2 19.6H8.8a6.2 6.2 0 1 1 5.95-7.96h2.45a3.98 3.98 0 1 1 0 7.96Z" fill="#ccae88" fill-opacity=".28"/></svg>날씨/시간대 <span class="dd-acc-sum" id="sumWx">아침 햇살</span></summary>
         <div class="dd-acc-body">
@@ -3062,17 +3142,11 @@ body.share-portrait .seat-other-cup, body.space-share .seat-other-cup { width: 7
             <label class="dd-radio"><input type="radio" name="dd-wx" value="night"><span>반딧불</span></label>
           </div>
           <!-- v5.4 : 접속한 도시의 실제 시각·일출/일몰 기준 자동 시간대 (직접 고르면 수동이 우선) -->
-          <p class="dd-sub-note" id="wxAutoNote">🕒 자동 시간대 — 오늘의 일출·일몰을 계산 중이에요…</p>
-          <button class="dd-mini" id="wxAutoBtn" type="button">🕒 자동 시간대로 되돌리기</button>
+          <p class="dd-sub-note dd-note-ico" id="wxAutoNoteRow"><svg class="dd-svg dd-svg-sm" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8" fill="#ccae88" fill-opacity=".28"/><path d="M12 7.8V12l2.8 1.8"/></svg><span id="wxAutoNote">자동 시간대 — 오늘의 일출·일몰을 계산 중이에요…</span></p>
+          <button class="dd-mini dd-mini-ico" id="wxAutoBtn" type="button"><svg class="dd-svg dd-svg-sm" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8" fill="#ccae88" fill-opacity=".28"/><path d="M12 7.8V12l2.8 1.8"/></svg><span>자동 시간대로 되돌리기</span></button>
         </div>
       </details>
-      <details class="dd-acc" id="accMood">
-        <summary><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="4" width="16" height="16" rx="3.2" fill="#ccae88" fill-opacity=".28"/><path d="M12 4v16"/><path d="M4 12h16"/></svg>분위기 <span class="dd-acc-sum" id="sumMood">창문 닫힘</span></summary>
-        <div class="dd-acc-body">
-          <div class="dd-switch-row"><span>🪟 창문 열기</span><button class="switch" id="swWindow" type="button" role="switch" aria-checked="false" aria-label="창문 열기"><i aria-hidden="true"></i><span>OFF</span></button></div>
-          <div class="dd-switch-row"><span>🌫 집중 블러</span><button class="switch" id="swFocus" type="button" role="switch" aria-checked="false" aria-label="집중 블러"><i aria-hidden="true"></i><span>OFF</span></button></div>
-        </div>
-      </details>
+
       <details class="dd-acc" id="accLamp">
         <summary><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8.7 3.6h6.6l2.6 6.4H6.1l2.6-6.4Z" fill="#e8c684" fill-opacity=".34"/><path d="M12 10v9.6"/><path d="M8.4 20.4h7.2"/></svg>조명 <span class="dd-acc-sum" id="sumLamp">꺼짐</span></summary>
         <div class="dd-acc-body">
@@ -3086,51 +3160,84 @@ body.share-portrait .seat-other-cup, body.space-share .seat-other-cup { width: 7
           <p class="dd-sub-note">화면의 스탠드를 눌러도 켜지고 꺼져요.</p>
         </div>
       </details>
+
+      <!-- v6.6.6 : `소리 조절` — 3×2 네모 아이콘 박스 6개(배경음악 · 바람 · 빗소리 · 새소리 · 필사소리 · 싱잉볼 통합) · 박스 터치 = ON/OFF · 상태 알약 터치 = 아래 세부 패널 -->
       <details class="dd-acc" id="accSound">
-        <summary><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.4 14v-1.9a7.6 7.6 0 0 1 15.2 0V14"/><rect x="3.2" y="13.2" width="4.4" height="7.4" rx="2.2" fill="#ccae88" fill-opacity=".28"/><rect x="16.4" y="13.2" width="4.4" height="7.4" rx="2.2" fill="#ccae88" fill-opacity=".28"/></svg>소리 조절 <span class="dd-acc-sum" id="sumSound">피아노 · 바람 · 새소리</span></summary>
+        <summary><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.4 14v-1.9a7.6 7.6 0 0 1 15.2 0V14"/><rect x="3.2" y="13.2" width="4.4" height="7.4" rx="2.2" fill="#ccae88" fill-opacity=".28"/><rect x="16.4" y="13.2" width="4.4" height="7.4" rx="2.2" fill="#ccae88" fill-opacity=".28"/></svg>소리 조절 <span class="dd-acc-sum" id="sumSound">펠트 피아노 · 바람 · 새소리</span></summary>
         <div class="dd-acc-body">
-          <div class="dd-sound-row">
-            <div class="dd-sound-head"><span>🎵 배경음악</span><button class="switch" id="swPiano" type="button" role="switch" aria-checked="true" aria-label="배경음악 켜기"><i aria-hidden="true"></i><span>ON</span></button></div>
-            <input id="volPiano" type="range" min="0" max="100" step="1" value="65" aria-label="배경음악 볼륨"><span class="dd-vol-val" id="valPiano">65</span>
-            <div class="dd-bgm-title">배경음악</div>
+          <div class="dd-snd-grid" role="group" aria-label="소리 조절">
+            <div class="dd-snd-box on" id="sndBoxPiano" data-snd="piano">
+              <span class="dd-snd-dot" aria-hidden="true"></span>
+              <button class="dd-snd-main" type="button" id="sndMainPiano" aria-pressed="true" aria-label="배경음악 켜기 또는 끄기"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.6 17.8V6.4l7.8-1.6v11.4"/><ellipse cx="7.2" cy="17.9" rx="2.4" ry="1.8" fill="#ccae88" fill-opacity=".28"/><ellipse cx="15" cy="16.3" rx="2.4" ry="1.8" fill="#ccae88" fill-opacity=".28"/></svg><span class="dd-snd-name">배경음악</span></button>
+              <button class="dd-snd-pill" type="button" id="sndPillPiano" aria-expanded="false" aria-controls="sndDetailPiano">65%</button>
+            </div>
+            <div class="dd-snd-box on" id="sndBoxWind" data-snd="wind">
+              <span class="dd-snd-dot" aria-hidden="true"></span>
+              <button class="dd-snd-main" type="button" id="sndMainWind" aria-pressed="true" aria-label="바람 켜기 또는 끄기"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 9h8.8a2.5 2.5 0 1 0-2.5-2.5"/><path d="M3.4 13.2h12.8a2.7 2.7 0 1 1-2.7 2.7"/><path d="M3.4 17.4h6.8"/></svg><span class="dd-snd-name">바람</span></button>
+              <button class="dd-snd-pill" type="button" id="sndPillWind" aria-expanded="false" aria-controls="sndDetailWind">45%</button>
+            </div>
+            <div class="dd-snd-box" id="sndBoxRain" data-snd="rain">
+              <span class="dd-snd-dot" aria-hidden="true"></span>
+              <button class="dd-snd-main" type="button" id="sndMainRain" aria-pressed="false" aria-label="빗소리 켜기 또는 끄기"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.4 14.2h9.4a3.2 3.2 0 1 0-.7-6.3 4.8 4.8 0 0 0-9.2 1.3 2.6 2.6 0 0 0 .5 5Z" fill="#ccae88" fill-opacity=".28"/><path d="M8.6 17.2l-.7 2.2"/><path d="M12.4 17.2l-.7 2.2"/><path d="M16.2 17.2l-.7 2.2"/></svg><span class="dd-snd-name">빗소리</span></button>
+              <button class="dd-snd-pill" type="button" id="sndPillRain" aria-expanded="false" aria-controls="sndDetailRain">꺼짐</button>
+            </div>
+            <div class="dd-snd-box on" id="sndBoxBirds" data-snd="birds">
+              <span class="dd-snd-dot" aria-hidden="true"></span>
+              <button class="dd-snd-main" type="button" id="sndMainBirds" aria-pressed="true" aria-label="새소리 켜기 또는 끄기"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 7h.01"/><path d="M3.4 18h8.6a8 8 0 0 0 8-8V7a4 4 0 0 0-7.28-2.3L2 20"/><path d="m20 7 2 .5-2 .5"/><path d="M10 18v3"/><path d="M14 17.75V21"/><path d="M7 18a6 6 0 0 0 3.84-10.61"/><ellipse cx="10.2" cy="14.6" rx="2.7" ry="1.8" fill="#ccae88" fill-opacity=".28" stroke="none" transform="rotate(-38 10.2 14.6)"/></svg><span class="dd-snd-name">새소리</span></button>
+              <button class="dd-snd-pill" type="button" id="sndPillBirds" aria-expanded="false" aria-controls="sndDetailBirds">50%</button>
+            </div>
+            <div class="dd-snd-box" id="sndBoxPencil" data-snd="pencil">
+              <span class="dd-snd-dot" aria-hidden="true"></span>
+              <button class="dd-snd-main" type="button" id="sndMainPencil" aria-pressed="false" aria-label="필사소리 켜기 또는 끄기"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.6 19.4l1.1-4.3L15.6 5.2a1.5 1.5 0 0 1 2.2 0l1 1a1.5 1.5 0 0 1 0 2.2L8.9 18.3l-4.3 1.1Z" fill="#ccae88" fill-opacity=".28"/><path d="M14.4 6.4l3.2 3.2"/></svg><span class="dd-snd-name">필사소리</span></button>
+              <button class="dd-snd-pill" type="button" id="sndPillPencil" aria-expanded="false" aria-controls="sndDetailPencil">꺼짐</button>
+            </div>
+            <div class="dd-snd-box" id="sndBoxBowl" data-snd="bowl">
+              <span class="dd-snd-dot" aria-hidden="true"></span>
+              <button class="dd-snd-main" type="button" id="sndMainBowl" aria-pressed="false" aria-label="싱잉볼 주기 켜기 또는 끄기"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.2 12.6h15.6a7.8 7.8 0 0 1-15.6 0Z" fill="#ccae88" fill-opacity=".28"/><path d="M3 12.6h18"/><path d="M9.4 9c-.9-1 .7-1.9 0-3.1"/><path d="M14.4 8.9l1.9-3.2"/></svg><span class="dd-snd-name">싱잉볼</span></button>
+              <button class="dd-snd-pill" type="button" id="sndPillBowl" aria-expanded="false" aria-controls="sndDetailBowl">꺼짐</button>
+            </div>
+          </div>
+          <div class="dd-snd-detail" id="sndDetailPiano" hidden>
+            <p class="dd-snd-detail-title"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.6 17.8V6.4l7.8-1.6v11.4"/><ellipse cx="7.2" cy="17.9" rx="2.4" ry="1.8" fill="#ccae88" fill-opacity=".28"/><ellipse cx="15" cy="16.3" rx="2.4" ry="1.8" fill="#ccae88" fill-opacity=".28"/></svg>배경음악 세부 조절</p>
+            <div class="dd-snd-detail-row"><input id="volPiano" type="range" min="0" max="100" step="1" value="65" aria-label="배경음악 볼륨"><span class="dd-vol-val" id="valPiano">65</span></div>
+            <div class="dd-bgm-title">음악 고르기</div>
             <div class="dd-bgm-opts" role="radiogroup" aria-label="배경음악 선택">
               <label class="dd-radio"><input type="radio" name="dd-bgm" value="piano" checked><span>따뜻한 펠트 피아노</span></label>
               <label class="dd-radio"><input type="radio" name="dd-bgm" value="meditation"><span>순수 치유 명상</span></label>
             </div>
           </div>
-          <div class="dd-sound-row">
-            <div class="dd-sound-head"><span>🍃 바람</span><button class="switch" id="swWind" type="button" role="switch" aria-checked="true" aria-label="바람 소리 켜기"><i aria-hidden="true"></i><span>ON</span></button></div>
-            <input id="volWind" type="range" min="0" max="100" step="1" value="45" aria-label="바람 볼륨"><span class="dd-vol-val" id="valWind">45</span>
+          <div class="dd-snd-detail" id="sndDetailWind" hidden>
+            <p class="dd-snd-detail-title"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 9h8.8a2.5 2.5 0 1 0-2.5-2.5"/><path d="M3.4 13.2h12.8a2.7 2.7 0 1 1-2.7 2.7"/><path d="M3.4 17.4h6.8"/></svg>바람 세부 조절</p>
+            <div class="dd-snd-detail-row"><input id="volWind" type="range" min="0" max="100" step="1" value="45" aria-label="바람 볼륨"><span class="dd-vol-val" id="valWind">45</span></div>
           </div>
-          <div class="dd-sound-row">
-            <div class="dd-sound-head"><span>🌧️ 빗소리</span><button class="switch" id="swRain" type="button" role="switch" aria-checked="false" aria-label="빗소리 켜기"><i aria-hidden="true"></i><span>OFF</span></button></div>
-            <input id="volRain" type="range" min="0" max="100" step="1" value="55" aria-label="빗소리 볼륨"><span class="dd-vol-val" id="valRain">55</span>
+          <div class="dd-snd-detail" id="sndDetailRain" hidden>
+            <p class="dd-snd-detail-title"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.4 14.2h9.4a3.2 3.2 0 1 0-.7-6.3 4.8 4.8 0 0 0-9.2 1.3 2.6 2.6 0 0 0 .5 5Z" fill="#ccae88" fill-opacity=".28"/><path d="M8.6 17.2l-.7 2.2"/><path d="M12.4 17.2l-.7 2.2"/><path d="M16.2 17.2l-.7 2.2"/></svg>빗소리 세부 조절</p>
+            <div class="dd-snd-detail-row"><input id="volRain" type="range" min="0" max="100" step="1" value="55" aria-label="빗소리 볼륨"><span class="dd-vol-val" id="valRain">55</span></div>
           </div>
-          <div class="dd-sound-row">
-            <div class="dd-sound-head"><span>🐦 새소리</span><button class="switch" id="swBirds" type="button" role="switch" aria-checked="true" aria-label="새소리 켜기"><i aria-hidden="true"></i><span>ON</span></button></div>
-            <input id="volBirds" type="range" min="0" max="100" step="1" value="50" aria-label="새소리 볼륨"><span class="dd-vol-val" id="valBirds">50</span>
+          <div class="dd-snd-detail" id="sndDetailBirds" hidden>
+            <p class="dd-snd-detail-title"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 7h.01"/><path d="M3.4 18h8.6a8 8 0 0 0 8-8V7a4 4 0 0 0-7.28-2.3L2 20"/><path d="m20 7 2 .5-2 .5"/><path d="M10 18v3"/><path d="M14 17.75V21"/><path d="M7 18a6 6 0 0 0 3.84-10.61"/><ellipse cx="10.2" cy="14.6" rx="2.7" ry="1.8" fill="#ccae88" fill-opacity=".28" stroke="none" transform="rotate(-38 10.2 14.6)"/></svg>새소리 세부 조절</p>
+            <div class="dd-snd-detail-row"><input id="volBirds" type="range" min="0" max="100" step="1" value="50" aria-label="새소리 볼륨"><span class="dd-vol-val" id="valBirds">50</span></div>
           </div>
-          <div class="dd-sound-row">
-            <div class="dd-sound-head"><span>✏️ 사각사각 필사소리</span><button class="switch" id="swPencil" type="button" role="switch" aria-checked="false" aria-label="필사 소리 켜기"><i aria-hidden="true"></i><span>OFF</span></button></div>
-            <input id="volPencil" type="range" min="0" max="100" step="1" value="55" aria-label="필사 소리 볼륨"><span class="dd-vol-val" id="valPencil">55</span>
+          <div class="dd-snd-detail" id="sndDetailPencil" hidden>
+            <p class="dd-snd-detail-title"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.6 19.4l1.1-4.3L15.6 5.2a1.5 1.5 0 0 1 2.2 0l1 1a1.5 1.5 0 0 1 0 2.2L8.9 18.3l-4.3 1.1Z" fill="#ccae88" fill-opacity=".28"/><path d="M14.4 6.4l3.2 3.2"/></svg>필사소리 세부 조절</p>
+            <div class="dd-snd-detail-row"><input id="volPencil" type="range" min="0" max="100" step="1" value="55" aria-label="필사 소리 볼륨"><span class="dd-vol-val" id="valPencil">55</span></div>
           </div>
-        </div>
-      </details>
-      <details class="dd-acc" id="accBowl">
-        <summary><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.2 12.6h15.6a7.8 7.8 0 0 1-15.6 0Z" fill="#ccae88" fill-opacity=".28"/><path d="M3 12.6h18"/><path d="M9.4 9c-.9-1 .7-1.9 0-3.1"/><path d="M14.4 8.9l1.9-3.2"/></svg>주기적 싱잉볼 <span class="dd-acc-sum" id="sumBowl">끔</span></summary>
-        <div class="dd-acc-body">
-          <div class="dd-radio-grid" role="radiogroup" aria-label="주기적 싱잉볼">
-            <label class="dd-radio"><input type="radio" name="dd-bowl" value="0" checked><span>끔</span></label>
-            <label class="dd-radio"><input type="radio" name="dd-bowl" value="5"><span>5분마다</span></label>
-            <label class="dd-radio"><input type="radio" name="dd-bowl" value="10"><span>10분마다</span></label>
-            <label class="dd-radio"><input type="radio" name="dd-bowl" value="15"><span>15분마다</span></label>
-          </div>
-          <div class="dd-bowl-preview">
-            <button class="dd-mini" id="bowlPreviewBtn" type="button">🔔 소리 미리 듣기</button>
-            <span class="dd-bowl-hint">약 15초간 여운이 길게 이어져요</span>
+          <div class="dd-snd-detail" id="sndDetailBowl" hidden>
+            <p class="dd-snd-detail-title"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.2 12.6h15.6a7.8 7.8 0 0 1-15.6 0Z" fill="#ccae88" fill-opacity=".28"/><path d="M3 12.6h18"/><path d="M9.4 9c-.9-1 .7-1.9 0-3.1"/><path d="M14.4 8.9l1.9-3.2"/></svg>싱잉볼 세부 조절</p>
+            <div class="dd-radio-grid dd-bowl-grid" role="radiogroup" aria-label="주기적 싱잉볼">
+              <label class="dd-radio"><input type="radio" name="dd-bowl" value="0" checked><span>끔</span></label>
+              <label class="dd-radio"><input type="radio" name="dd-bowl" value="5"><span>5분</span></label>
+              <label class="dd-radio"><input type="radio" name="dd-bowl" value="10"><span>10분</span></label>
+              <label class="dd-radio"><input type="radio" name="dd-bowl" value="15"><span>15분</span></label>
+            </div>
+            <div class="dd-bowl-preview">
+              <button class="dd-mini dd-mini-ico" id="bowlPreviewBtn" type="button"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.2 12.6h15.6a7.8 7.8 0 0 1-15.6 0Z" fill="#ccae88" fill-opacity=".28"/><path d="M3 12.6h18"/><path d="M9.4 9c-.9-1 .7-1.9 0-3.1"/><path d="M14.4 8.9l1.9-3.2"/></svg><span>소리 미리 듣기</span></button>
+              <span class="dd-bowl-hint">약 15초간 여운이 길게 이어져요</span>
+            </div>
           </div>
         </div>
       </details>
+
       <details class="dd-acc" id="accTimer">
         <summary><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.6 4.4h10.8c0 3.2-1.7 5.3-5.4 7.3 3.7 2 5.4 4.1 5.4 7.3H6.6c0-3.2 1.7-5.3 5.4-7.3-3.7-2-5.4-4.1-5.4-7.3Z" fill="#ccae88" fill-opacity=".28"/><path d="M4.8 4.2h14.4"/><path d="M4.8 19.8h14.4"/></svg>머물 시간</summary>
         <div class="dd-acc-body">
@@ -3147,11 +3254,11 @@ body.share-portrait .seat-other-cup, body.space-share .seat-other-cup { width: 7
             <button class="dd-mini" id="timerCustomStart" type="button">시작</button>
           </div>
           <div class="dd-timer-status">
-            <span id="timerStatus">타이머 꺼짐</span>
+            <span class="dd-timer-line"><svg class="dd-svg dd-svg-sm" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.6 4.4h10.8c0 3.2-1.7 5.3-5.4 7.3 3.7 2 5.4 4.1 5.4 7.3H6.6c0-3.2 1.7-5.3 5.4-7.3-3.7-2-5.4-4.1-5.4-7.3Z" fill="#ccae88" fill-opacity=".28"/><path d="M4.8 4.2h14.4"/><path d="M4.8 19.8h14.4"/></svg><span id="timerStatus">타이머 꺼짐</span></span>
             <button class="dd-mini" id="timerClear" type="button" hidden>해제</button>
           </div>
           <div class="dd-bowl-preview">
-            <button class="dd-mini" id="endChimePreviewBtn" type="button">🔔 종료음 미리 듣기</button>
+            <button class="dd-mini dd-mini-ico" id="endChimePreviewBtn" type="button"><svg class="dd-svg dd-svg-sm" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.6 17.2h10.8l-1.4-2.2V10.4a4 4 0 0 0-8 0v4.6l-1.4 2.2Z" fill="#ccae88" fill-opacity=".28"/><path d="M10.2 19.6a1.9 1.9 0 0 0 3.6 0"/></svg><span>종료음 미리 듣기</span></button>
             <span class="dd-bowl-hint">맑은 4음 차임이 두 번 울려요</span>
           </div>
           <div class="dd-stay">
@@ -3161,16 +3268,9 @@ body.share-portrait .seat-other-cup, body.space-share .seat-other-cup { width: 7
           </div>
         </div>
       </details>
-      <!-- v6.6.4 : 모바일 `넓게 보기` — 원본 구도 ↔ 넓게 보기(좌우로 잘린 커튼까지 편하게 패닝) -->
-      <section class="dd-sec dd-wide" id="ddWideSec">
-        <div class="dd-switch-row dd-wide-row">
-          <span class="dd-wide-label"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h16"/><path d="M7.2 8.8 4 12l3.2 3.2"/><path d="M16.8 8.8 20 12l-3.2 3.2"/></svg><span>넓게 보기</span></span>
-          <button class="switch" id="swWide" type="button" role="switch" aria-checked="false" aria-label="넓게 보기"><i aria-hidden="true"></i><span>OFF</span></button>
-        </div>
-        <p class="dd-sub-note dd-wide-note" id="wideNote">좌우로 잘린 커튼까지 한눈에 담고, 밀어서 구경해요.</p>
-      </section>
+      <!-- v6.6.6 : 하단 `넓게 보기` 섹션(#ddWideSec)은 헤더 토글로 이동해 삭제 -->
       <section class="dd-sec dd-quick">
-        <!-- v6.0 : 운영자의 작은 편지 옆 💌 마음 남기기(익명 피드백) -->
+        <!-- v6.0 : 운영자의 작은 편지 옆 마음 남기기(익명 피드백) -->
         <div class="dd-quick-row">
           <button class="dd-link dd-link-ico" id="drawerLetterBtn" type="button"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="3.6" width="14" height="16.8" rx="2.6" fill="#ccae88" fill-opacity=".28"/><path d="M8.6 8.4h6.8"/><path d="M8.6 12h6.8"/><path d="M8.6 15.6h4.2"/></svg><span>운영자의 작은 편지</span></button>
           <button class="dd-link dd-link-ico" id="drawerFeedbackBtn" type="button"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.4" y="5.4" width="17.2" height="13.2" rx="2.4" fill="#ccae88" fill-opacity=".28"/><path d="M4.4 7.2 12 12.8l7.6-5.6"/></svg><span>마음 남기기</span></button>
@@ -3180,7 +3280,7 @@ body.share-portrait .seat-other-cup, body.space-share .seat-other-cup { width: 7
       <!-- v5.9 : '홈 화면에 추가' 안내 옆 설치 전 서랍 내보내기 (브라우저와 홈 화면 앱 저장소 분리 안내) -->
       <!-- v6.3 : 설치 안내 문구·버튼 — `앱처럼` · 홈 화면 앱 기록 분리 경고 · `서랍 백업하기` -->
       <div class="dd-pwa">
-        <p class="dd-pwa-note">📲 크롬·사파리에서 열어 ‘홈 화면에 추가’하면 주소창 없이 앱처럼 열려요.</p>
+        <p class="dd-pwa-note dd-note-ico"><svg class="dd-svg dd-svg-sm" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="6.6" y="2.8" width="10.8" height="18.4" rx="2.4" fill="#ccae88" fill-opacity=".28"/><path d="M10.6 18.4h2.8"/></svg><span>크롬·사파리에서 열어 ‘홈 화면에 추가’하면 주소창 없이 앱처럼 열려요.</span></p>
         <p class="dd-pwa-warn">홈 화면 앱에는 기록이 안 옮겨질 수 있어요. 먼저 백업하세요.</p>
         <button class="mini dd-pwa-export" id="drawerPwaExportBtn" type="button">서랍 백업하기</button>
       </div>
@@ -3507,7 +3607,7 @@ body.share-portrait .seat-other-cup, body.space-share .seat-other-cup { width: 7
   </div>
 
   <footer id="siteFoot" class="site-foot" aria-label="저작권 및 버전">
-    <span class="site-foot-copy">© 2026 무늬셜 · v6.6.5 · 풍경·음악 AI 활용</span>
+    <span class="site-foot-copy">© 2026 무늬셜 · v6.6.6 · 풍경·음악 AI 활용</span>
     <button id="introReplayBtn" class="site-foot-link" type="button" aria-label="입장 인트로 다시 보기"><span>인트로 다시 보기</span></button>
   </footer>
 
@@ -3649,8 +3749,8 @@ const SPACES = {
       toast: '🍊 감귤나무에 열매 +1' }
   },
   willow: {
-    id: 'willow', name: '버들나무', emoji: '🌿', genre: '쉼의 수필', outdoor: true,
-    enterToast: '🌳 야외 · 버들나무 — 버들나무 아래로 나와 바람을 맞아요',
+    id: 'willow', name: '버드나무', emoji: '🌿', genre: '쉼의 수필', outdoor: true,
+    enterToast: '🌳 야외 · 버드나무 — 버드나무 아래로 나와 바람을 맞아요',
     reward: { name: '버들강아지', emoji: '🌿', statUnit: '버들강아지',
       doneMsg: '버들가지에 하얀 버들강아지가 하나 피었어요.',
       toast: '🌿 버들가지에 버들강아지 +1' }
@@ -3673,20 +3773,20 @@ const SPACES = {
 
 /* v5.1 : 방위명(서창·북창·동창·남창) 없이 '창가 테마'로 통합 · v5.2 : 숲속 전망(F) 삭제 → 5가지 테마 */
 const WINDOWS = {
-  W: { id: 'W', name: '감귤 밭', emoji: '🍊', yaw: 0,
-       toast: '🍊 감귤 밭 — 창밖에 감귤나무 뜰이 펼쳐져요' },
-  N: { id: 'N', name: '버들나무', emoji: '🌿', yaw: -Math.PI / 2,
-       toast: '🏠 실내 · 버들나무 — 창밖 버들가지가 바람에 살랑여요' },
-  E: { id: 'E', name: '유채꽃밭', emoji: '🌼', yaw: Math.PI,
-       toast: '🌼 유채꽃밭 — 노란 유채꽃이 가득 펼쳐졌어요' },
+  W: { id: 'W', name: '감귤밭', emoji: '🍊', yaw: 0,
+       toast: '🍊 감귤밭 — 창밖에 감귤나무 뜰이 펼쳐져요' },
+  N: { id: 'N', name: '북쪽 바다', emoji: '🌊', yaw: -Math.PI / 2,
+       toast: '🌊 북쪽 바다 — 창밖 버들가지 너머로 북쪽 바다가 반짝여요' },
+  E: { id: 'E', name: '앞담', emoji: '🌼', yaw: Math.PI,
+       toast: '🌼 앞담 — 창 앞 유채꽃밭과 돌담이 펼쳐져요' },
   S: { id: 'S', name: '밭담', emoji: '🪨', yaw: Math.PI / 2,
        toast: '🪨 밭담 — 초록 밭담 너머로 바다가 펼쳐져요' },
   M: { id: 'M', name: '청보리', emoji: '🏡', yaw: -Math.PI / 4,
        toast: '🏡 청보리 — 초록 청보리와 붉은 지붕 돌집이 보여요' }
 };
 const WINDOW_ORDER = ['W', 'N', 'E', 'S', 'M'];
-/* v5.4 : 공간 3단 — 실내 (창가) 테마 4곳(W·N·S·M) / 야외 2곳(버들나무·유채꽃밭) / 쉐어 테이블(6석) */
-const INDOOR_WDIRS = ['W', 'N', 'S', 'M'];
+/* v6.6.6 : 실내 (창가) 5곳 — 감귤밭(W) · 북쪽 바다(N) · 앞담(E) · 밭담(S) · 청보리(M) / 야외 2곳(버드나무·유채꽃밭) / 쉐어 테이블(6석) */
+const INDOOR_WDIRS = ['W', 'N', 'E', 'S', 'M'];
 const OUTDOOR_SPACE_IDS = ['willow', 'canola'];
 
 /* 공간별 · 시간대별 문장 (각 6편)
@@ -5618,7 +5718,7 @@ window.DDODDOT_FIREBASE_CONFIG = window.DDODDOT_FIREBASE_CONFIG || {
 };
 
 const ROOM = { NAME: 'main', MAX_SEATED: 70, MAX_QUEUE: 10, STALE_MS: 10 * 60 * 1000, HEARTBEAT_MS: 20000, SDK: 'https://www.gstatic.com/firebasejs/10.12.0/' };
-const ROOM_BASE_TITLE = '또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.5';
+const ROOM_BASE_TITLE = '또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.6';
 const ROOM_READY_TITLE = '입장 가능! — 또똣모먼트';
 
 /* v6.5 : 수동 차단 — Firebase banned/{uid} 가 true 일 때만 입장·피드백을 막는다 (자동 차단 없음 · 운영자가 콘솔에서 직접 등록) */
@@ -6273,7 +6373,7 @@ const LS_KEYS = {
   heartDay: 'ddoddot_heart_day_v1', heartLiked: 'pilssa.hall.v2.heartLiked'
 };
 const SEEN_VERSION_KEY = 'pilssa_seen_version';
-const APP_VERSION = 'v6.6.5';
+const APP_VERSION = 'v6.6.6';
 const SEAT_KEY = 'ddoddot_seat_v1';
 const WIND_RESET_KEY = 'ddoddot_wind_off_v52';
 const LAMP_HINT_KEY = 'ddoddot_lamp_hint_v58';
@@ -6504,7 +6604,8 @@ const state = {
     : autoWeatherForNow(_now0),
   weatherManual: !!(readSeenVersion() === APP_VERSION && _prefs.weatherManual === true && WEATHERS[_prefs.weather]),
   focus: !!_prefs.focus,
-  windowOpen: !!_prefs.windowOpen,
+  /* v6.6.6 : 창문 열림이 기본 — 저장된 설정(prefs.windowOpen)이 없는 첫 방문자만 열림(true)으로 시작 */
+  windowOpen: (_prefs.windowOpen === undefined) ? true : !!_prefs.windowOpen,
   /* v6.6.4 : 모바일 `넓게 보기` — 원본 구도(cover) ↔ 넓게 보기(좌우 커튼까지 편히 패닝) · 이 기기에 기억 */
   wideView: (function () { try { return localStorage.getItem('ddoddot_wide_view_v664') === '1'; } catch (e) { return false; } })(),
   lampLevel: _lampInit.level,
@@ -6565,6 +6666,8 @@ const state = {
   },
   timer: { running: false, endAt: 0, totalMin: 0 },
   bowlMin: [0, 5, 10, 15].indexOf(parseInt(_prefs.bowlMin, 10)) >= 0 ? parseInt(_prefs.bowlMin, 10) : 0,
+  /* v6.6.6 : 싱잉볼 네모 박스 본체 터치로 껐다 켤 때 되돌아올 마지막 주기 (기본 10분) */
+  bowlLastMin: ([0, 5, 10, 15].indexOf(parseInt(_prefs.bowlLastMin, 10)) > 0) ? parseInt(_prefs.bowlLastMin, 10) : 10,
   bowlNextAt: 0
 };
 
@@ -6735,7 +6838,7 @@ function savePrefs() {
     rainOn: state.sound.rainOn, rain: state.sound.rain,
     birdsOn: state.sound.birdsOn, birds: state.sound.birds,
     pencilOn: state.sound.pencilOn, pencil: state.sound.pencil,
-    bowlMin: state.bowlMin
+    bowlMin: state.bowlMin, bowlLastMin: state.bowlLastMin
   });
 }
 function saveRewards() { store.set(LS_KEYS.rewards, state.rewards); }
@@ -7291,9 +7394,8 @@ function updateDrawerSums() {
     else ss.textContent = '쉐어 테이블' + (state.shareSeat ? ' · ' + state.shareSeat + '번 자리' : '');
   }
   const wx = WEATHERS[state.weather]; const sx = $('sumWx'); if (sx && wx) sx.textContent = wx.label;
-  const sm = $('sumMood'); if (sm) sm.textContent = (state.windowOpen ? '창문 열림' : '창문 닫힘') + (state.focus ? ' · 집중 블러' : '');
+  /* v6.6.6 : `분위기` 아코디언 삭제(창문 닫기·집중 블러는 공간 안으로) · `주기적 싱잉볼` 삭제(소리 요약에 합침) */
   const sl = $('sumLamp'); if (sl && LAMP_LEVELS[state.lampLevel]) sl.textContent = LAMP_LEVELS[state.lampLevel].name;
-  const sb = $('sumBowl'); if (sb) sb.textContent = state.bowlMin ? (state.bowlMin + '분마다') : '끔';
   const sd = $('sumSound'); if (sd) {
     const names = [];
     if (state.sound.pianoOn && state.sound.bgm !== 'off') names.push(state.sound.track === 'meditation' ? '치유 명상' : '펠트 피아노');
@@ -7301,6 +7403,7 @@ function updateDrawerSums() {
     if (state.sound.rainOn) names.push('빗소리');
     if (state.sound.birdsOn) names.push('새소리');
     if (state.sound.pencilOn) names.push('필사');
+    if (state.bowlMin) names.push('싱잉볼 ' + state.bowlMin + '분');
     sd.textContent = names.length ? names.join(' · ') : '모두 끔';
   }
 }
@@ -7320,7 +7423,7 @@ function syncTimerUI() {
   const st = $('timerStatus'), clr = $('timerClear');
   if (state.timer.running) {
     const remain = Math.max(0, Math.ceil((state.timer.endAt - Date.now()) / 1000));
-    if (st) st.textContent = '⏳ 머무는 중 · ' + fmtRemain(remain) + ' 남음';
+    if (st) st.textContent = '머무는 중 · ' + fmtRemain(remain) + ' 남음';
     if (clr) clr.hidden = false;
   } else {
     if (st) st.textContent = '타이머 꺼짐';
@@ -7416,15 +7519,45 @@ function setSwitchEl(btn, on) {
   btn.setAttribute('aria-checked', on ? 'true' : 'false');
   const sp = btn.querySelector('span'); if (sp) sp.textContent = on ? 'ON' : 'OFF';
 }
+/* v6.6.6 : 소리 3×2 네모 박스 — 박스 켜짐/꺼짐 · 상태 알약(58% / 10분 / 꺼짐) · 세부 패널은 한 번에 1개만 */
+const SND_CAPS = [['piano', 'Piano'], ['wind', 'Wind'], ['rain', 'Rain'], ['birds', 'Birds'], ['pencil', 'Pencil'], ['bowl', 'Bowl']];
+let sndDetailKey = '';
+function sndBoxOn(key) {
+  if (key === 'piano') return !!(state.sound.pianoOn && state.sound.bgm !== 'off');
+  if (key === 'bowl') return state.bowlMin > 0;
+  return !!state.sound[key + 'On'];
+}
+function sndBoxText(key) {
+  if (key === 'bowl') return state.bowlMin > 0 ? (state.bowlMin + '분') : '꺼짐';
+  if (!sndBoxOn(key)) return '꺼짐';
+  const vk = key === 'piano' ? 'pianoVol' : key;
+  return Math.round((state.sound[vk] || 0) * 100) + '%';
+}
+function syncSoundBoxes() {
+  SND_CAPS.forEach(function (m) {
+    const key = m[0], cap = m[1];
+    const on = sndBoxOn(key);
+    const box = $('sndBox' + cap), main = $('sndMain' + cap), pill = $('sndPill' + cap);
+    if (box) box.classList.toggle('on', on);
+    if (main) main.setAttribute('aria-pressed', on ? 'true' : 'false');
+    if (pill) pill.textContent = sndBoxText(key);
+  });
+}
+function toggleSndDetail(key) {
+  sndDetailKey = (sndDetailKey === key) ? '' : key;
+  SND_CAPS.forEach(function (m) {
+    const cap = m[1];
+    const det = $('sndDetail' + cap), pill = $('sndPill' + cap);
+    const on = (m[0] === sndDetailKey);
+    if (det) det.hidden = !on;
+    if (pill) pill.setAttribute('aria-expanded', on ? 'true' : 'false');
+  });
+}
 function syncSoundUI() {
   const sp = $('soundPill');
   if (sp) { sp.setAttribute('aria-pressed', state.sound.master ? 'true' : 'false'); const si = $('soundPillIco'); if (si) si.className = 'dd-ico ' + (state.sound.master ? 'ico-sound-on' : 'ico-sound-off'); }
-  setSwitchEl($('swPiano'), state.sound.pianoOn && state.sound.bgm !== 'off');
+  syncSoundBoxes();
   document.querySelectorAll('input[name="dd-bgm"]').forEach(function (r) { r.checked = (r.value === state.sound.track); });
-  setSwitchEl($('swWind'), state.sound.windOn);
-  setSwitchEl($('swRain'), state.sound.rainOn);
-  setSwitchEl($('swBirds'), state.sound.birdsOn);
-  setSwitchEl($('swPencil'), state.sound.pencilOn);
   const ranges = [
     ['volPiano', 'valPiano', state.sound.pianoVol], ['volWind', 'valWind', state.sound.wind],
     ['volRain', 'valRain', state.sound.rain], ['volBirds', 'valBirds', state.sound.birds],
@@ -7471,11 +7604,11 @@ function setBgmTrack(track, opts) {
 }
 function syncDrawerUI() {
   syncSpaceDrawerUI();
-  document.querySelectorAll('input[name="dd-wdir"]').forEach(function (r) { r.checked = r.value === state.windowDir; });
   document.querySelectorAll('input[name="dd-wx"]').forEach(function (r) { r.checked = r.value === state.weather; });
   document.querySelectorAll('input[name="dd-lamp"]').forEach(function (r) { r.checked = (parseInt(r.value, 10) === state.lampLevel); });
   document.querySelectorAll('input[name="dd-bowl"]').forEach(function (r) { r.checked = (parseInt(r.value, 10) === state.bowlMin); });
-  setSwitchEl($('swWindow'), state.windowOpen);
+  /* v6.6.6 : `창문 닫기` 토글 — OFF = 창문 열림(기본) / ON = 창문 닫힘 */
+  setSwitchEl($('swWindowClose'), !state.windowOpen);
   setSwitchEl($('swFocus'), state.focus);
   setSwitchEl($('swWide'), !!state.wideView);
   syncSoundUI();
@@ -8034,7 +8167,6 @@ function applySpaceUI() {
   document.body.classList.add('space-' + state.space);
   for (let i = 0; i < WDIR_IDS.length; i++) document.body.classList.toggle('wdir-' + WDIR_IDS[i], state.windowDir === WDIR_IDS[i]);
   syncSpaceDrawerUI();
-  document.querySelectorAll('input[name="dd-wdir"]').forEach(function (r) { r.checked = r.value === state.windowDir; });
   syncSeatLayerUI();
   updateDrawerSums();
   renderPresence();
@@ -8051,33 +8183,16 @@ function spaceGroupOf(space) {
   if (space === 'study') return 'indoor';
   return 'outdoor';
 }
+/* v6.6.6 : 장소 네모 박스 — 실내 (창가) 5(W·N·E·S·M) · 야외 2(willow·canola) · 쉐어 테이블 버튼(+자리 6칸) */
 function syncSpaceDrawerUI() {
   const grp = spaceGroupOf(state.space);
-  document.querySelectorAll('input[name="dd-space-top"]').forEach(function (r) { r.checked = (r.value === grp); });
+  document.querySelectorAll('input[name="dd-wdir"]').forEach(function (r) { r.checked = (grp === 'indoor' && r.value === state.windowDir); });
   document.querySelectorAll('input[name="dd-outdoor"]').forEach(function (r) { r.checked = (r.value === state.space); });
-  const si = $('subIndoor'), so = $('subOutdoor'), sh = $('subShare');
-  if (si) si.hidden = (grp !== 'indoor');
-  if (so) so.hidden = (grp !== 'outdoor');
-  if (sh) sh.hidden = (grp !== 'share');
-}
-function setSpaceTop(group, opts) {
-  opts = opts || {};
-  group = (group === 'outdoor' || group === 'share') ? group : 'indoor';
-  if (group === 'share') {
-    if (state.space !== 'share') setSpace('share', opts);
-    else { syncSpaceDrawerUI(); applySeatUI(); updateDrawerSums(); }
-    return;
-  }
-  if (group === 'outdoor') {
-    const cur = (state.space === 'willow' || state.space === 'canola');
-    const target = cur ? state.space : (OUTDOOR_SPACE_IDS.indexOf(state.lastOutdoor) >= 0 ? state.lastOutdoor : 'willow');
-    if (!cur) setSpace(target, opts); else syncSpaceDrawerUI();
-    return;
-  }
-  /* 실내 (창가) — 저장된 창가 테마로 복귀 */
-  const dir = (state.windowDir && INDOOR_WDIRS.indexOf(state.windowDir) >= 0) ? state.windowDir : 'W';
-  if (state.space !== 'study') setWindowDir(dir, opts);
-  else syncSpaceDrawerUI();
+  const shareBtn = $('placeShareBtn');
+  if (shareBtn) { const on = (grp === 'share'); shareBtn.setAttribute('aria-pressed', on ? 'true' : 'false'); shareBtn.classList.toggle('on', on); }
+  const sg = $('shareSeatGrid'), sn = $('shareSeatNote');
+  if (sg) sg.hidden = (grp !== 'share');
+  if (sn) sn.hidden = (grp !== 'share');
 }
 function setSpace(spaceId, opts) {
   opts = opts || {};
@@ -8160,7 +8275,7 @@ function updateWxAutoNote() {
   const loc = info.tz === 'Asia/Seoul' ? '제주' : (info.tz || '기기 시간대');
   const sr = info.sunrise != null ? fmtHM(info.sunrise) : '—';
   const ss = info.sunset != null ? fmtHM(info.sunset) : '—';
-  el.textContent = '🕒 자동(' + loc + ' 기준) · 오늘 일출 ' + sr + ' · 일몰 ' + ss + ' · 일몰 35분 전부터 늦은 오후, 일몰 25분 후부터 반딧불'
+  el.textContent = '자동(' + loc + ' 기준) · 오늘 일출 ' + sr + ' · 일몰 ' + ss + ' · 일몰 35분 전부터 늦은 오후, 일몰 25분 후부터 반딧불'
     + (state.weatherManual ? ' · 지금은 직접 고른 시간대가 적용 중이에요' : '');
 }
 function setAutoWeather(opts) {
@@ -8195,7 +8310,7 @@ function setWindowOpenUI(open, opts) {
   opts = opts || {};
   state.windowOpen = !!open;
   document.body.classList.toggle('window-open', state.windowOpen);
-  setSwitchEl($('swWindow'), state.windowOpen);
+  setSwitchEl($('swWindowClose'), !state.windowOpen);
   if (api3d) api3d.setWindowOpen(state.windowOpen);
   sound.setWindowOpen(state.windowOpen);
   try { sound.resume(); } catch (e) {}
@@ -9872,7 +9987,9 @@ function initSoundUI() {
   syncSoundUI();
   function wake() { try { sound.ensure(); sound.resume(); } catch (e) {} }
   $('soundPill').addEventListener('click', function () { wake(); setMasterSound(!state.sound.master); });
-  $('swPiano').addEventListener('click', function () {
+  /* v6.6.6 : 소리 3×2 박스 — 박스 본체 = 즉시 ON/OFF · 하단 상태 알약 = 세부 패널 1개만 펼침 */
+  const sndPianoMain = $('sndMainPiano');
+  if (sndPianoMain) sndPianoMain.addEventListener('click', function () {
     wake();
     const on = !(state.sound.pianoOn && state.sound.bgm !== 'off');
     setPianoOn(on);
@@ -9891,8 +10008,10 @@ function initSoundUI() {
   const SOUND_DEFAULTS = { wind: 0.25, rain: 0.55, birds: 0.50, pencil: 0.55 };
   const SOUND_LABELS = { wind: '바람', rain: '빗소리', birds: '새소리', pencil: '필사소리' };
   const SOUND_INPUTS = { wind: ['volWind', 'valWind'], rain: ['volRain', 'valRain'], birds: ['volBirds', 'valBirds'], pencil: ['volPencil', 'valPencil'] };
-  function bindToggle(id, key) {
-    $(id).addEventListener('click', function () {
+  function bindSndBox(cap, key) {
+    const el = $('sndMain' + cap);
+    if (!el) return;
+    el.addEventListener('click', function () {
       wake();
       const on = !state.sound[key + 'On'];
       state.sound[key + 'On'] = on;
@@ -9904,16 +10023,19 @@ function initSoundUI() {
         if (pair) { const inp = $(pair[0]), val = $(pair[1]); const pct = String(Math.round(dft * 100)); if (inp) inp.value = pct; if (val) val.textContent = pct; }
       }
       sound.setEnabled(key, on);
-      setSwitchEl($(id), on);
       savePrefs();
-      updateDrawerSums();
+      syncSoundUI();
       toast((SOUND_LABELS[key] || key) + (on ? ' 켬' : ' 끔'), 1400);
     });
   }
-  bindToggle('swWind', 'wind');
-  bindToggle('swRain', 'rain');
-  bindToggle('swBirds', 'birds');
-  bindToggle('swPencil', 'pencil');
+  bindSndBox('Wind', 'wind');
+  bindSndBox('Rain', 'rain');
+  bindSndBox('Birds', 'birds');
+  bindSndBox('Pencil', 'pencil');
+  SND_CAPS.forEach(function (m) {
+    const pill = $('sndPill' + m[1]);
+    if (pill) pill.addEventListener('click', function (e) { e.stopPropagation(); wake(); toggleSndDetail(m[0]); });
+  });
   function bindVol(id, valId, key, apply) {
     const inp = $(id), val = $(valId);
     inp.value = String(Math.round(state.sound[key] * 100)); if (val) val.textContent = inp.value;
@@ -10013,8 +10135,12 @@ function initDrawerUI() {
     if (drawer.contains(e.target) || pill.contains(e.target)) return;
     close();
   });
-  document.querySelectorAll('input[name="dd-space-top"]').forEach(function (r) {
-    r.addEventListener('change', function () { if (r.checked) setSpaceTop(r.value); });
+  /* v6.6.6 : 쉐어 테이블 네모 박스 */
+  const sharePlaceBtn = $('placeShareBtn');
+  if (sharePlaceBtn) sharePlaceBtn.addEventListener('click', function () {
+    try { sound.resume(); } catch (e) {}
+    if (state.space !== 'share') setSpace('share');
+    else { syncSpaceDrawerUI(); updateDrawerSums(); }
   });
   document.querySelectorAll('input[name="dd-outdoor"]').forEach(function (r) {
     r.addEventListener('change', function () { if (r.checked) setSpace(r.value); });
@@ -10031,15 +10157,26 @@ function initDrawerUI() {
   document.querySelectorAll('input[name="dd-lamp"]').forEach(function (r) {
     r.addEventListener('change', function () { if (r.checked) { try { sound.resume(); } catch (e) {} setLampLevel(parseInt(r.value, 10)); } });
   });
+  /* v6.6.6 : 싱잉볼 — 세부 라디오(끔/5분/10분/15분) 와 박스 본체 ON/OFF 토글 공용 */
+  function setBowlMin(min, opts) {
+    opts = opts || {};
+    min = parseInt(min, 10) || 0;
+    state.bowlMin = ([0, 5, 10, 15].indexOf(min) >= 0) ? min : 0;
+    if (state.bowlMin > 0) state.bowlLastMin = state.bowlMin;
+    state.bowlNextAt = state.bowlMin ? Date.now() + state.bowlMin * 60000 : 0;
+    document.querySelectorAll('input[name="dd-bowl"]').forEach(function (r) { r.checked = (parseInt(r.value, 10) === state.bowlMin); });
+    savePrefs();
+    syncSoundUI();
+    if (!opts.silent) toast(state.bowlMin ? ('🥣 ' + state.bowlMin + '분마다 싱잉볼이 잔잔히 울려요') : '🥣 주기적 싱잉볼을 껐어요', 1800);
+  }
   document.querySelectorAll('input[name="dd-bowl"]').forEach(function (r) {
-    r.addEventListener('change', function () {
-      if (!r.checked) return;
-      state.bowlMin = parseInt(r.value, 10) || 0;
-      state.bowlNextAt = state.bowlMin ? Date.now() + state.bowlMin * 60000 : 0;
-      savePrefs();
-      updateDrawerSums();
-      toast(state.bowlMin ? ('🥣 ' + state.bowlMin + '분마다 싱잉볼이 잔잔히 울려요') : '🥣 주기적 싱잉볼을 껐어요', 1800);
-    });
+    r.addEventListener('change', function () { if (!r.checked) return; setBowlMin(r.value); });
+  });
+  const sndBowlMain = $('sndMainBowl');
+  if (sndBowlMain) sndBowlMain.addEventListener('click', function () {
+    try { sound.resume(); } catch (e) {}
+    if (state.bowlMin > 0) setBowlMin(0);
+    else setBowlMin(state.bowlLastMin || 10);
   });
   const bowlPrev = $('bowlPreviewBtn');
   if (bowlPrev) bowlPrev.addEventListener('click', function () {
@@ -10060,7 +10197,7 @@ function initDrawerUI() {
       toast('🔔 종료음 — 맑은 4음 차임이 두 번 울려요', 1900);
     } catch (e) { console.warn('[pilssa] end chime preview', e); }
   });
-  $('swWindow').addEventListener('click', function () { try { sound.resume(); } catch (e) {} setWindowOpenUI(!state.windowOpen); });
+  $('swWindowClose').addEventListener('click', function () { try { sound.resume(); } catch (e) {} setWindowOpenUI(!state.windowOpen); });
   $('swFocus').addEventListener('click', function () { setFocusUI(!state.focus); });
   /* v6.6.4 : 모바일 넓게 보기 토글 */
   const swWideEl = $('swWide'); if (swWideEl) swWideEl.addEventListener('click', function () { try { sound.resume(); } catch (e) {} setWideViewUI(!state.wideView); });
@@ -10606,7 +10743,7 @@ function applyInitialUI() {
   document.body.classList.toggle('window-open', state.windowOpen);
   /* v6.6.4 : 넓게 보기 상태 복원 */
   document.body.classList.toggle('wide-view', !!state.wideView);
-  setSwitchEl($('swWindow'), state.windowOpen);
+  setSwitchEl($('swWindowClose'), !state.windowOpen);
   setSwitchEl($('swFocus'), state.focus);
   setSwitchEl($('swWide'), !!state.wideView);
   applyLampUI();
@@ -11508,8 +11645,8 @@ window.PilssaDebug = {
       sideWriterPresent: !!$('sideWriter') || !!document.querySelector('.side-writer'),
       curtainPresent: !!document.querySelector('.curtain-layer, .curtain, .curtain-l, .curtain-r'),
       curtainCssRules: (function () { try { for (let i = 0; i < document.styleSheets.length; i++) { const sh = document.styleSheets[i]; if (!sh.cssRules) continue; for (let k = 0; k < sh.cssRules.length; k++) { const sel = sh.cssRules[k].selectorText || ''; if (/\.curtain|side-writer|sw-figure|\.lamp-glow/.test(sel)) return sel; } } } catch (e) {} return null; })(),
-      spaceTop: (function () { const r = document.querySelector('input[name="dd-space-top"]:checked'); return r ? r.value : null; })(),
-      subPanels: { indoor: !!($('subIndoor') && !$('subIndoor').hidden), outdoor: !!($('subOutdoor') && !$('subOutdoor').hidden), share: !!($('subShare') && !$('subShare').hidden) },
+      spaceTop: spaceGroupOf(state.space),
+      subPanels: { indoor: true, outdoor: true, share: !!($('shareSeatGrid') && !$('shareSeatGrid').hidden) },
       indoorThemes: Array.from(document.querySelectorAll('input[name="dd-wdir"]')).map(function (r) { return r.value; }),
       outdoorSeats: Array.from(document.querySelectorAll('input[name="dd-outdoor"]')).map(function (r) { return r.value; }),
       drawerSeats: Array.from(document.querySelectorAll('.dd-seat')).map(function (b) { return b.getAttribute('data-seat'); }),
@@ -11879,6 +12016,50 @@ window.PilssaDebug = {
       subShown: sub ? getComputedStyle(sub).display !== 'none' : null,
       meaning: (document.querySelector('.brand-story-meaning') || {}).textContent || '',
       tourMark: (function () { const im = document.querySelector('.tour-ask-mark img'); return im ? { src: im.getAttribute('src'), w: Math.round(im.getBoundingClientRect().width), h: Math.round(im.getBoundingClientRect().height) } : null; })(),
+      foot: ($('siteFoot') || {}).innerText || ''
+    };
+  },
+  /* v6.6.6 : 공간 설정 드로어 개편 점검 — 헤더(⋯ 없음·넓게 보기·고딕) · 장소/소리 네모 박스 · 창문 닫기 · 이모지 0 */
+  v666: function () {
+    const dd = $('ddDrawer');
+    const rect = function (e) { if (!e) return null; const r = e.getBoundingClientRect(); return { l: Math.round(r.left), t: Math.round(r.top), r: Math.round(r.right), b: Math.round(r.bottom), w: Math.round(r.width), h: Math.round(r.height) }; };
+    const fam = function (e) { return e ? getComputedStyle(e).fontFamily : null; };
+    const emo = [];
+    if (dd) {
+      const re = /[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{2300}-\u{23FF}\u{2B00}-\u{2BFF}\u{FE0F}\u{200D}\u{20E3}]/gu;
+      const m = (dd.innerText || '').match(re) || [];
+      m.forEach(function (c) { if (emo.indexOf(c) < 0) emo.push(c); });
+    }
+    const dr = dd ? dd.getBoundingClientRect() : null;
+    const over = [];
+    if (dd && dr) dd.querySelectorAll('*').forEach(function (e) { const r = e.getBoundingClientRect(); if (r.width > 0 && (r.right > dr.right + 1 || r.left < dr.left - 1)) over.push((e.id || (e.className && e.className.baseVal !== undefined ? 'svg' : e.className) || e.tagName) + ''); });
+    return {
+      version: APP_VERSION,
+      drawerOpen: dd ? !dd.hidden : false,
+      drawerW: dd ? Math.round(dr.width) : null,
+      drawerOverflowX: dd ? Math.round(dd.scrollWidth - dd.clientWidth) : null,
+      headDots: !!document.querySelector('.dd-drawer-head .ico-dots'),
+      headTitle: (document.querySelector('.dd-drawer-title') || {}).textContent || '',
+      headFont: fam(document.querySelector('.dd-drawer-title')),
+      headH: (document.querySelector('.dd-drawer-head') || {}).getBoundingClientRect ? Math.round(document.querySelector('.dd-drawer-head').getBoundingClientRect().height) : null,
+      wide: (function () { const w = $('swWide'); return w ? { inHead: !!w.closest('.dd-drawer-head'), checked: w.getAttribute('aria-checked'), text: (w.innerText || '').replace(/\s+/g, ' ').trim(), rect: rect(w) } : null; })(),
+      wideSecExists: !!$('ddWideSec'),
+      accIds: Array.from(document.querySelectorAll('#ddDrawer details.dd-acc')).map(function (d) { return d.id + (d.open ? ':open' : ''); }),
+      accFont: fam(document.querySelector('.dd-acc > summary')),
+      linkFont: fam($('drawerLetterBtn')),
+      placeCount: document.querySelectorAll('#ddDrawer .dd-place').length,
+      places: Array.from(document.querySelectorAll('#ddDrawer .dd-place')).map(function (l) { const i = l.querySelector('input'); return (l.innerText || '').replace(/\s+/g, ' ').trim() + ':' + (i ? (i.checked ? 'on' : 'off') : (l.getAttribute('aria-pressed') === 'true' ? 'on' : 'off')); }),
+      placeRect: rect(document.querySelector('#ddDrawer .dd-place')),
+      seatGridHidden: $('shareSeatGrid') ? $('shareSeatGrid').hidden : null,
+      winClose: (function () { const b = $('swWindowClose'); return b ? { checked: b.getAttribute('aria-checked'), text: (b.innerText || '').replace(/\s+/g, ' ').trim() } : null; })(),
+      windowOpen: state.windowOpen, bodyWindowOpen: document.body.classList.contains('window-open'), focus: state.focus,
+      soundBoxes: Array.from(document.querySelectorAll('#ddDrawer .dd-snd-box')).map(function (b) { const r = rect(b); const p = b.querySelector('.dd-snd-pill'); return { id: b.id, on: b.classList.contains('on'), w: r.w, h: r.h, pill: p ? p.textContent : '', expanded: p ? p.getAttribute('aria-expanded') : null }; }),
+      sndDetails: Array.from(document.querySelectorAll('#ddDrawer .dd-snd-detail')).map(function (d) { return d.id + ':' + (d.hidden ? 'hidden' : 'shown'); }),
+      sumTexts: { space: ($('sumSpace') || {}).textContent, wx: ($('sumWx') || {}).textContent, sound: ($('sumSound') || {}).textContent },
+      drawerEmoji: emo, drawerEmojiCount: emo.length,
+      svgCount: document.querySelectorAll('#ddDrawer svg.dd-svg').length,
+      rasterIcoInDrawer: document.querySelectorAll('#ddDrawer .dd-ico').length,
+      overflowing: over.slice(0, 10),
       foot: ($('siteFoot') || {}).innerText || ''
     };
   }
