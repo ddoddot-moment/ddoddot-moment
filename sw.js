@@ -1,10 +1,11 @@
-/* 또똣모먼트(DDODDOT MOMENT) v6.6.3 — 최소 Service Worker
+/* 또똣모먼트(DDODDOT MOMENT) v6.6.4 — 최소 Service Worker
  * · 홈 화면에 추가(PWA standalone) 가능하게 하는 최소 구성
  * · HTML 내비게이션만 네트워크 우선 + 오프라인 폴백 (영상·음악·이미지는 브라우저 기본 처리)
+ * · v6.6.4: 캐시 키 ddoddot-moment-v664 — 창가·야외·쉐어 영상 순방향 루프(핑퐁 제거) · 청보리 닫힘 자연 움직임 · 공간 설정 아이콘/명조 타이포 · 인트로 다시 보기 · 넓게 보기 반영 · 구버전 캐시 잔존 방지
  * · v6.6.3: 캐시 키 ddoddot-moment-v663 — 헤더 통합 로고(assets/logo-badge.png) · 세로 스택 카드덱 · 연한 하단 카피라이트 반영 · 구버전 캐시 잔존 방지
  * · v6.6.2: 캐시 키 ddoddot-moment-v662 — 청보리(wM) 닫힘 영상 v6.4 잔잔한 버전 복구 반영
  * · v6.6.1: 쉐어 테이블 세로 v13 fountain(756×1344) 한 장 + 깨끗한 좌우 커튼 레이어(상하 확장 tall 제거) · 대문 자체 호스팅 폰트(assets/fonts/*.woff2 4종) 프리캐시 */
-const CACHE = 'ddoddot-moment-v663';
+const CACHE = 'ddoddot-moment-v664';
 const APP_SCOPE = './';
 const PRECACHE = [
   APP_SCOPE,

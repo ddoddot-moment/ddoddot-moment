@@ -13,8 +13,9 @@
 
 <!--
   ============================================================
-  또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.3
+  또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.4
   "설정은 숨기고, 오직 머뭄만!"
+  · v6.6.4: 공간 설정 드로어 — 시스템 이모지 7개 + 하단 3버튼 → 면 채움 2px 베이지 브라운 벡터 SVG(#5d4d3e · rgba(204,174,136,.28) · 조명·해 rgba(232,198,132,.34)) · 항목 이름·하단 버튼 대문 명조체(var(--serif)) / 현재 값·펼친 설명은 고딕체 유지 · `공간` 요약 선행 가운뎃점 제거 · `인트로 다시 보기` → 진짜 첫 대문(제목·환영 문구·지붕 마스크·`문 열고 들어가기`)부터 다시 보고 누르면 첫 방문과 같은 풀 줌인 + `또각또각` 발소리 5걸음 · 모바일 `넓게 보기` 토글(공간 설정 · 원본 구도 ↔ 넓게 보기 · 부드러운 좌우 패닝) · 창가·야외·쉐어 영상 10초 핑퐁 → 전반부 정방향 4.75s 순방향 루프(6프레임 짧은 디졸브 · 역재생·고스팅 제거) · 청보리 닫힘 = window_M 자연 청보리·나무 움직임을 유리문 창 안쪽 마스크에만 잔차 합성 · window_E/E_open 머리 크로스페이드 고스팅 제거 · 헤더 `DDODDOT MOMENT` 말줄임표 0(중간 폭 이하 깔끔한 `또똣모먼트 ▾`) · 소개 카드 맨 앞 `또똣모먼트 = 제주어 ‘또똣’(따뜻함) + ‘Moment’(순간)` · 첫 방문 팝업 마크 귤 이모지 → 로고 타일(assets/logo-badge.png) · footer v6.6.4 · sw 캐시 v664
   · v6.6.3: 헤더 로고 안 B(앱 아이콘 D를 안고 있는 귤 타일 `assets/logo-badge.png`을 좌측 3줄 높이 통합 로고로 · 배지 소개 줄 정리) · 내 마음 서랍 카드덱 → 삼성 브라우저 탭 목록식 세로 스택(겹겹이 쌓임 · 스크롤·드래그·관성·스냅 · 위치따라 scale·opacity·그림자 · 클릭 시 1080×1080 미리보기) · 하단 카피라이트 인트로처럼 연하게 · footer v6.6.3 · sw 캐시 v663
   · v6.6.2: 청보리(wM) 닫힘 영상(assets/window_M_closed.mp4)을 v6.4 잔잔한 버전으로 복구(frame step diff avg 0.069 · v6.5.1/v6.6.1 0.269 과한 울렁거림 제거) · 캐시 버스터 ?v=651 → ?v=662 · sw 캐시 v662
   · v6.6.1: 쉐어 테이블 세로 구도 최종 시안(v13 fountain 756×1344 · 천장 ~30% 균형 · 상하 확장 제거 후 object-fit: cover) + 커튼 레이어 v13 재추출(깨끗한 좌우 창가 경계 · 닫힘 정적 / 열림 살랑임) · 1.36배 착석 줌·패닝 완전 제거 · 자리 온기 광원 74px(~60%)로 축소·은은하게(의자·`내 자리` 배지 가리지 않음)·자리 변경은 이전 자리 페이드아웃→새 자리 제자리 0.6s 페이드인 · 6석 좌표 v13 의자에 정렬 · 다른 사람 별칭·상태 라벨 자동 충돌 회피(2번 라벨 겹침 0) · 새로 앉는 순간 6석 공통 1회 링 펄스 + 여린 1회 소리 · 야외 유채꽃밭 새 둥근 원목 의자 실사 구도(영상 미사용) + 컵 높이 이하 아주 낮은 머그컵 김 + 은은한 바람·꽃가루 · sw 캐시 v661
@@ -60,7 +61,7 @@
 <meta name="theme-color" content="#FAF6F0">
 <link rel="preload" as="image" href="assets/window_W.jpg">
 <link rel="preload" as="image" href="assets/entrance_door.jpg">
-<title>또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.3</title>
+<title>또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.4</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <!-- v6.6 : 대문 웹폰트 3종(Playfair Display · Hahmlet · Gowun Batang)은 assets/fonts/*.woff2 로 자체 호스팅 (외부 CDN 지연·차단에도 글꼴 유지). 본문·카드용 Noto 폰트만 Google Fonts 사용 -->
@@ -2693,6 +2694,41 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
   .brand-badge.presence-tight .my-nick { font-size: 10px; }
 }
 
+/* ============================================================
+ * v6.6.4 — 공간 설정 드로어 벡터 아이콘(면 채움 2px · 브라운 #5d4d3e · 베이지/앰버 면) + 명조체 혼합 타이포
+ *          · 넓게 보기(원본 구도 ↔ 넓게 보기) · 소개 카드 뜻 한 줄 · 첫 방문 팝업 로고 타일 · 헤더 말줄임표 0
+ * ============================================================ */
+.dd-svg { display: block; width: 20px; height: 20px; flex: 0 0 auto; overflow: visible; }
+/* 7개 아코디언 항목 이름·하단 3버튼 → 대문 명조체(var(--serif)) / 현재 값(dd-acc-sum)·펼친 설명은 고딕체 유지 */
+.dd-acc > summary { gap: 8px; padding: 12px 2px; font-family: var(--serif); font-size: 15px; font-weight: 700; letter-spacing: -.01em; line-height: 1.25; color: #46362d; }
+.dd-acc > summary .dd-svg { width: 21px; height: 21px; }
+.dd-acc-sum { font-family: var(--sans); letter-spacing: 0; }
+.dd-acc-body, .dd-acc-body .dd-radio, .dd-acc-body .dd-switch-row, .dd-acc-body .dd-sub-title, .dd-acc-body .dd-sub-note, .dd-acc-body .dd-mini, .dd-acc-body .dd-bowl-hint, .dd-acc-body .dd-stay { font-family: var(--sans); }
+.dd-quick .dd-link-ico { display: inline-flex; align-items: center; justify-content: center; gap: 6px; font-family: var(--serif); font-weight: 700; font-size: 13px; letter-spacing: -.01em; }
+.dd-quick .dd-link-ico .dd-svg { width: 18px; height: 18px; }
+.dd-quick .dd-link-ico > span { white-space: nowrap; }
+.dd-quick-row .dd-link-ico { font-size: 12.5px; }
+@media (max-width: 360px) { .dd-quick-row .dd-link-ico { font-size: 12px; gap: 4px; } .dd-quick-row .dd-link-ico .dd-svg { width: 16px; height: 16px; } }
+/* 넓게 보기 — 드로어 토글 + 스테이지 뒤 부드러운 블러 배경 */
+.dd-wide { padding: 8px 2px 10px; }
+.dd-wide-row { min-height: 36px; }
+.dd-wide-label { display: inline-flex; align-items: center; gap: 8px; font-family: var(--serif); font-weight: 700; font-size: 14.5px; letter-spacing: -.01em; color: #46362d; }
+.dd-wide-label .dd-svg { width: 20px; height: 20px; }
+.dd-wide-note { margin: 3px 0 0; font-size: 11.5px; line-height: 1.5; color: #8a7768; word-break: keep-all; }
+.art-wide-bg { position: absolute; inset: -8%; z-index: 0; background-position: center; background-size: cover; background-repeat: no-repeat; filter: blur(26px) brightness(.82) saturate(1.04); transform: scale(1.06); opacity: 0; transition: opacity .5s ease; pointer-events: none; }
+body.wide-view .art-wide-bg { opacity: 1; }
+/* 소개 카드 맨 앞 뜻 한 줄 + 가벼운 구분선 */
+.brand-story-meaning { margin: 0 0 9px; padding: 0 0 9px; border-bottom: 1px solid rgba(141,110,99,.22); font-family: var(--serif); font-size: 13.5px; font-weight: 700; line-height: 1.55; letter-spacing: -.005em; color: #5a4334; word-break: keep-all; }
+@media (max-width: 640px) { .brand-story-meaning { font-size: 12.5px; margin-bottom: 7px; padding-bottom: 7px; } }
+/* 첫 방문 팝업 상단 마크 — 귤 이모지 → 헤더 로고 타일(assets/logo-badge.png) */
+.tour-ask-mark { display: flex; align-items: center; justify-content: center; margin-bottom: 8px; font-size: 0; line-height: 0; }
+.tour-ask-mark img { display: block; width: 48px; height: 48px; border-radius: 15px; object-fit: cover; box-shadow: 0 0 0 1px rgba(255,255,255,.72), 0 4px 12px rgba(60,42,24,.20); pointer-events: none; -webkit-user-drag: none; }
+/* 헤더 `DDODDOT MOMENT` 말줄임표 0 — 중간 폭(≤520px)에서는 깔끔하게 `또똣모먼트 ▾`만, 그 위에서는 한 글자도 잘리지 않게 */
+@media (max-width: 520px) { .brand-badge .brand-sub { display: none !important; } }
+@media (min-width: 521px) { .brand-badge .brand-sub { overflow: visible !important; text-overflow: clip !important; flex: 0 0 auto !important; } }
+/* v6.6.4 : 입장 후에도 대문 DOM 을 남겨 두고(인트로 다시 보기용) 숨김 처리 */
+#ddGate.dd-gate-away { display: none !important; }
+
 </style>
 </head>
 <body class="wx-morning space-study wdir-W">
@@ -2784,40 +2820,42 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
   <audio id="bgMeditation" src="assets/pilssa-meditation-pure.mp3" loop playsinline preload="none"></audio>
   <!-- 실사 사진풍 파노라마 스테이지 -->
   <div id="artStage" class="art-stage">
+    <!-- v6.6.4 : 넓게 보기 — 프레임 밖 여백을 같은 장면의 은은한 블러 배경으로 채운다 -->
+    <div id="artWideBg" class="art-wide-bg" aria-hidden="true"></div>
     <div id="artParallax" class="art-parallax">
       <div id="artFrame" class="art-frame">
         <!-- v5.3 : 5개 창가 테마 모두 5초 살랑임 루프 영상 — 창문 열림/닫힘과 무관하게 늘 재생 (지연 로딩: 지금 보는 테마 1개만 src 부착) -->
         <div class="art-slide active" data-scene="wW">
           <img src="assets/window_W.jpg" alt="" decoding="async" fetchpriority="high" draggable="false">
-          <video id="videoW" class="art-video" muted loop playsinline preload="none" poster="assets/window_W.jpg" data-src="assets/window_W.mp4?v=651" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoW" class="art-video" muted loop playsinline preload="none" poster="assets/window_W.jpg" data-src="assets/window_W.mp4?v=664" aria-hidden="true" tabindex="-1"></video>
           <!-- v5.5 : 창문 열림 전용 — 실사 커튼 살랑임 5초 루프 (닫힘 = 커튼 정지 / 열림 = 커튼 살랑임) -->
-          <video id="videoWOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_W.jpg" data-src="assets/window_W_open.mp4?v=651" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoWOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_W.jpg" data-src="assets/window_W_open.mp4?v=664" aria-hidden="true" tabindex="-1"></video>
         </div>
         <div class="art-slide" data-scene="wN">
           <img src="assets/window_N.jpg" alt="" decoding="async" draggable="false">
-          <video id="videoN" class="art-video" muted loop playsinline preload="none" poster="assets/window_N.jpg" data-src="assets/window_N.mp4?v=651" aria-hidden="true" tabindex="-1"></video>
-          <video id="videoNOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_N.jpg" data-src="assets/window_N_open.mp4?v=651" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoN" class="art-video" muted loop playsinline preload="none" poster="assets/window_N.jpg" data-src="assets/window_N.mp4?v=664" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoNOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_N.jpg" data-src="assets/window_N_open.mp4?v=664" aria-hidden="true" tabindex="-1"></video>
         </div>
         <div class="art-slide" data-scene="wE">
           <img src="assets/window_E.jpg" alt="" decoding="async" draggable="false">
-          <video id="videoE" class="art-video" muted loop playsinline preload="none" poster="assets/window_E.jpg" data-src="assets/window_E.mp4" aria-hidden="true" tabindex="-1"></video>
-          <video id="videoEOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_E.jpg" data-src="assets/window_E_open.mp4" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoE" class="art-video" muted loop playsinline preload="none" poster="assets/window_E.jpg" data-src="assets/window_E.mp4?v=664" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoEOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_E.jpg" data-src="assets/window_E_open.mp4?v=664" aria-hidden="true" tabindex="-1"></video>
         </div>
         <div class="art-slide" data-scene="wS">
           <!-- v5.7.1 : 에셋 URL에 `?v=58` 캐시 버스터 — 옛 v4/v5 캐시 이미지·영상이 남지 않게 -->
           <img src="assets/window_S.jpg?v=58" alt="" decoding="async" draggable="false">
-          <video id="videoS" class="art-video" muted loop playsinline preload="none" poster="assets/window_S.jpg?v=58" data-src="assets/window_S.mp4?v=651" aria-hidden="true" tabindex="-1"></video>
-          <video id="videoSOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_S.jpg?v=58" data-src="assets/window_S_open.mp4?v=651" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoS" class="art-video" muted loop playsinline preload="none" poster="assets/window_S.jpg?v=58" data-src="assets/window_S.mp4?v=664" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoSOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_S.jpg?v=58" data-src="assets/window_S_open.mp4?v=664" aria-hidden="true" tabindex="-1"></video>
         </div>
         <div class="art-slide" data-scene="wM">
           <!-- v5.8 : 닫힘 = window_M_closed.jpg + window_M_closed.mp4(바깥 풍경이 계속 살아 움직임) / 열림 = window_M.jpg + window_M.mp4 -->
           <img class="wm-img wm-closed" src="assets/window_M_closed.jpg?v=58" alt="" decoding="async" draggable="false">
-          <video id="videoMClosed" class="art-video wm-video-closed" muted loop playsinline preload="none" poster="assets/window_M_closed.jpg?v=64" data-src="assets/window_M_closed.mp4?v=662" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoMClosed" class="art-video wm-video-closed" muted loop playsinline preload="none" poster="assets/window_M_closed.jpg?v=64" data-src="assets/window_M_closed.mp4?v=664" aria-hidden="true" tabindex="-1"></video>
           <img class="wm-img wm-open" src="assets/window_M.jpg?v=58" alt="" decoding="async" draggable="false">
-          <video id="videoM" class="art-video wm-video-open" muted loop playsinline preload="none" poster="assets/window_M.jpg?v=64" data-src="assets/window_M.mp4?v=651" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoM" class="art-video wm-video-open" muted loop playsinline preload="none" poster="assets/window_M.jpg?v=64" data-src="assets/window_M.mp4?v=664" aria-hidden="true" tabindex="-1"></video>
         </div>
-        <div class="art-slide" data-scene="share"><img src="assets/window_share.jpg" alt="" decoding="async" draggable="false"><video id="videoShare" class="art-video" muted loop playsinline preload="none" poster="assets/window_share.jpg" data-src="assets/window_share.mp4?v=651" aria-hidden="true" tabindex="-1"></video><video id="videoShareOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_share.jpg" data-src="assets/window_share_open.mp4?v=651" aria-hidden="true" tabindex="-1"></video><div id="shareVertLayer" class="share-vert-layer" aria-hidden="true"><img class="share-vert-base" src="assets/window_share_vert.jpg" alt="" decoding="async" draggable="false"><img class="share-vert-curtain cl" src="assets/window_share_vert_curtain_l.png" alt="" draggable="false"><img class="share-vert-curtain cr" src="assets/window_share_vert_curtain_r.png" alt="" draggable="false"></div></div>
-        <div class="art-slide" data-scene="willow"><img src="assets/outdoor_willow.jpg" alt="" decoding="async" draggable="false"><video id="videoWillow" class="art-video" muted loop playsinline preload="none" poster="assets/outdoor_willow.jpg" data-src="assets/outdoor_willow.mp4?v=651" aria-hidden="true" tabindex="-1"></video></div>
+        <div class="art-slide" data-scene="share"><img src="assets/window_share.jpg" alt="" decoding="async" draggable="false"><video id="videoShare" class="art-video" muted loop playsinline preload="none" poster="assets/window_share.jpg" data-src="assets/window_share.mp4?v=664" aria-hidden="true" tabindex="-1"></video><video id="videoShareOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_share.jpg" data-src="assets/window_share_open.mp4?v=664" aria-hidden="true" tabindex="-1"></video><div id="shareVertLayer" class="share-vert-layer" aria-hidden="true"><img class="share-vert-base" src="assets/window_share_vert.jpg" alt="" decoding="async" draggable="false"><img class="share-vert-curtain cl" src="assets/window_share_vert_curtain_l.png" alt="" draggable="false"><img class="share-vert-curtain cr" src="assets/window_share_vert_curtain_r.png" alt="" draggable="false"></div></div>
+        <div class="art-slide" data-scene="willow"><img src="assets/outdoor_willow.jpg" alt="" decoding="async" draggable="false"><video id="videoWillow" class="art-video" muted loop playsinline preload="none" poster="assets/outdoor_willow.jpg" data-src="assets/outdoor_willow.mp4?v=664" aria-hidden="true" tabindex="-1"></video></div>
         <!-- v6.6.1 : 야외 유채꽃밭 — 둥근 원목 의자가 담긴 새 실사 구도(정지 이미지) + 은은한 바람·꽃가루(.canola-ambient). 옛 영상(의자 없음)은 재생하지 않는다 -->
         <div class="art-slide" data-scene="canola"><img src="assets/outdoor_canola.jpg?v=661" alt="" decoding="async" draggable="false"><div class="canola-ambient" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="petal"></i><i></i><i></i><i class="petal"></i><i></i><i></i><i class="petal"></i><i></i></div></div>
         <div id="seatLayer" class="seat-layer" hidden aria-label="쉐어 테이블 자리 선택">
@@ -2877,6 +2915,8 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
 
   <!-- v5.4 : 좌상단 `또똣모먼트` 클릭 → 아래로 펼쳐지는 제작 스토리 (10초 뒤 자동으로 스르륵 접힘 · 다시 누르면 즉시 접힘) -->
   <div id="brandStory" class="brand-story" role="region" aria-label="또똣모먼트 제작 스토리" aria-hidden="true">
+    <!-- v6.6.4 : 소개 카드 맨 앞 — 이름의 뜻 한 줄(가벼운 구분선 아래 본문) -->
+    <p class="brand-story-meaning">또똣모먼트 = 제주어 ‘또똣’(따뜻함) + ‘Moment’(순간)</p>
     <p class="brand-story-line">나란히 앉아 여유롭게 창밖을 내다보던 시간조차 내기 힘든 요즘이에요. 그래서 멀리서도 손끝으로 온기를 나누며 함께 필사할 수 있는 작은 공간을 열었어요.</p>
     <p class="brand-story-line">마음이 복잡한 날, 언제든 이곳에 들러 편안하게 쉬어 가세요.</p>
   </div>
@@ -2886,8 +2926,8 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
 
   <!-- v5.6 안내 배너 (새 버전 첫 접속 시에만 · 닫으면 기억) -->
   <div id="v4Banner" class="v4-banner" hidden role="status">
-    <span class="v4-banner-txt">또똣모먼트 v6.6.3 — 헤더 로고·카드덱·하단 글이 한결 부드러워졌어요!</span>
-    <button id="v4BannerClose" class="v4-banner-close" type="button" aria-label="v6.6.3 안내 닫기">✕</button>
+    <span class="v4-banner-txt">또똣모먼트 v6.6.4 — 새 아이콘·넓게 보기·자연스러운 바람 영상이 도착했어요!</span>
+    <button id="v4BannerClose" class="v4-banner-close" type="button" aria-label="v6.6.4 안내 닫기">✕</button>
   </div>
 
   <!-- v5.2 : 첫 입장 직후 ⋯ 버튼 옆 작은 온보딩 말풍선 (누르거나 6.5초 뒤 사라짐) -->
@@ -2904,7 +2944,7 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
     <div class="dd-drawer-body">
       <!-- v5.4 : 공간 3단 선택 — 상위 `실내 (창가)` · `야외` · `쉐어 테이블`, 고른 상위에 맞는 하위 선택지만 표시 -->
       <details class="dd-acc" id="accSpace">
-        <summary>🚪 공간 <span class="dd-acc-sum" id="sumSpace">· 실내 (창가) · 감귤 밭</span></summary>
+        <summary><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5.2 20.3V6.1A1.6 1.6 0 0 1 6.8 4.5h10.4a1.6 1.6 0 0 1 1.6 1.6v14.2"/><path d="M9.6 6.4l6.6-1.1v13.6l-6.6-1.1z" fill="#ccae88" fill-opacity=".28"/><circle cx="11" cy="12.3" r=".95" fill="#5d4d3e" stroke="none"/><path d="M3.4 20.3h17.2"/></svg>공간 <span class="dd-acc-sum" id="sumSpace">실내 (창가) · 감귤 밭</span></summary>
         <div class="dd-acc-body">
           <!-- v5.6 : 상위 선택지 바로 밑에 그 하위 테마를 인라인 종속 배치 (선택 즉시 눈에 들어오게) -->
           <div class="dd-space-stack" role="group" aria-label="공간">
@@ -2944,7 +2984,7 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
         </div>
       </details>
       <details class="dd-acc" id="accWx">
-        <summary>🌤 날씨/시간대 <span class="dd-acc-sum" id="sumWx">아침 햇살</span></summary>
+        <summary><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="14.9" cy="8.5" r="3.1" fill="#e8c684" fill-opacity=".34"/><path d="M14.9 2.5v1.3"/><path d="M19.7 3.8l-.9.9"/><path d="M20.9 8.5h1.3"/><path d="M17.2 19.6H8.8a6.2 6.2 0 1 1 5.95-7.96h2.45a3.98 3.98 0 1 1 0 7.96Z" fill="#ccae88" fill-opacity=".28"/></svg>날씨/시간대 <span class="dd-acc-sum" id="sumWx">아침 햇살</span></summary>
         <div class="dd-acc-body">
           <div class="dd-radio-grid" role="radiogroup" aria-label="날씨와 시간대">
             <label class="dd-radio"><input type="radio" name="dd-wx" value="morning" checked><span>아침 햇살</span></label>
@@ -2958,14 +2998,14 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
         </div>
       </details>
       <details class="dd-acc" id="accMood">
-        <summary>🪟 분위기 <span class="dd-acc-sum" id="sumMood">창문 닫힘</span></summary>
+        <summary><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="4" width="16" height="16" rx="3.2" fill="#ccae88" fill-opacity=".28"/><path d="M12 4v16"/><path d="M4 12h16"/></svg>분위기 <span class="dd-acc-sum" id="sumMood">창문 닫힘</span></summary>
         <div class="dd-acc-body">
           <div class="dd-switch-row"><span>🪟 창문 열기</span><button class="switch" id="swWindow" type="button" role="switch" aria-checked="false" aria-label="창문 열기"><i aria-hidden="true"></i><span>OFF</span></button></div>
           <div class="dd-switch-row"><span>🌫 집중 블러</span><button class="switch" id="swFocus" type="button" role="switch" aria-checked="false" aria-label="집중 블러"><i aria-hidden="true"></i><span>OFF</span></button></div>
         </div>
       </details>
       <details class="dd-acc" id="accLamp">
-        <summary>💡 조명 <span class="dd-acc-sum" id="sumLamp">꺼짐</span></summary>
+        <summary><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8.7 3.6h6.6l2.6 6.4H6.1l2.6-6.4Z" fill="#e8c684" fill-opacity=".34"/><path d="M12 10v9.6"/><path d="M8.4 20.4h7.2"/></svg>조명 <span class="dd-acc-sum" id="sumLamp">꺼짐</span></summary>
         <div class="dd-acc-body">
           <div class="dd-radio-grid dd-radio-grid-1" role="radiogroup" aria-label="조명 색온도">
             <!-- v6.3 : 조명 순서 꺼짐(0) → 호박 촛불 · 2200K(1) → 따뜻한 전구 · 2700K(2) → 포근한 실내등 · 3200K(3) -->
@@ -2978,7 +3018,7 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
         </div>
       </details>
       <details class="dd-acc" id="accSound">
-        <summary>🎧 소리 조절 <span class="dd-acc-sum" id="sumSound">피아노 · 바람 · 새소리</span></summary>
+        <summary><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.4 14v-1.9a7.6 7.6 0 0 1 15.2 0V14"/><rect x="3.2" y="13.2" width="4.4" height="7.4" rx="2.2" fill="#ccae88" fill-opacity=".28"/><rect x="16.4" y="13.2" width="4.4" height="7.4" rx="2.2" fill="#ccae88" fill-opacity=".28"/></svg>소리 조절 <span class="dd-acc-sum" id="sumSound">피아노 · 바람 · 새소리</span></summary>
         <div class="dd-acc-body">
           <div class="dd-sound-row">
             <div class="dd-sound-head"><span>🎵 배경음악</span><button class="switch" id="swPiano" type="button" role="switch" aria-checked="true" aria-label="배경음악 켜기"><i aria-hidden="true"></i><span>ON</span></button></div>
@@ -3008,7 +3048,7 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
         </div>
       </details>
       <details class="dd-acc" id="accBowl">
-        <summary>🥣 주기적 싱잉볼 <span class="dd-acc-sum" id="sumBowl">끔</span></summary>
+        <summary><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.2 12.6h15.6a7.8 7.8 0 0 1-15.6 0Z" fill="#ccae88" fill-opacity=".28"/><path d="M3 12.6h18"/><path d="M9.4 9c-.9-1 .7-1.9 0-3.1"/><path d="M14.4 8.9l1.9-3.2"/></svg>주기적 싱잉볼 <span class="dd-acc-sum" id="sumBowl">끔</span></summary>
         <div class="dd-acc-body">
           <div class="dd-radio-grid" role="radiogroup" aria-label="주기적 싱잉볼">
             <label class="dd-radio"><input type="radio" name="dd-bowl" value="0" checked><span>끔</span></label>
@@ -3023,7 +3063,7 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
         </div>
       </details>
       <details class="dd-acc" id="accTimer">
-        <summary>⏳ 머물 시간</summary>
+        <summary><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.6 4.4h10.8c0 3.2-1.7 5.3-5.4 7.3 3.7 2 5.4 4.1 5.4 7.3H6.6c0-3.2 1.7-5.3 5.4-7.3-3.7-2-5.4-4.1-5.4-7.3Z" fill="#ccae88" fill-opacity=".28"/><path d="M4.8 4.2h14.4"/><path d="M4.8 19.8h14.4"/></svg>머물 시간</summary>
         <div class="dd-acc-body">
           <div class="dd-timer-presets" role="group" aria-label="타이머 시간 선택">
             <button class="dd-mini" type="button" data-min="15">15분</button>
@@ -3052,13 +3092,21 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
           </div>
         </div>
       </details>
+      <!-- v6.6.4 : 모바일 `넓게 보기` — 원본 구도 ↔ 넓게 보기(좌우로 잘린 커튼까지 편하게 패닝) -->
+      <section class="dd-sec dd-wide" id="ddWideSec">
+        <div class="dd-switch-row dd-wide-row">
+          <span class="dd-wide-label"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h16"/><path d="M7.2 8.8 4 12l3.2 3.2"/><path d="M16.8 8.8 20 12l-3.2 3.2"/></svg><span>넓게 보기</span></span>
+          <button class="switch" id="swWide" type="button" role="switch" aria-checked="false" aria-label="넓게 보기"><i aria-hidden="true"></i><span>OFF</span></button>
+        </div>
+        <p class="dd-sub-note dd-wide-note" id="wideNote">좌우로 잘린 커튼까지 한눈에 담고, 밀어서 구경해요.</p>
+      </section>
       <section class="dd-sec dd-quick">
         <!-- v6.0 : 운영자의 작은 편지 옆 💌 마음 남기기(익명 피드백) -->
         <div class="dd-quick-row">
-          <button class="dd-link" id="drawerLetterBtn" type="button"><i class="dd-ico ico-note" aria-hidden="true"></i> 운영자의 작은 편지</button>
-          <button class="dd-link" id="drawerFeedbackBtn" type="button"><i class="dd-ico ico-letter" aria-hidden="true"></i> 마음 남기기</button>
+          <button class="dd-link dd-link-ico" id="drawerLetterBtn" type="button"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="3.6" width="14" height="16.8" rx="2.6" fill="#ccae88" fill-opacity=".28"/><path d="M8.6 8.4h6.8"/><path d="M8.6 12h6.8"/><path d="M8.6 15.6h4.2"/></svg><span>운영자의 작은 편지</span></button>
+          <button class="dd-link dd-link-ico" id="drawerFeedbackBtn" type="button"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.4" y="5.4" width="17.2" height="13.2" rx="2.4" fill="#ccae88" fill-opacity=".28"/><path d="M4.4 7.2 12 12.8l7.6-5.6"/></svg><span>마음 남기기</span></button>
         </div>
-        <button class="dd-link" id="drawerArchiveBtn" type="button"><i class="dd-ico ico-drawer" aria-hidden="true"></i> 내 마음 서랍</button>
+        <button class="dd-link dd-link-ico" id="drawerArchiveBtn" type="button"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="4.6" width="16" height="14.8" rx="2.6" fill="#ccae88" fill-opacity=".28"/><path d="M4 9.8h16"/><path d="M9.8 13.8h4.4"/></svg><span>내 마음 서랍</span></button>
       </section>
       <!-- v5.9 : '홈 화면에 추가' 안내 옆 설치 전 서랍 내보내기 (브라우저와 홈 화면 앱 저장소 분리 안내) -->
       <!-- v6.3 : 설치 안내 문구·버튼 — `앱처럼` · 홈 화면 앱 기록 분리 경고 · `서랍 백업하기` -->
@@ -3391,7 +3439,7 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
   </div>
 
   <footer id="siteFoot" class="site-foot" aria-label="저작권 및 버전">
-    <span class="site-foot-copy">© 2026 무늬셜 · v6.6.3 · 풍경·음악 AI 활용</span>
+    <span class="site-foot-copy">© 2026 무늬셜 · v6.6.4 · 풍경·음악 AI 활용</span>
     <button id="introReplayBtn" class="site-foot-link" type="button" aria-label="입장 인트로 다시 보기"><span>인트로 다시 보기</span></button>
   </footer>
 
@@ -3477,7 +3525,7 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
   <!-- v5.8 : #26 첫 방문 안내 팝업 + 무음 자동 가이드 투어 -->
   <div id="tourAsk" class="tour-ask" hidden role="dialog" aria-modal="true" aria-labelledby="tourAskTitle">
     <div class="tour-ask-card">
-      <div class="tour-ask-mark" aria-hidden="true">🍊</div>
+      <div class="tour-ask-mark" aria-hidden="true"><img src="assets/logo-badge.png?v=663" alt="" width="48" height="48" draggable="false"></div>
       <h2 id="tourAskTitle" class="tour-ask-title">이곳에 처음 오셨나요?</h2>
       <p class="tour-ask-desc">처음이시면 버튼과 공간을 하나씩 짧게 짚어 드릴게요. 소리는 나지 않아요.</p>
       <div class="tour-ask-actions">
@@ -5040,7 +5088,9 @@ function createArtStage() {
   let sharePortraitOn = false;
   /* v6.6.1 : 세로 실사 구도(v13 fountain 756×1344) 한 장을 object-fit: cover 처럼 배치 — 상하 확장(tall) 없음 · 착석 줌·패닝 없음 */
   function shareVertLayout(w, h) {
-    const sc = Math.max(w / SHARE_VERT_IW, h / SHARE_VERT_IH);
+    let sc = Math.max(w / SHARE_VERT_IW, h / SHARE_VERT_IH);
+    /* v6.6.4 : 넓게 보기 — 세로 실사 구도도 0.72배로 낮춰 좌우 커튼 레이어까지 한 화면에 들어오게 */
+    if (state.wideView) sc = sc * 0.72;
     const dw = SHARE_VERT_IW * sc, dh = SHARE_VERT_IH * sc;
     return { s: sc, dw: dw, dh: dh, ox: (w - dw) / 2, oy: (h - dh) / 2, w: w, h: h };
   }
@@ -5205,11 +5255,19 @@ function createArtStage() {
 
   /* v5.4 : 장면별 창문 유리 영역을 fx 캔버스에 전달 (빗줄기·반딧불이 유리 안쪽 마스킹) */
   function syncFxGlass() {
-    const meta = (curKey === 'share' && isNarrowSharePortrait()) ? shareVertMeta() : (ART_SCENES[curKey] || ART_SCENES.wW);
-    const box = {
-      l: parseFloat(frame.style.left) || 0, t: parseFloat(frame.style.top) || 0,
-      w: parseFloat(frame.style.width) || window.innerWidth, h: parseFloat(frame.style.height) || window.innerHeight
-    };
+    const shareP = (curKey === 'share' && isNarrowSharePortrait());
+    const meta = shareP ? shareVertMeta() : (ART_SCENES[curKey] || ART_SCENES.wW);
+    let box;
+    if (shareP && state.wideView) {
+      /* v6.6.4 : 넓게 보기 쉐어 세로 — 세로 구도의 실제 배치 박스 기준으로 유리 영역 클립 */
+      const lay = shareVertLayout(layoutW || window.innerWidth, layoutH || window.innerHeight);
+      box = { l: lay.ox, t: lay.oy, w: lay.dw, h: lay.dh };
+    } else {
+      box = {
+        l: parseFloat(frame.style.left) || 0, t: parseFloat(frame.style.top) || 0,
+        w: parseFloat(frame.style.width) || window.innerWidth, h: parseFloat(frame.style.height) || window.innerHeight
+      };
+    }
     fx.setGlass(meta.glass || null, box);
   }
 
@@ -5233,6 +5291,7 @@ function createArtStage() {
     }
     stage.setAttribute('data-scene', id);
     document.body.setAttribute('data-art-scene', id);
+    try { syncWideBackdrop(); } catch (e) {}
     document.body.classList.remove('scene-study', 'scene-willow', 'scene-canola', 'scene-share');
     document.body.classList.add('scene-' + meta.space);
     panX = 0;   /* v5.8 : 테마가 바뀌면 좌우 패닝 위치 초기화 */
@@ -5327,9 +5386,22 @@ function createArtStage() {
     try { return curKey === 'share' && window.matchMedia && window.matchMedia('(max-width: 640px) and (orientation: portrait)').matches; } catch (e) { return false; }
   }
   let layoutW = 0, layoutH = 0;
+  /* v6.6.4 : 넓게 보기 배경(블러) — 지금 장면의 대표 이미지를 부드럽게 깔아 준다 */
+  function syncWideBackdrop() {
+    const bgEl = $('artWideBg'); if (!bgEl) return;
+    let src = '';
+    try {
+      if (curKey === 'share' && isNarrowSharePortrait()) src = 'assets/window_share_vert.jpg';
+      else { const im = slides[curKey] ? slides[curKey].querySelector('img') : null; src = im ? (im.getAttribute('src') || '') : ''; }
+    } catch (e) {}
+    if (!src) return;
+    const url = 'url("' + src.replace(/"/g, '') + '")';
+    if (bgEl.__wideSrc !== url) { bgEl.__wideSrc = url; bgEl.style.backgroundImage = url; }
+  }
   function layoutFrame(w, h) {
     w = w || window.innerWidth; h = h || window.innerHeight;
     layoutW = w; layoutH = h;
+    try { syncWideBackdrop(); } catch (e) {}
     const nowPortrait = isNarrowSharePortrait();
     if (nowPortrait !== sharePortraitOn || document.body.classList.contains('share-portrait') !== nowPortrait) {
       sharePortraitOn = nowPortrait;
@@ -5364,19 +5436,22 @@ function createArtStage() {
     frame.style.transform = '';
     frame.style.transformOrigin = '50% 50%';
     const s = Math.max(w / ART_IW, h / ART_IH);
-    const fw = ART_IW * s, fh = ART_IH * s;
+    /* v6.6.4 : 넓게 보기 — 세로(폰)는 0.68배로 낮춰 좌우 커튼까지 보이게, 가로는 원본 16:9 전체가 들어오는 비율(contain)까지 */
+    let wideK = 1;
+    if (state.wideView) wideK = (h >= w) ? 0.68 : Math.min(1, Math.min(w / ART_IW, h / ART_IH) / s);
+    const fw = ART_IW * s * wideK, fh = ART_IH * s * wideK;
     frame.style.width = fw.toFixed(1) + 'px';
     frame.style.height = fh.toFixed(1) + 'px';
     let left = (w - fw) / 2;
     try {
-      if (curKey === 'wW' && fw > w && window.matchMedia && window.matchMedia('(max-width: 600px) and (orientation: portrait)').matches) left -= fw * 0.04;
+      if (!state.wideView && curKey === 'wW' && fw > w && window.matchMedia && window.matchMedia('(max-width: 600px) and (orientation: portrait)').matches) left -= fw * 0.04;
       /* v5.7.1 : 청보리(wM) 좁은 세로 모바일 — 가운데 크롭에선 오른쪽 큰 나무가 잘렸다.
        *          크롭 기준점을 이미지 가로 67% 지점으로 옮겨 붉은 지붕 + 노란 차 + 큰 나무가 함께 보이게 한다. */
-      if (curKey === 'wM' && fw > w && window.matchMedia && window.matchMedia('(max-width: 640px) and (orientation: portrait)').matches) {
+      if (!state.wideView && curKey === 'wM' && fw > w && window.matchMedia && window.matchMedia('(max-width: 640px) and (orientation: portrait)').matches) {
         left = w / 2 - WM_PORTRAIT_ANCHOR * fw;
       }
       /* v6.6.1 : 야외 유채꽃밭 좁은 세로 모바일 — 테이블·머그컵·둥근 원목 의자가 화면에 들어오도록 크롭 기준점을 왼쪽(≈19%)으로 */
-      if (curKey === 'canola' && fw > w && window.matchMedia && window.matchMedia('(max-width: 640px) and (orientation: portrait)').matches) {
+      if (!state.wideView && curKey === 'canola' && fw > w && window.matchMedia && window.matchMedia('(max-width: 640px) and (orientation: portrait)').matches) {
         left = w / 2 - CANOLA_PORTRAIT_ANCHOR * fw;
       }
     } catch (e) {}
@@ -5425,6 +5500,7 @@ function createArtStage() {
     hitLampAt: hitLampAt, projectLampAnchor: projectLampAnchor, lampScreenPoint: lampScreenPoint,
     setPanX: setPanX, getPan: getPan, panBy: function (dx) { return setPanX(panX + (Number(dx) || 0)); },
     shareReframe: function () { try { applyShareSeatedZoom(); } catch (e) {} },
+    wideChanged: function () { try { syncWideBackdrop(); } catch (e) {} },
     setReward: function () {},
     getState: function () {
       return { space: S.space, windowDir: S.windowDir, weather: S.weather, lampLevel: S.lampLevel, windowOpen: S.windowOpen, switching: S.switching, scene: S.scene, fx: fx.getState(), pan: getPan() };
@@ -5456,7 +5532,7 @@ window.DDODDOT_FIREBASE_CONFIG = window.DDODDOT_FIREBASE_CONFIG || {
 };
 
 const ROOM = { NAME: 'main', MAX_SEATED: 70, MAX_QUEUE: 10, STALE_MS: 10 * 60 * 1000, HEARTBEAT_MS: 20000, SDK: 'https://www.gstatic.com/firebasejs/10.12.0/' };
-const ROOM_BASE_TITLE = '또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.3';
+const ROOM_BASE_TITLE = '또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.4';
 const ROOM_READY_TITLE = '입장 가능! — 또똣모먼트';
 
 /* v6.5 : 수동 차단 — Firebase banned/{uid} 가 true 일 때만 입장·피드백을 막는다 (자동 차단 없음 · 운영자가 콘솔에서 직접 등록) */
@@ -6111,7 +6187,7 @@ const LS_KEYS = {
   heartDay: 'ddoddot_heart_day_v1', heartLiked: 'pilssa.hall.v2.heartLiked'
 };
 const SEEN_VERSION_KEY = 'pilssa_seen_version';
-const APP_VERSION = 'v6.6.3';
+const APP_VERSION = 'v6.6.4';
 const SEAT_KEY = 'ddoddot_seat_v1';
 const WIND_RESET_KEY = 'ddoddot_wind_off_v52';
 const LAMP_HINT_KEY = 'ddoddot_lamp_hint_v58';
@@ -6343,6 +6419,8 @@ const state = {
   weatherManual: !!(readSeenVersion() === APP_VERSION && _prefs.weatherManual === true && WEATHERS[_prefs.weather]),
   focus: !!_prefs.focus,
   windowOpen: !!_prefs.windowOpen,
+  /* v6.6.4 : 모바일 `넓게 보기` — 원본 구도(cover) ↔ 넓게 보기(좌우 커튼까지 편히 패닝) · 이 기기에 기억 */
+  wideView: (function () { try { return localStorage.getItem('ddoddot_wide_view_v664') === '1'; } catch (e) { return false; } })(),
   lampLevel: _lampInit.level,
   shareSeat: (function () { try { const v = parseInt(localStorage.getItem(SEAT_KEY), 10); return (v >= 1 && v <= 6) ? v : 0; } catch (e) { return 0; } })(),
   lastOutdoor: 'willow',
@@ -7105,9 +7183,9 @@ function updateDrawerSums() {
   if (ss) {
     /* v6.5 : 요약 텍스트 이모지 중복 제거 — 대표 아이콘은 summary 라벨 하나만 남기고 값은 텍스트로 */
     const grp = spaceGroupOf(state.space);
-    if (grp === 'indoor') { const w = WINDOWS[state.windowDir]; ss.textContent = '· 실내 (창가)' + (w ? ' · ' + w.name : ''); }
-    else if (grp === 'outdoor') { const sp0 = SPACES[state.space]; ss.textContent = '· 야외 · ' + sp0.name; }
-    else ss.textContent = '· 쉐어 테이블' + (state.shareSeat ? ' · ' + state.shareSeat + '번 자리' : '');
+    if (grp === 'indoor') { const w = WINDOWS[state.windowDir]; ss.textContent = '실내 (창가)' + (w ? ' · ' + w.name : ''); }
+    else if (grp === 'outdoor') { const sp0 = SPACES[state.space]; ss.textContent = '야외 · ' + sp0.name; }
+    else ss.textContent = '쉐어 테이블' + (state.shareSeat ? ' · ' + state.shareSeat + '번 자리' : '');
   }
   const wx = WEATHERS[state.weather]; const sx = $('sumWx'); if (sx && wx) sx.textContent = wx.label;
   const sm = $('sumMood'); if (sm) sm.textContent = (state.windowOpen ? '창문 열림' : '창문 닫힘') + (state.focus ? ' · 집중 블러' : '');
@@ -7296,6 +7374,7 @@ function syncDrawerUI() {
   document.querySelectorAll('input[name="dd-bowl"]').forEach(function (r) { r.checked = (parseInt(r.value, 10) === state.bowlMin); });
   setSwitchEl($('swWindow'), state.windowOpen);
   setSwitchEl($('swFocus'), state.focus);
+  setSwitchEl($('swWide'), !!state.wideView);
   syncSoundUI();
   syncTimerUI();
   updateDrawerSums();
@@ -9877,6 +9956,8 @@ function initDrawerUI() {
   });
   $('swWindow').addEventListener('click', function () { try { sound.resume(); } catch (e) {} setWindowOpenUI(!state.windowOpen); });
   $('swFocus').addEventListener('click', function () { setFocusUI(!state.focus); });
+  /* v6.6.4 : 모바일 넓게 보기 토글 */
+  const swWideEl = $('swWide'); if (swWideEl) swWideEl.addEventListener('click', function () { try { sound.resume(); } catch (e) {} setWideViewUI(!state.wideView); });
   $('drawerLetterBtn').addEventListener('click', function () { close(); openLetter(); });
   $('drawerArchiveBtn').addEventListener('click', function () { close(); openArchive('drawer'); });
   document.querySelectorAll('.dd-timer-presets .dd-mini[data-min]').forEach(function (b) {
@@ -10086,6 +10167,33 @@ function panNudge() {
     else { panNudgeActive = false; panNudgeRaf = 0; try { api3d.setPanX(startX); } catch (e) {} }
   }
   panNudgeRaf = requestAnimationFrame(frame);
+}
+
+/* v6.6.4 : `넓게 보기` — 원본 구도(cover) ↔ 넓게 보기(좌우 커튼까지 한눈에 + 부드러운 좌우 패닝) */
+function showPanHintNow() {
+  const el = $('panHint'); if (!el) return;
+  el.hidden = false; el.classList.remove('fading');
+  markPanHintSeen();
+  try { syncMobileTopSpacing(); } catch (e) {}
+  if (panHintTimer) clearTimeout(panHintTimer);
+  panHintTimer = setTimeout(function () { panHintTimer = 0; hidePanHint(); }, 4600);
+  try { panNudge(); } catch (e) {}
+}
+function setWideViewUI(on, opts) {
+  opts = opts || {};
+  on = !!on;
+  state.wideView = on;
+  try { localStorage.setItem('ddoddot_wide_view_v664', on ? '1' : '0'); } catch (e) {}
+  document.body.classList.toggle('wide-view', on);
+  setSwitchEl($('swWide'), on);
+  if (api3d) {
+    try { if (api3d.setPanX) api3d.setPanX(0); } catch (e) {}
+    try { api3d.resize(window.innerWidth, window.innerHeight); } catch (e) {}
+    try { if (api3d.wideChanged) api3d.wideChanged(); } catch (e) {}
+  }
+  if (opts.silent) return;
+  if (on) { try { showPanHintNow(); } catch (e) {} toast('넓게 보기 — 좌우로 밀어 커튼을 구경해 보세요', 2000); }
+  else toast('원본 구도로 돌아왔어요', 1500);
 }
 
 /* ============================================================
@@ -10391,8 +10499,11 @@ function applyInitialUI() {
   document.querySelectorAll('input[name="dd-wx"]').forEach(function (r) { r.checked = r.value === state.weather; });
   document.body.classList.toggle('focus-mode', state.focus);
   document.body.classList.toggle('window-open', state.windowOpen);
+  /* v6.6.4 : 넓게 보기 상태 복원 */
+  document.body.classList.toggle('wide-view', !!state.wideView);
   setSwitchEl($('swWindow'), state.windowOpen);
   setSwitchEl($('swFocus'), state.focus);
+  setSwitchEl($('swWide'), !!state.wideView);
   applyLampUI();
   /* v5.9 : 새로고침 뒤에도 문장 수집 초안 복원 */
   const dcol0 = getDraft('collect');
@@ -10430,20 +10541,14 @@ function returningGreetingLine() {
   return '늦은 밤에도 어서 오세요 — 천천히 쉬어 가세요';
 }
 let introReplayBusy = false;
+let introReplayHook = null;   /* v6.6.4 : initGate 가 채운다 — 진짜 첫 대문으로 되돌아가는 훅 */
 function playIntroReplay() {
-  const ov = $('introReplay'); if (!ov || introReplayBusy) return;
-  const w = window.innerWidth || 390, h = window.innerHeight || 844;
-  const wide = w >= h * 1.15;
-  const bg = $('introReplayBg'), fg = $('introReplayFg');
-  if (bg) bg.src = wide ? 'assets/entrance_sky_wide.jpg' : 'assets/entrance_sky_vert.jpg';
-  if (fg) fg.src = wide ? 'assets/entrance_fg_wide.webp' : 'assets/entrance_fg_vert.webp';
-  introReplayBusy = true;
-  ov.hidden = false; ov.classList.remove('playing', 'fading');
-  void ov.offsetWidth;
-  ov.classList.add('playing');
-  try { sound.ensure(); sound.resume(); if (state.sound.master) sound.enterDoor(5); } catch (e) {}
-  setTimeout(function () { ov.classList.add('fading'); }, 640);
-  setTimeout(function () { ov.hidden = true; ov.classList.remove('playing', 'fading'); introReplayBusy = false; }, 1560);
+  /* v6.6.4 : 빈 집 사진만 번쩍 띄우던 오버레이 재생을 없애고,
+   *          제목·환영 문구·지붕 마스크·`문 열고 들어가기` 버튼이 있는 진짜 첫 대문 화면으로 돌아간다.
+   *          사용자가 `문 열고 들어가기`를 누르면 첫 방문과 같은 풀 줌인 + 또각또각 발소리 5걸음이 끝까지 재생되고,
+   *          이미 입장해 있던 공간·작성 중 상태는 그대로 유지된다. */
+  if (!state.entered || introReplayBusy) return;
+  if (typeof introReplayHook === 'function') { try { introReplayHook(); } catch (e) {} }
 }
 function enterSanctuary(opts) {
   opts = opts || {};
@@ -10930,6 +11035,7 @@ function initGate() {
     else enterAndOpenDoor();
   }
   function checkDoorAndGo() {
+    if (introReplayBusy) { replayOpenDoor(); return; }
     if (opening || doorChecking) return;
     doorChecking = true;
     /* v6.6 : 클릭(사용자 제스처) 안에서 오디오를 먼저 깨워 둔다 — 발소리·피아노가 언락 지연 없이 시작되게 */
@@ -11007,8 +11113,9 @@ function initGate() {
     walkIn.hidden = true;
   }
   function removeGateLater(delay) {
+    /* v6.6.4 : 입장 후에도 대문 DOM 을 남겨 두고 `dd-gate-away` 로 숨긴다 — `인트로 다시 보기` 가 같은 대문을 다시 보여 줄 수 있게 */
     if (!gate) return;
-    setTimeout(function () { if (gate.parentNode) gate.parentNode.removeChild(gate); }, delay);
+    setTimeout(function () { gate.classList.add('dd-gate-away'); }, delay);
   }
   /* 기존 나무문 열림 애니메이션 — 영상 실패·자동재생 차단·모션 최소화 시 즉시 폴백 */
   function doorFallback() {
@@ -11072,10 +11179,47 @@ function initGate() {
     }
   }
   if (walkInSkip) walkInSkip.addEventListener('click', function () { if (walkState === 'walking') finishWalk(); });
-  document.addEventListener('keydown', function (e) { if (e.key !== 'Escape') return; if (walkState === 'walking') finishWalk(); const sh = $('ddInstallSheet'); if (sh && !sh.hidden) sh.hidden = true; });
+  document.addEventListener('keydown', function (e) { if (e.key !== 'Escape') return; if (introReplayBusy) { if (opening) endIntroReplay(); return; } if (walkState === 'walking') finishWalk(); const sh = $('ddInstallSheet'); if (sh && !sh.hidden) sh.hidden = true; });
   /* v6.6 : 입장 영상(walk_in.mp4)은 기본 입장 동선에서 제외 — 미리 받지 않는다 (파일은 호환용으로 남겨 둠) */
   function preloadWalkIn() { /* no-op */ }
   preloadWalkIn();
+  /* v6.6.4 : `인트로 다시 보기` — 진짜 첫 대문으로 복귀 → `문 열고 들어가기` 클릭 시 첫 방문과 같은 풀 줌인 + 발소리 5걸음 */
+  function resetGateForReplay() {
+    clearWalkTimers();
+    if (doorLeadTimer) { clearTimeout(doorLeadTimer); doorLeadTimer = 0; }
+    opening = false; doorChecking = false; walkState = 'idle';
+    const sh = $('ddInstallSheet'); if (sh) sh.hidden = true;
+    gate.classList.remove('dd-gate-away', 'dd-gate-entering', 'dd-door-opening', 'dd-intro-zoom', 'dd-intro-zoom-quick', 'dd-gate-leaving');
+    try { window.__DD_GATE_ACTIVE__ = true; } catch (e) {}
+    introReplayBusy = true;
+    try { layoutGate(); } catch (e) {}
+    try { if (document.documentElement.classList.contains('dd-entered')) { /* 입장 상태 표시는 유지 */ } } catch (e) {}
+  }
+  function endIntroReplay() {
+    clearWalkTimers();
+    if (doorLeadTimer) { clearTimeout(doorLeadTimer); doorLeadTimer = 0; }
+    opening = false; doorChecking = false; walkState = 'done';
+    gate.classList.remove('dd-door-opening', 'dd-intro-zoom', 'dd-intro-zoom-quick', 'dd-gate-entering', 'dd-gate-leaving');
+    gate.classList.add('dd-gate-away');
+    introReplayBusy = false;
+    try { window.__DD_GATE_ACTIVE__ = false; } catch (e) {}
+  }
+  function replayOpenDoor() {
+    if (!introReplayBusy || opening) return;
+    opening = true;
+    walkState = 'walking';
+    try { window.__DD_GATE_ACTIVE__ = false; } catch (e) {}
+    /* 사용자 클릭 제스처 안에서 오디오 언락 — 첫 방문과 같은 `또각또각` 5걸음 */
+    try { sound.ensure(); sound.resume(); if (state.sound.master) sound.enterDoor(5); } catch (e) { console.warn('[pilssa] replay audio', e); }
+    gate.classList.add('dd-door-opening');
+    doorLeadTimer = setTimeout(function () { doorLeadTimer = 0; gate.classList.add('dd-intro-zoom'); }, 150);
+    clearWalkTimers();
+    walkTimers.push(setTimeout(function () { endIntroReplay(); }, 1480 + 220));
+    setTimeout(function () { if (state.entered) toast('또똣모먼트에 오신 걸 환영해요', 1800); }, 1900);
+    setTimeout(function () { try { showDrawerHint(); } catch (e) {} }, 2950);
+  }
+  introReplayHook = resetGateForReplay;
+
   function enterAndOpenDoor() {
     if (opening) return; opening = true;
     try { window.__DD_GATE_ACTIVE__ = false; } catch (e) {}
@@ -11474,7 +11618,7 @@ window.PilssaDebug = {
     const toastEl = $('toast');
     return {
       version: APP_VERSION, introSeen: introSeenBefore(), introKeyStored: (function () { try { return localStorage.getItem(INTRO_SEEN_KEY); } catch (e) { return null; } })(),
-      replayVisible: !!($('introReplay') && !$('introReplay').hidden), replayPlaying: !!($('introReplay') && $('introReplay').classList.contains('playing')),
+      replayVisible: !!introReplayBusy, replayPlaying: !!(introReplayBusy && gate.classList.contains('dd-intro-zoom')),
       walkInHidden: !!($('walkIn') ? $('walkIn').hidden : true), gatePresent: !!$('ddGate'),
       bodyClass: document.body.className,
       sharePortrait: document.body.classList.contains('share-portrait'), space: state.space, shareSeat: state.shareSeat,
@@ -11524,6 +11668,37 @@ window.PilssaDebug = {
       curtains: (function () { const cl = document.querySelector('.share-vert-curtain.cl'), cr = document.querySelector('.share-vert-curtain.cr'); const g = function (e) { return e ? { anim: getComputedStyle(e).animationName, tf: getComputedStyle(e).transform, rect: (function () { const r = e.getBoundingClientRect(); return { l: Math.round(r.left), t: Math.round(r.top), w: Math.round(r.width), h: Math.round(r.height) }; })() } : null; }; return { state: document.body.classList.contains('window-open') ? 'open' : 'closed', cl: g(cl), cr: g(cr) }; })(),
       canola: (function () { const img = document.querySelector('.art-slide[data-scene="canola"] img'); const amb = document.querySelector('.canola-ambient'); const r = img ? img.getBoundingClientRect() : null; return { scene: document.body.getAttribute('data-art-scene'), videoEl: !!$('videoCanola'), imgSrc: img ? img.getAttribute('src') : '', imgRect: r ? { l: Math.round(r.left), t: Math.round(r.top), w: Math.round(r.width), h: Math.round(r.height) } : null, ambient: !!amb && getComputedStyle(amb).display !== 'none', ambientCount: amb ? amb.children.length : 0, steam: (sbr && cup) ? { w: Math.round(sbr.width), h: Math.round(sbr.height), hRatioToCup: +(sbr.height / cup.h).toFixed(3), top: Math.round(sbr.top), bottom: Math.round(sbr.bottom), cupTop: Math.round(cup.top), cx: Math.round(sbr.left + sbr.width / 2), cupCx: Math.round(cup.cx) } : null }; })(),
       footText: ($('siteFoot') || {}).innerText || ''
+    };
+  },
+  /* v6.6.4 : 인트로 다시 보기(진짜 대문) · 넓게 보기 · 드로어 SVG 아이콘/명조 타이포 · 소개 카드 뜻 줄 · 첫 방문 로고 · 헤더 말줄임표 점검용 */
+  v664: function () {
+    const g = $('ddGate');
+    const sub = document.querySelector('.brand-badge .brand-sub');
+    const dd = $('ddDrawer');
+    return {
+      version: APP_VERSION,
+      wide: !!state.wideView, bodyWide: document.body.classList.contains('wide-view'),
+      frame: (function () { const f = $('artFrame'); const r = f ? f.getBoundingClientRect() : null; return r ? { l: Math.round(r.left), t: Math.round(r.top), w: Math.round(r.width), h: Math.round(r.height) } : null; })(),
+      pan: (api3d && api3d.getPan) ? api3d.getPan() : null,
+      sharePortrait: document.body.classList.contains('share-portrait'),
+      vertLayer: (function () { const v = $('shareVertLayer'); const r = v ? v.getBoundingClientRect() : null; return r ? { l: Math.round(r.left), t: Math.round(r.top), w: Math.round(r.width), h: Math.round(r.height), disp: getComputedStyle(v).display } : null; })(),
+      wideBg: (function () { const b = $('artWideBg'); return b ? { op: getComputedStyle(b).opacity, img: b.style.backgroundImage } : null; })(),
+      gate: g ? { away: g.classList.contains('dd-gate-away'), zoom: g.classList.contains('dd-intro-zoom'), doorOpen: g.classList.contains('dd-door-opening'), display: getComputedStyle(g).display, opacity: getComputedStyle(g).opacity,
+        titleVisible: (function () { const t = $('ddGateTitle'); const r = t ? t.getBoundingClientRect() : null; return r ? (r.width > 0 && r.top >= 0 && r.bottom <= innerHeight) : false; })(),
+        doorBtn: (function () { const d = $('ddDoorBtn'); const r = d ? d.getBoundingClientRect() : null; return r ? { l: Math.round(r.left), t: Math.round(r.top), w: Math.round(r.width), h: Math.round(r.height) } : null; })() } : null,
+      replayBusy: !!introReplayBusy,
+      iconCount: document.querySelectorAll('.dd-acc > summary .dd-svg').length + document.querySelectorAll('.dd-quick .dd-link-ico .dd-svg').length,
+      accFont: (function () { const sm = document.querySelector('.dd-acc > summary'); return sm ? getComputedStyle(sm).fontFamily : null; })(),
+      accSumFont: (function () { const s2 = $('sumSpace'); return s2 ? getComputedStyle(s2).fontFamily + ' | ' + s2.textContent : null; })(),
+      linkFont: (function () { const b = $('drawerLetterBtn'); return b ? getComputedStyle(b).fontFamily : null; })(),
+      headFont: (function () { const h = document.querySelector('.dd-drawer-head'); return h ? getComputedStyle(h).fontFamily : null; })(),
+      sumTexts: { space: ($('sumSpace') || {}).textContent, wx: ($('sumWx') || {}).textContent },
+      drawerOpen: dd ? !dd.hidden : false,
+      subClipped: sub ? (sub.scrollWidth > sub.clientWidth + 0.5) : null,
+      subShown: sub ? getComputedStyle(sub).display !== 'none' : null,
+      meaning: (document.querySelector('.brand-story-meaning') || {}).textContent || '',
+      tourMark: (function () { const im = document.querySelector('.tour-ask-mark img'); return im ? { src: im.getAttribute('src'), w: Math.round(im.getBoundingClientRect().width), h: Math.round(im.getBoundingClientRect().height) } : null; })(),
+      foot: ($('siteFoot') || {}).innerText || ''
     };
   }
 };
