@@ -13,8 +13,9 @@
 
 <!--
   ============================================================
-  또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.2
+  또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.3
   "설정은 숨기고, 오직 머뭄만!"
+  · v6.6.3: 헤더 로고 안 B(앱 아이콘 D를 안고 있는 귤 타일 `assets/logo-badge.png`을 좌측 3줄 높이 통합 로고로 · 배지 소개 줄 정리) · 내 마음 서랍 카드덱 → 삼성 브라우저 탭 목록식 세로 스택(겹겹이 쌓임 · 스크롤·드래그·관성·스냅 · 위치따라 scale·opacity·그림자 · 클릭 시 1080×1080 미리보기) · 하단 카피라이트 인트로처럼 연하게 · footer v6.6.3 · sw 캐시 v663
   · v6.6.2: 청보리(wM) 닫힘 영상(assets/window_M_closed.mp4)을 v6.4 잔잔한 버전으로 복구(frame step diff avg 0.069 · v6.5.1/v6.6.1 0.269 과한 울렁거림 제거) · 캐시 버스터 ?v=651 → ?v=662 · sw 캐시 v662
   · v6.6.1: 쉐어 테이블 세로 구도 최종 시안(v13 fountain 756×1344 · 천장 ~30% 균형 · 상하 확장 제거 후 object-fit: cover) + 커튼 레이어 v13 재추출(깨끗한 좌우 창가 경계 · 닫힘 정적 / 열림 살랑임) · 1.36배 착석 줌·패닝 완전 제거 · 자리 온기 광원 74px(~60%)로 축소·은은하게(의자·`내 자리` 배지 가리지 않음)·자리 변경은 이전 자리 페이드아웃→새 자리 제자리 0.6s 페이드인 · 6석 좌표 v13 의자에 정렬 · 다른 사람 별칭·상태 라벨 자동 충돌 회피(2번 라벨 겹침 0) · 새로 앉는 순간 6석 공통 1회 링 펄스 + 여린 1회 소리 · 야외 유채꽃밭 새 둥근 원목 의자 실사 구도(영상 미사용) + 컵 높이 이하 아주 낮은 머그컵 김 + 은은한 바람·꽃가루 · sw 캐시 v661
   · v6.6: 입장 전환 — 영상 대신 대문 이미지 Ken Burns 줌인+크로스페이드(1.2~1.5s)로 서재 창가에 안착 · 또각또각 발소리 복구(클릭 직후 sound.enterDoor · 음소거 시 무음) · 재방문 자동 단축(Smart Skip 0.5s · localStorage ddoddot_intro_seen_v66) + 시간대별 짧은 인사 + footer 조용한 `인트로 다시 보기` · 쉐어 테이블 모바일 세로 실사 구도(window_share_vert.jpg 풀블리드·하단 마루 바닥까지 꽉 참) + 커튼 분리 레이어(닫힘 정적 / 열림 부드러운 살랑임) + 자리별 상태(빈 자리·내 자리 온기 광원·타인 자리 광원+찻잔 김+조용한 별칭·상태 `필사 중`·`멍 때리는 중`) + 내 자리 선택 시 부드러운 착석 줌인·패닝(자리 해제 시 전체 뷰 복귀) · 카드덱 파스텔 6종(분홍·버터크림·세이지·하늘·라벤더·피치 코튼지 + 생성/미리보기 색 선택·순환, 기존 카드·백업 100% 호환) + 손끝 실시간 스와이프(위치·회전·투명도 추적) · 우아한 크로스페이드(deckInNext/Prev 삭제) · `마음 한 줄`·`위로 한 줄`에 `손글씨로 카드 쓰기` 연결(1080×1080 파스텔 코튼지 카드로 저장·내 마음 서랍 보관) · 대문 웹폰트 3종(Playfair Display·Hahmlet·Gowun Batang) `assets/fonts/*.woff2` 자체 호스팅 · sw 캐시 v66
@@ -59,7 +60,7 @@
 <meta name="theme-color" content="#FAF6F0">
 <link rel="preload" as="image" href="assets/window_W.jpg">
 <link rel="preload" as="image" href="assets/entrance_door.jpg">
-<title>또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.2</title>
+<title>또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.3</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <!-- v6.6 : 대문 웹폰트 3종(Playfair Display · Hahmlet · Gowun Batang)은 assets/fonts/*.woff2 로 자체 호스팅 (외부 CDN 지연·차단에도 글꼴 유지). 본문·카드용 Noto 폰트만 Google Fonts 사용 -->
@@ -876,16 +877,22 @@ html.dd-gate-returning #ddGateForm { display: none; } /* v6.5 : 입장코드 입
 }
 .topbar > * { pointer-events: auto; min-width: 0; }
 .brand-badge {
-  max-width: min(520px, calc(100vw - 154px));
-  padding: 12px 17px 12px 16px; border-radius: 18px;
+  display: flex; align-items: center; gap: 13px;
+  max-width: min(540px, calc(100vw - 154px));
+  padding: 10px 16px 10px 11px; border-radius: 20px;
   background: rgba(244, 239, 234, 0.80);
   backdrop-filter: blur(12px) saturate(1.06); -webkit-backdrop-filter: blur(12px) saturate(1.06);
   border: 1px solid rgba(255,255,255,.58);
   box-shadow: 0 10px 30px rgba(60,42,24,.20), inset 0 1px 0 rgba(255,255,255,.55);
   color: var(--v4-ink); overflow: visible;
 }
+/* v6.6.3 : 헤더 로고 안 B — 앱 아이콘(D를 안고 있는 귤) 타일이 좌측에서 3줄 높이를 감싼다 */
+.brand-badge .brand-logo { flex: 0 0 auto; display: block; width: 62px; height: 62px; border-radius: 19px; overflow: hidden; background: #f1e7d6; box-shadow: 0 0 0 1px rgba(255,255,255,.72), 0 4px 12px rgba(60,42,24,.20); }
+.brand-badge .brand-logo img { display: block; width: 100%; height: 100%; object-fit: cover; pointer-events: none; -webkit-user-drag: none; }
+.brand-badge .brand-stack { display: flex; flex-direction: column; min-width: 0; flex: 1 1 auto; }
 /* v5.4 : 좌상단 브랜드 — 감귤 포인트(점+잎)가 글자에 가리지 않게 가운데 정렬·바깥 링·여유 확보 */
-.brand-badge .brand-line { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; white-space: normal; overflow: visible; }
+.brand-badge .brand-line { display: flex; align-items: center; gap: 8px; flex-wrap: nowrap; white-space: nowrap; overflow: visible; min-width: 0; }
+.brand-badge .brand-identity { display: none; } /* v6.6.3 : 헤더는 3줄 통합 로고로 정리 (소개 줄은 배지에서 숨김 — 모바일과 동일 기준) */
 .brand-badge .brand-mark { position: relative; width: 12px; height: 12px; align-self: center; flex: 0 0 auto; margin: 0 2px 0 0; overflow: visible;
   box-shadow: 0 0 0 3px rgba(242,160,61,0.22), 0 1px 2px rgba(120,70,20,0.22); }
 .brand-badge .brand-mark::after { content: ""; position: absolute; right: -3px; top: -4px; width: 7px; height: 4px; border-radius: 100% 0 100% 0; background: linear-gradient(135deg, #b4c79a, #88a272); transform: rotate(-18deg); }
@@ -2621,6 +2628,71 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
 .deck-stage.is-dragging .deck-slot { transition: none !important; }
 .deck-stage.is-out .deck-slot.is-center { transition: transform .18s cubic-bezier(.3,.1,.55,1), opacity .18s ease !important; }
 
+/* ============================================================
+ * v6.6.3 — 헤더 로고 안 B(통합 로고 타일) · 세로 스택 카드덱(삼성 브라우저 탭 목록식) · 하단 카피라이트 연하게
+ * ============================================================ */
+/* 0) 헤더 로고 안 B — 폭별 타일 크기·간격 (기본은 위 .brand-badge 블록) */
+@media (max-width: 760px) {
+  .brand-badge { gap: 7px; padding: 6px 10px 6px 6px; }
+  .brand-badge .brand-logo { width: 40px; height: 40px; border-radius: 12px; }
+  .brand-badge .brand-line { gap: 5px; }
+}
+@media (max-width: 400px) {
+  .brand-badge { gap: 5px; padding: 6px 7px 6px 5px; }
+  .brand-badge .brand-logo { width: 34px; height: 34px; border-radius: 11px; }
+  .brand-badge .brand-title { font-size: 18.5px; }
+  .brand-badge .presence { font-size: 11px; }
+}
+@media (max-width: 360px) {
+  .brand-badge { gap: 4px; padding: 5px 6px 6px 4px; }
+  .brand-badge .brand-logo { width: 30px; height: 30px; border-radius: 9px; }
+  .brand-badge .brand-title { font-size: 17px; }
+  .brand-badge .presence { font-size: 10px; }
+  .my-nick { font-size: 10.5px; }
+}
+/* 1) 내 마음 서랍 → 카드덱 : 세로로 겹겹이 쌓인 스택(스크롤·드래그·관성 전환) */
+.deck-view { flex: 0 1 auto; height: clamp(300px, 58dvh, 600px); min-height: 0; display: flex; flex-direction: column; align-items: stretch; padding: 2px 0 8px; overflow: hidden; }
+.deck-view[hidden] { display: none !important; }
+.deck-stack { position: relative; flex: 1 1 auto; min-height: 0; width: 100%; overflow-y: auto; overflow-x: hidden; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; scroll-snap-type: y mandatory; scrollbar-width: none; -ms-overflow-style: none; touch-action: pan-y; -webkit-user-select: none; user-select: none; -webkit-mask-image: linear-gradient(to bottom, transparent 0, rgba(0,0,0,.6) 12px, #000 26px, #000 calc(100% - 26px), rgba(0,0,0,.6) calc(100% - 12px), transparent 100%); mask-image: linear-gradient(to bottom, transparent 0, rgba(0,0,0,.6) 12px, #000 26px, #000 calc(100% - 26px), rgba(0,0,0,.6) calc(100% - 12px), transparent 100%); }
+.deck-stack::-webkit-scrollbar { display: none; width: 0; height: 0; }
+.deck-stack.is-free { scroll-snap-type: none; }
+.deck-stack.is-dragging { cursor: grabbing; }
+.deck-track { position: relative; display: flex; flex-direction: column; align-items: center; }
+.deck-item { position: relative; flex: 0 0 auto; width: 100%; display: flex; align-items: center; justify-content: center; scroll-snap-align: center; }
+.deck-card { position: relative; display: block; width: var(--deck-card, 240px); height: var(--deck-card, 240px); margin: 0; padding: 0; border-radius: 21px; border: 1.5px solid rgba(255,255,255,.92); background: #f4ede2; overflow: hidden; cursor: pointer; touch-action: pan-y; -webkit-user-select: none; user-select: none; transform: translate3d(0,0,0) scale(1); transform-origin: 50% 50%; backface-visibility: hidden; -webkit-backface-visibility: hidden; box-shadow: 0 10px 24px rgba(40,26,12,.16), 0 2px 6px rgba(40,26,12,.12); -webkit-tap-highlight-color: transparent; }
+.deck-card.is-live { will-change: transform, opacity; }
+.deck-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; opacity: 0; transition: opacity .28s ease; pointer-events: none; -webkit-user-drag: none; }
+.deck-card img.on { opacity: 1; }
+.deck-card.is-active { box-shadow: 0 26px 50px rgba(40,26,12,.30), 0 6px 14px rgba(40,26,12,.20); cursor: zoom-in; }
+.deck-tip { flex: 0 0 auto; margin: 5px 12px 0; font: 500 11px/1.4 var(--sans); color: #8a7768; text-align: center; word-break: keep-all; }
+.deck-nav { flex: 0 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 10px; width: min(calc(100% - 24px), 300px); height: 44px; margin: 8px auto 0; padding: 0 7px; border-radius: 999px; background: rgba(255,252,246,.94); border: 1px solid rgba(141,110,99,.22); box-shadow: 0 8px 22px rgba(50,35,20,.16), inset 0 1px 0 rgba(255,255,255,.8); }
+.deck-nav button { width: 36px; height: 36px; flex: 0 0 auto; border: 0; border-radius: 50%; background: rgba(141,110,99,.10); color: #5a4636; font: 700 18px/1 var(--sans); padding: 0; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; -webkit-tap-highlight-color: transparent; }
+.deck-nav button:active { transform: scale(.94); }
+.deck-nav button:disabled { opacity: .35; cursor: default; }
+.deck-idx { flex: 1 1 auto; text-align: center; font: 700 12.5px var(--sans); color: #5a4636; letter-spacing: .01em; white-space: nowrap; }
+.deck-empty { padding: 40px 16px 26px; }
+@media (max-width: 640px) { .deck-tip { font-size: 10.5px; } .deck-idx { font-size: 11.5px; } }
+@media (min-width: 900px) { .deck-view { height: clamp(380px, 64dvh, 640px); } }
+/* 2) 하단 카피라이트 — 인트로처럼 연하고 부드럽게 */
+.site-foot { color: rgba(255,255,255,.52); font-weight: 500; text-shadow: 0 1px 2px rgba(0,0,0,.28); }
+.site-foot-link { color: rgba(255,255,255,.52); font-weight: 500; text-shadow: 0 1px 2px rgba(0,0,0,.28); opacity: 1; }
+.site-foot-link span { text-decoration-color: rgba(255,255,255,.30); }
+.site-foot-link:active { opacity: .7; }
+/* 3) `오늘 방문 N명` — 주인장 전용 링크에서만 보이고, 일반 방문자에게는 숨김 */
+.presence-visits[hidden] { display: none !important; }
+@media (max-width: 640px) {
+  .brand-badge.presence-tight { gap: 3px; padding-left: 4px; padding-right: 5px; }
+  .brand-badge.presence-tight .brand-logo { width: 26px; height: 26px; border-radius: 8px; }
+  .brand-badge.presence-tight .presence { font-size: 9.5px; letter-spacing: -.02em; }
+}
+@media (max-width: 380px) {
+  .brand-badge.presence-tight { gap: 2px; padding-left: 3px; padding-right: 4px; }
+  .brand-badge.presence-tight .brand-logo { width: 22px; height: 22px; border-radius: 7px; }
+  .brand-badge.presence-tight .brand-title { font-size: 16px; }
+  .brand-badge.presence-tight .presence { font-size: 9px; letter-spacing: -.03em; }
+  .brand-badge.presence-tight .my-nick { font-size: 10px; }
+}
+
 </style>
 </head>
 <body class="wx-morning space-study wdir-W">
@@ -2779,17 +2851,20 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
   <!-- 상단: 좌상단 브랜드 배지 + 우상단 미니멀 유리 알약 2개(소리 · ⋯) -->
   <header class="topbar">
     <div class="brand-badge" id="brandBadge" role="button" tabindex="0" aria-expanded="false" aria-controls="brandStory" aria-label="또똣모먼트 — 제작 스토리 펼치기">
-      <div class="brand-line">
-        <span class="brand-mark" aria-hidden="true"></span>
-        <h1 class="brand-title">또똣모먼트</h1>
-        <span class="brand-sub">DDODDOT MOMENT</span>
-        <span class="brand-caret" aria-hidden="true">▾</span>
+      <!-- v6.6.3 : 헤더 로고 안 B — 앱 아이콘(D를 안고 있는 귤)을 좌측 3줄 높이의 통합 로고 타일로 -->
+      <span class="brand-logo" aria-hidden="true"><img src="assets/logo-badge.png?v=663" alt="" width="64" height="64" draggable="false"></span>
+      <div class="brand-stack">
+        <div class="brand-line">
+          <h1 class="brand-title">또똣모먼트</h1>
+          <span class="brand-sub">DDODDOT MOMENT</span>
+          <span class="brand-caret" aria-hidden="true">▾</span>
+        </div>
+        <p class="brand-identity">또똣 = 제주어로 ‘따뜻함’ · 따로 또 같이, 온라인 필사관</p>
+        <!-- v6.3 : 상단 인원 한 줄 `현재 N명 · 오늘 방문 N명` (모든 폭에서 줄꿈·말줄임표 0) — v6.6.3 : `오늘 방문 N명`은 주인장 전용 링크(owner)로만 표시 -->
+        <div class="presence" id="presence"><i class="pulse" aria-hidden="true"></i><span class="presence-now" id="presenceText">현재 1명</span><span class="presence-visits" id="presenceVisits" hidden></span></div>
+        <!-- v6.3 : 모든 공간에서 내 별칭 옆에 현재 위치(`실내 · 감귤 밭` / `야외 · 버들나무` / `쉐어 테이블 · 3번 자리`) -->
+        <div class="my-nick" id="myNickLine" aria-live="polite"><span class="my-nick-main">내 별칭 : <b id="myNickText">…</b></span><span class="my-seat" id="mySeatText" hidden><b id="mySeatNum"></b></span></div>
       </div>
-      <p class="brand-identity">또똣 = 제주어로 ‘따뜻함’ · 따로 또 같이, 온라인 필사관</p>
-      <!-- v6.3 : 상단 인원 한 줄 `현재 N명 · 오늘 방문 N명` (모든 폭에서 줄꿈·말줄임표 0) -->
-      <div class="presence" id="presence"><i class="pulse" aria-hidden="true"></i><span class="presence-now" id="presenceText">현재 1명</span><span class="presence-visits" id="presenceVisits"> · 오늘 방문 1명</span></div>
-      <!-- v6.3 : 모든 공간에서 내 별칭 옆에 현재 위치(`실내 · 감귤 밭` / `야외 · 버들나무` / `쉐어 테이블 · 3번 자리`) -->
-      <div class="my-nick" id="myNickLine" aria-live="polite"><span class="my-nick-main">내 별칭 : <b id="myNickText">…</b></span><span class="my-seat" id="mySeatText" hidden><b id="mySeatNum"></b></span></div>
     </div>
     <div class="top-controls">
       <span id="timerChip" class="timer-chip" hidden aria-live="off">⏱ 00:00</span>
@@ -2811,8 +2886,8 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
 
   <!-- v5.6 안내 배너 (새 버전 첫 접속 시에만 · 닫으면 기억) -->
   <div id="v4Banner" class="v4-banner" hidden role="status">
-    <span class="v4-banner-txt">또똣모먼트 v6.6.2 — 청보리 창가의 바람이 다시 잔잔해졌어요!</span>
-    <button id="v4BannerClose" class="v4-banner-close" type="button" aria-label="v6.6.2 안내 닫기">✕</button>
+    <span class="v4-banner-txt">또똣모먼트 v6.6.3 — 헤더 로고·카드덱·하단 글이 한결 부드러워졌어요!</span>
+    <button id="v4BannerClose" class="v4-banner-close" type="button" aria-label="v6.6.3 안내 닫기">✕</button>
   </div>
 
   <!-- v5.2 : 첫 입장 직후 ⋯ 버튼 옆 작은 온보딩 말풍선 (누르거나 6.5초 뒤 사라짐) -->
@@ -3316,7 +3391,7 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
   </div>
 
   <footer id="siteFoot" class="site-foot" aria-label="저작권 및 버전">
-    <span class="site-foot-copy">© 2026 무늬셜 · v6.6.2 · 풍경·음악 AI 활용</span>
+    <span class="site-foot-copy">© 2026 무늬셜 · v6.6.3 · 풍경·음악 AI 활용</span>
     <button id="introReplayBtn" class="site-foot-link" type="button" aria-label="입장 인트로 다시 보기"><span>인트로 다시 보기</span></button>
   </footer>
 
@@ -5381,7 +5456,7 @@ window.DDODDOT_FIREBASE_CONFIG = window.DDODDOT_FIREBASE_CONFIG || {
 };
 
 const ROOM = { NAME: 'main', MAX_SEATED: 70, MAX_QUEUE: 10, STALE_MS: 10 * 60 * 1000, HEARTBEAT_MS: 20000, SDK: 'https://www.gstatic.com/firebasejs/10.12.0/' };
-const ROOM_BASE_TITLE = '또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.2';
+const ROOM_BASE_TITLE = '또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.3';
 const ROOM_READY_TITLE = '입장 가능! — 또똣모먼트';
 
 /* v6.5 : 수동 차단 — Firebase banned/{uid} 가 true 일 때만 입장·피드백을 막는다 (자동 차단 없음 · 운영자가 콘솔에서 직접 등록) */
@@ -6036,7 +6111,7 @@ const LS_KEYS = {
   heartDay: 'ddoddot_heart_day_v1', heartLiked: 'pilssa.hall.v2.heartLiked'
 };
 const SEEN_VERSION_KEY = 'pilssa_seen_version';
-const APP_VERSION = 'v6.6.2';
+const APP_VERSION = 'v6.6.3';
 const SEAT_KEY = 'ddoddot_seat_v1';
 const WIND_RESET_KEY = 'ddoddot_wind_off_v52';
 const LAMP_HINT_KEY = 'ddoddot_lamp_hint_v58';
@@ -6550,14 +6625,59 @@ function bumpLocalHeartDay(delta) {
 function myPresenceStatus() {
   try { return (state.tab === 'write' || state.tab === 'custom' || (state.tab === 'today' && state.mood === 'collect')) ? '필사 중' : '멍 때리는 중'; } catch (e) { return '멍 때리는 중'; }
 }
+/* v6.6.3 : `오늘 방문 N명`은 주인장 전용 링크에서만 —
+ *   · 기본 방문자 화면에는 `현재 N명`만 보인다(방문자 수는 공개하지 않는다)
+ *   · 주인장 링크 `?owner=ddoddot-muning` (또는 `?owner=ddoddot2026`)으로 한 번 들어오면 localStorage ddoddot_owner_view=1 로 기억해 재접속에도 계속 보인다
+ *   · `?owner=0`으로 들어오면 기억을 지워 다시 일반 방문자 뷰로 돌아간다 */
+const OWNER_VIEW_KEY = 'ddoddot_owner_view';
+const OWNER_TOKENS = ['ddoddot-muning', 'ddoddot2026'];
+let ownerViewMem = false;
+function isOwnerView() {
+  try { if (localStorage.getItem(OWNER_VIEW_KEY) === '1') return true; } catch (e) {}
+  return ownerViewMem;
+}
+function initOwnerView() {
+  let want = null;
+  try {
+    const p = new URLSearchParams(location.search || '');
+    if (p.has('owner')) {
+      const v = String(p.get('owner') || '').trim().toLowerCase();
+      if (v === '0' || v === 'off' || v === 'false' || v === 'no') want = false;
+      else if (OWNER_TOKENS.indexOf(v) >= 0) want = true;
+    }
+  } catch (e) {}
+  if (want === true) { ownerViewMem = true; try { localStorage.setItem(OWNER_VIEW_KEY, '1'); } catch (e) {} }
+  else if (want === false) { ownerViewMem = false; try { localStorage.removeItem(OWNER_VIEW_KEY); } catch (e) {} }
+  /* 주인장 토큰을 주소창에서 지운다 — 주소를 그대로 공유·저장해도 토큰이 따라가지 않게 */
+  if (want !== null) {
+    try {
+      const u = new URL(location.href);
+      u.searchParams.delete('owner');
+      history.replaceState(null, '', u.pathname + (u.search || '') + (u.hash || ''));
+    } catch (e) {}
+  }
+  try { document.body.classList.toggle('owner-view', isOwnerView()); } catch (e) {}
+}
+initOwnerView();
 const coPresence = new CoPresence(function () { renderPresence(); });
 function renderPresence() {
   const n = coPresence.count();
   const el = $('presenceText');
   if (el) el.textContent = '현재 ' + n + '명';
-  /* v6.3 : 상단 인원 한 줄 — `현재 N명 · 오늘 방문 N명` (모든 폭에서 줄꿈·말줄임표 0) */
+  /* v6.3 : 상단 인원 한 줄 — v6.6.3 : `· 오늘 방문 N명`은 주인장 뷰에서만 (일반 방문자에게는 구분점·글자 모두 남지 않게 비워 둠) */
   const pv = $('presenceVisits');
-  if (pv) pv.textContent = ' · 오늘 방문 ' + coPresence.visitCount() + '명';
+  if (pv) {
+    if (isOwnerView()) { pv.textContent = ' · 오늘 방문 ' + coPresence.visitCount() + '명'; pv.hidden = false; }
+    else { pv.textContent = ''; pv.hidden = true; }
+  }
+  /* v6.6.3 : 좁은 폰(360px·폴드 커버 등)에서 숫자가 길어 한 줄을 넘칠 때만 배지를 살짝 조이다 */
+  try {
+    const bdg = $('brandBadge'), pres = $('presence');
+    if (bdg && pres && pres.clientWidth) {
+      bdg.classList.remove('presence-tight');
+      if (pres.scrollWidth > pres.clientWidth + 1) bdg.classList.add('presence-tight');
+    }
+  } catch (e) {}
   renderMyNick();
   try { syncMobileTopSpacing(); } catch (e) {}
   document.body.classList.toggle('multi-presence', n > 1);
@@ -9270,49 +9390,58 @@ function renderArchive() {
   try { scheduleGalleryThumbUpgrades(); } catch (e) {}
 }
 
-/* --- 좌우 원형 회전 캐러셀 카드덱 (끝 ↔ 처음 무한 루프 · GPU 가속 perspective/rotateY) --- */
+/* --- v6.6.3 : 세로 스택 카드덱(삼성 브라우저 탭 목록식) —
+ *   카드가 위아래로 겹겹이 쌓인 한 줄 스택을 네이티브 스크롤(scroll-snap: y mandatory)로 넘긴다.
+ *   · 스크롤 위치에 따라 가까운 카드만 transform(scale·translateY)·opacity·z-index·그림자를 갱신(rAF · GPU 합성 위주)
+ *   · 터치 = 브라우저 네이티브 드래그·관성 + 스냅 / 마우스 = 포인터 드래그 + 관성 감속 후 가장 가까운 카드에 스냅
+ *   · 휠·트랙패드 = 부드러운 자유 스크롤 뒤 스냅 / 키보드 ↑↓←→ = 한 장씩 이동
+ *   · 카드를 누르면 가운데 카드는 1080×1080 미리보기 모달, 옆 카드는 그 카드로 이동 */
 let deckIdx = 0;
-let deckSlots = null;
+let deckItems = null;     /* .deck-item 목록 */
+let deckCards = null;     /* .deck-card 목록 */
 let deckN = -1;
+let deckCardPx = 0, deckStep = 0, deckH = 0, deckRaf = 0;
 let deckSwipedAt = 0;
-function deckTransformFor(k) {
-  const a = Math.abs(k), dir = k > 0 ? 1 : -1;
-  if (a === 0) return 'translate(-50%,-50%) translateZ(0px) rotateY(0deg) scale(1)';
-  if (a === 1) return 'translate(-50%,-50%) translateX(' + (dir * 58) + '%) translateZ(-130px) rotateY(' + (-dir * 30) + 'deg) scale(.84)';
-  if (a === 2) return 'translate(-50%,-50%) translateX(' + (dir * 92) + '%) translateZ(-280px) rotateY(' + (-dir * 38) + 'deg) scale(.72)';
-  return 'translate(-50%,-50%) translateX(' + (dir * 118) + '%) translateZ(-420px) rotateY(' + (-dir * 42) + 'deg) scale(.62)';
+const deckIdle = {};      /* entry.id → 540px 썸네일 업그레이드 진행 중 표시 */
+function deckTrackPad() { return Math.max(0, Math.round((deckH - deckStep) / 2)); }
+function deckMaxScroll() {
+  const stack = $('deckStack'); if (!stack) return 0;
+  return Math.max(0, stack.scrollHeight - stack.clientHeight);
 }
-function buildDeckSlots() {
-  const stage = $('deckStage'); if (!stage) return;
-  const n = state.archive.length;
-  stage.innerHTML = ''; deckSlots = []; deckN = n;
-  let offsets;
-  if (n <= 1) offsets = [0];
-  else if (n === 2) offsets = [0, 1];
-  else if (n === 3) offsets = [0, -1, 1];
-  else offsets = [0, -1, 1, -2, 2];
-  offsets.forEach(function (k) {
-    const el = document.createElement('button');
-    el.type = 'button'; el.className = 'deck-slot';
-    el.setAttribute('data-k', String(k));
-    el.setAttribute('aria-label', (k === 0) ? '가운데 카드 크게 보기' : (k < 0 ? '이전 카드 보기' : '다음 카드 보기'));
-    /* v6.6 : 겹친 두 장(img.on)으로 부드러운 크로스페이드 */
-    const imgA = document.createElement('img'); imgA.alt = ''; imgA.draggable = false; imgA.className = 'deck-img a on';
-    const imgB = document.createElement('img'); imgB.alt = ''; imgB.draggable = false; imgB.className = 'deck-img b';
-    el.appendChild(imgA); el.appendChild(imgB);
-    el.setAttribute('data-show', 'a');
-    el.addEventListener('click', function () {
-      if (Date.now() - deckSwipedAt < 380) return;
-      if (stage.classList.contains('is-dragging') || stage.classList.contains('is-out')) return;
-      if (k === 0) { openCardPreview(state.archive[deckIdx]); return; }
-      deckGo(k > 0 ? 1 : -1);
-    });
-    stage.appendChild(el); deckSlots.push(el);
-  });
+function deckLayout() {
+  const stack = $('deckStack'); if (!stack) return false;
+  const H = stack.clientHeight, W = stack.clientWidth;
+  if (!H || !W) return false;
+  /* 카드 한 변 = 스택 너비 76% ↔ 스택 높이 62% 중 작은 쪽(최대 330px) · 카드 간 세로 간격 = 한 변의 42%(겹침 58%) */
+  deckCardPx = Math.round(Math.max(120, Math.min(W * 0.76, H * 0.62, 330)));
+  deckStep = Math.max(56, Math.round(deckCardPx * 0.42));
+  deckH = H;
+  if (deckItems) for (let i = 0; i < deckItems.length; i++) deckItems[i].style.height = deckStep + 'px';
+  const track = stack.querySelector('.deck-track');
+  const pad = deckTrackPad();
+  if (track) { track.style.paddingTop = pad + 'px'; track.style.paddingBottom = pad + 'px'; }
+  stack.style.setProperty('--deck-card', deckCardPx + 'px');
+  return true;
 }
-function upgradeDeckCenter() {
-  const e = state.archive[deckIdx]; if (!e || !e.id) return;
-  if (cardThumbCache[e.id]) return;
+function syncDeckLabel() {
+  const n = state.archive.length, di = $('deckIdx');
+  if (di) di.textContent = n ? ((deckIdx + 1) + ' / ' + n + ' · 위아래로 겹겹') : '';
+  const pb = $('deckPrev'), nb = $('deckNext');
+  if (pb) pb.disabled = (n < 2) || deckIdx <= 0;
+  if (nb) nb.disabled = (n < 2) || deckIdx >= n - 1;
+}
+function deckSetCardImage(i, src) {
+  if (!deckCards || !deckCards[i] || !src) return;
+  const img = deckCards[i].querySelector('img'); if (!img) return;
+  if (img.getAttribute('src') === src) { img.classList.add('on'); return; }
+  img.src = src;
+}
+function deckUpgrade(i) {
+  const e = state.archive[i]; if (!e) return;
+  if (e.id && cardThumbCache[e.id]) { deckSetCardImage(i, cardThumbCache[e.id]); return; }
+  deckSetCardImage(i, e.thumb || '');
+  if (!e.id || deckIdle[e.id]) return;
+  deckIdle[e.id] = 1;
   (function (entry) {
     Promise.all([ensureCardFonts(entry.text, entry.color), loadHandwritingImage(entry)]).then(function (res) {
       try {
@@ -9320,162 +9449,194 @@ function upgradeDeckCenter() {
         const t = makeCardThumb(cv, 540);
         if (t) cardThumbCache[entry.id] = t;
       } catch (err) {}
-      if (state.archive[deckIdx] === entry) updateDeck();
-    }, function () {});
+      delete deckIdle[entry.id];
+      const at = state.archive.indexOf(entry);
+      if (at >= 0) deckSetCardImage(at, cardThumbCache[entry.id] || entry.thumb || '');
+    }, function () { delete deckIdle[entry.id]; });
   })(e);
 }
+function deckPrewarm() {
+  const n = state.archive.length;
+  for (let d = -2; d <= 2; d++) {
+    const i = deckIdx + d;
+    if (i < 0 || i >= n) continue;
+    deckUpgrade(i);
+  }
+}
+function buildDeckDom() {
+  const stack = $('deckStack'); if (!stack) return;
+  const track = stack.querySelector('.deck-track'); if (!track) return;
+  const n = state.archive.length;
+  track.innerHTML = ''; deckItems = []; deckCards = []; deckN = n;
+  for (let i = 0; i < n; i++) {
+    (function (idx) {
+      const e = state.archive[idx] || {};
+      const item = document.createElement('div'); item.className = 'deck-item'; item.setAttribute('data-i', String(idx));
+      const card = document.createElement('button');
+      card.type = 'button'; card.className = 'deck-card'; card.setAttribute('data-idx', String(idx));
+      card.setAttribute('aria-label', '필사 카드 미리보기 — ' + String(e.text || '').slice(0, 24));
+      const pal = cardPaletteOf(e.color);
+      card.style.background = (pal && pal.flat) || '#f4ede2';
+      const img = document.createElement('img'); img.alt = ''; img.draggable = false; img.decoding = 'async';
+      img.addEventListener('load', function () { img.classList.add('on'); });
+      if (e.thumb) img.src = e.thumb;
+      card.appendChild(img);
+      card.addEventListener('click', function () {
+        if (Date.now() - deckSwipedAt < 320) return;
+        if (idx === deckIdx) { openCardPreview(state.archive[idx]); return; }
+        deckGoTo(idx);
+      });
+      item.appendChild(card); track.appendChild(item);
+      deckItems.push(item); deckCards.push(card);
+    })(i);
+  }
+}
+function applyDeckTransforms() {
+  deckRaf = 0;
+  const stack = $('deckStack'); if (!stack || !deckItems || !deckItems.length) return;
+  const n = deckItems.length;
+  const st = stack.scrollTop;
+  const pad = deckTrackPad();
+  const mid = st + deckH / 2;
+  const cur = Math.max(0, Math.min(n - 1, Math.round(st / deckStep)));
+  for (let i = 0; i < n; i++) {
+    const dpx = (pad + deckStep * (i + 0.5)) - mid;      /* 카드 중심이 스택 중심에서 벗어난 거리(px) */
+    const a = Math.abs(dpx) / deckCardPx;                /* 카드 한 변 기준 거리 */
+    const item = deckItems[i], card = deckCards[i];
+    if (a > 1.9) {
+      if (item.getAttribute('data-live') !== '0') {
+        item.setAttribute('data-live', '0');
+        card.classList.remove('is-live', 'is-active');
+        card.style.transform = ''; card.style.opacity = '0'; item.style.zIndex = '1';
+      }
+      continue;
+    }
+    if (item.getAttribute('data-live') !== '1') item.setAttribute('data-live', '1');
+    card.classList.add('is-live');
+    const sc = 1 - Math.min(a, 1.6) * 0.088;             /* 가운데 1 → 멀어질수록 0.86 */
+    const ty = -dpx * 0.07;                               /* 가운데로 살짝 당겨 겹침이 더 자연스럽게 */
+    const op = (a <= 0.45) ? 1 : Math.max(0.22, 1 - (a - 0.45) * 0.72);
+    card.style.transform = 'translate3d(0,' + ty.toFixed(2) + 'px,0) scale(' + sc.toFixed(4) + ')';
+    card.style.opacity = op.toFixed(3);
+    item.style.zIndex = String(200 - Math.round(a * 20));
+    card.classList.toggle('is-active', i === cur);
+  }
+  if (cur !== deckIdx) { deckIdx = cur; syncDeckLabel(); deckPrewarm(); }
+}
 function updateDeck() {
+  const stack = $('deckStack'); if (!stack) return;
   const n = state.archive.length; if (!n) return;
-  deckIdx = ((deckIdx % n) + n) % n;
-  if (!deckSlots || deckN !== n) buildDeckSlots();
-  /* v6.5 : 카드 한 변 = 무대 너비 70% ↔ 무대 높이 84% 중 작은 쪽 (어떤 화면에서도 잘리지 않게) */
-  const stageEl = $('deckStage');
-  if (stageEl) {
-    const sw = stageEl.clientWidth || 0, sh = stageEl.clientHeight || 0;
-    if (sw && sh) stageEl.style.setProperty('--slot-w', Math.round(Math.min(sw * 0.7, sh * 0.84)) + 'px');
+  deckIdx = Math.max(0, Math.min(n - 1, deckIdx));
+  if (!deckCards || deckN !== n) buildDeckDom();
+  if (!deckLayout()) return;
+  stack.scrollTop = deckIdx * deckStep;
+  applyDeckTransforms();
+  syncDeckLabel();
+  deckPrewarm();
+}
+function deckGoTo(i) {
+  const stack = $('deckStack'); if (!stack) return;
+  const n = state.archive.length; if (!n) return;
+  const t = Math.max(0, Math.min(n - 1, i));
+  deckIdx = t; syncDeckLabel(); deckPrewarm();
+  if (n > 1) stack.scrollTo({ top: t * deckStep, behavior: 'smooth' });
+  else applyDeckTransforms();
+}
+function deckGo(delta) { deckGoTo(deckIdx + delta); }
+function initDeckStack(stack) {
+  if (!stack) return;
+  stack.addEventListener('scroll', function () { if (!deckRaf) deckRaf = requestAnimationFrame(applyDeckTransforms); }, { passive: true });
+  let drag = null, momentumRaf = 0, wheelIdle = 0;
+  function stopMomentum() { if (momentumRaf) { cancelAnimationFrame(momentumRaf); momentumRaf = 0; } }
+  function snapToNearest(instant) {
+    if (wheelIdle) { clearTimeout(wheelIdle); wheelIdle = 0; }
+    stack.classList.remove('is-free', 'is-dragging');
+    const n = state.archive.length;
+    const t = Math.max(0, Math.min(n - 1, Math.round(stack.scrollTop / deckStep)));
+    deckIdx = t; syncDeckLabel(); deckPrewarm();
+    stack.scrollTo({ top: t * deckStep, behavior: instant ? 'auto' : 'smooth' });
   }
-  deckSlots.forEach(function (el) {
-    const k = parseInt(el.getAttribute('data-k'), 10) || 0;
-    const idx = ((deckIdx + k) % n + n) % n;
-    const e = state.archive[idx] || {};
-    el.setAttribute('data-idx', String(idx));
-    el.classList.toggle('is-center', k === 0);
-    el.classList.toggle('is-near', Math.abs(k) === 1);
-    el.classList.toggle('is-far', Math.abs(k) === 2);
-    el.style.transform = deckTransformFor(k);
-    el.style.zIndex = String(30 - Math.abs(k) * 8);
-    el.style.opacity = (k === 0) ? '1' : (Math.abs(k) === 1 ? '0.92' : '0.62');
-    el.style.pointerEvents = 'auto';
-    setDeckSlotSrc(el, cardThumbCache[e.id] || e.thumb || '');
+  /* 마우스 드래그 — 손으로 끌어 옮기고, 놓으면 관성 감속 후 가장 가까운 카드에 안착 (터치는 네이티브 pan + 스냅) */
+  stack.addEventListener('pointerdown', function (e) {
+    if (e.pointerType !== 'mouse' || e.button !== 0) return;
+    if (!deckCards || deckCards.length === 0) return;
+    stopMomentum();
+    if (wheelIdle) { clearTimeout(wheelIdle); wheelIdle = 0; }
+    drag = { pid: e.pointerId, y0: e.clientY, top0: stack.scrollTop, lastY: e.clientY, lastT: performance.now(), v: 0, moved: false };
+    try { stack.setPointerCapture(e.pointerId); } catch (err) {}
   });
-  const di = $('deckIdx'); if (di) di.textContent = (deckIdx + 1) + ' / ' + n + ' · 좌우 원형';
-  const pb = $('deckPrev'), nb = $('deckNext');
-  if (pb) pb.disabled = (n < 2); if (nb) nb.disabled = (n < 2);
-  upgradeDeckCenter();
-}
-/* v6.6 : 슬롯 한 장에 겹친 두 img(a/b) — 새 카드는 부드럽게 페이드 인, 이전 카드는 페이드 아웃 */
-function setDeckSlotSrc(el, src) {
-  const curKey = el.getAttribute('data-show') === 'b' ? 'b' : 'a';
-  const curImg = el.querySelector('.deck-img.' + curKey);
-  const nextKey = curKey === 'a' ? 'b' : 'a';
-  const nextImg = el.querySelector('.deck-img.' + nextKey);
-  if (!curImg || !nextImg) return;
-  if (curImg.getAttribute('src') === src && curImg.classList.contains('on')) return;
-  nextImg.src = src;
-  void nextImg.offsetWidth;
-  nextImg.classList.add('on');
-  curImg.classList.remove('on');
-  el.setAttribute('data-show', nextKey);
-  setTimeout(function () { if (!curImg.classList.contains('on')) curImg.removeAttribute('src'); }, 340);
-}
-function deckGo(delta) {
-  const n = state.archive.length; if (n < 2) return;
-  deckIdx = ((deckIdx + delta) % n + n) % n;
-  updateDeck();
-}
-/* v6.6 : 손끝 실시간 스와이프 — pointermove 동안 카드가 손끝을 따라 이동·미세 회전·투명도 변화,
- *        손을 떼면 임계값(≥ 최소 72px)이면 그 방향으로 빠지며 다음 카드 크로스페이드, 아니면 제자리로 감속 안착 */
-let deckDrag = { active: false, pid: -1, sx: 0, sy: 0, dx: 0, dragging: false };
-function bindDeckSwipe(stage) {
-  if (!stage) return;
-  function applyDrag(dx) {
-    const sw = stage.clientWidth || 320;
-    const k = Math.max(-1, Math.min(1, dx / (sw * 0.55)));
-    if (!deckSlots) return;
-    deckSlots.forEach(function (el) {
-      const kk = parseInt(el.getAttribute('data-k'), 10) || 0;
-      if (kk === 0) {
-        el.style.transform = 'translate(-50%,-50%) translateX(' + dx.toFixed(1) + 'px) rotate(' + (dx * 0.045).toFixed(2) + 'deg) scale(' + (1 - Math.abs(k) * 0.05).toFixed(3) + ')';
-        el.style.opacity = String(Math.max(0.16, 1 - Math.abs(k) * 0.82));
-      } else if (kk * dx > 0) {
-        el.style.transform = deckTransformFor(kk) + ' translateX(' + (-dx * 0.14).toFixed(1) + 'px)';
-      } else if (kk * dx < 0) {
-        el.style.transform = deckTransformFor(kk) + ' translateX(' + (-dx * 0.04).toFixed(1) + 'px)';
-      }
-    });
-  }
-  function endDrag() {
-    deckDrag.active = false; deckDrag.pid = -1; deckDrag.dragging = false; deckDrag.dx = 0;
-    stage.classList.remove('is-dragging', 'is-out');
-  }
-  stage.addEventListener('pointerdown', function (e) {
-    if (e.pointerType === 'mouse' && e.button !== 0) return;
-    if (!deckSlots || deckSlots.length < 2) return;
-    deckDrag.active = true; deckDrag.pid = e.pointerId; deckDrag.sx = e.clientX; deckDrag.sy = e.clientY; deckDrag.dx = 0; deckDrag.dragging = false;
-  });
-  stage.addEventListener('pointermove', function (e) {
-    if (!deckDrag.active || e.pointerId !== deckDrag.pid) return;
-    const dx = e.clientX - deckDrag.sx, dy = e.clientY - deckDrag.sy;
-    if (!deckDrag.dragging) {
-      if (Math.abs(dx) < 7 || Math.abs(dx) < Math.abs(dy) * 1.05) return;
-      deckDrag.dragging = true;
-      stage.classList.add('is-dragging');
-      try { stage.setPointerCapture(e.pointerId); } catch (err) {}
+  stack.addEventListener('pointermove', function (e) {
+    if (!drag || e.pointerId !== drag.pid) return;
+    const dy = e.clientY - drag.y0;
+    if (!drag.moved) {
+      if (Math.abs(dy) < 5) return;
+      drag.moved = true;
+      stack.classList.add('is-free', 'is-dragging');
     }
-    deckDrag.dx = dx;
-    applyDrag(dx);
+    stack.scrollTop = Math.max(0, Math.min(deckMaxScroll(), drag.top0 - dy));
+    const now = performance.now(), dt = now - drag.lastT;
+    if (dt > 0) { drag.v = (e.clientY - drag.lastY) / dt; drag.lastY = e.clientY; drag.lastT = now; }
   });
-  function finishSwipe(e) {
-    if (!deckDrag.active || (e && e.pointerId !== deckDrag.pid)) return;
-    const wasDrag = deckDrag.dragging, dx = deckDrag.dx;
-    try { if (deckDrag.pid >= 0) stage.releasePointerCapture(deckDrag.pid); } catch (err) {}
-    const sw = stage.clientWidth || 320;
-    if (!wasDrag) { endDrag(); return; }
+  function endMouseDrag(e) {
+    if (!drag || (e && e.pointerId !== drag.pid)) return;
+    const d = drag; drag = null;
+    try { stack.releasePointerCapture(d.pid); } catch (err) {}
+    if (!d.moved) { stack.classList.remove('is-free', 'is-dragging'); return; }
     deckSwipedAt = Date.now();
-    const center = stage.querySelector('.deck-slot[data-k="0"]');
-    if (Math.abs(dx) >= Math.min(72, sw * 0.18)) {
-      const dir = dx < 0 ? 1 : -1;
-      stage.classList.remove('is-dragging');
-      stage.classList.add('is-out');
-      if (center) {
-        center.style.transition = 'transform .18s cubic-bezier(.3,.1,.55,1), opacity .18s ease';
-        center.style.transform = 'translate(-50%,-50%) translateX(' + (dir * -1 * (sw * 0.95)).toFixed(1) + 'px) rotate(' + (dx * 0.09).toFixed(2) + 'deg) scale(.94)';
-        center.style.opacity = '0';
-      }
-      setTimeout(function () {
-        endDrag();
-        if (center) center.style.transition = '';
-        deckGo(dir);
-      }, 185);
-    } else {
-      /* 임계값 미만 — 제자리로 감속 안착 */
-      stage.classList.remove('is-dragging');
-      try { updateDeck(); } catch (err) {}
-      endDrag();
-    }
+    let v = -d.v * 16.0;      /* 손가락 속도(px/ms) → 프레임당 스크롤 이동량(px) */
+    const max = deckMaxScroll();
+    if (Math.abs(v) < 1.2) { snapToNearest(false); return; }
+    const step = function () {
+      momentumRaf = 0;
+      const nx = Math.max(0, Math.min(max, stack.scrollTop + v));
+      stack.scrollTop = nx;
+      if (nx <= 0 || nx >= max || Math.abs(v) < 0.7) { snapToNearest(false); return; }
+      v *= 0.90;
+      momentumRaf = requestAnimationFrame(step);
+    };
+    momentumRaf = requestAnimationFrame(step);
   }
-  stage.addEventListener('pointerup', finishSwipe);
-  stage.addEventListener('pointercancel', function (e) {
-    if (!deckDrag.active || (e && e.pointerId !== deckDrag.pid)) return;
-    if (deckDrag.dragging) { try { updateDeck(); } catch (err) {} }
-    endDrag();
+  stack.addEventListener('pointerup', endMouseDrag);
+  stack.addEventListener('pointercancel', function (e) {
+    if (!drag || (e && e.pointerId !== drag.pid)) return;
+    drag = null; snapToNearest(false);
   });
+  stack.addEventListener('dragstart', function (e) { e.preventDefault(); });
+  /* 휠·트랙패드 — 잠시 스냅을 풀어 부드럽게 흐른 뒤 가장 가까운 카드에 안착 */
+  stack.addEventListener('wheel', function (e) {
+    if (e.ctrlKey) return;
+    if (Math.abs(e.deltaY) < Math.abs(e.deltaX)) return;
+    stack.classList.add('is-free');
+    if (wheelIdle) clearTimeout(wheelIdle);
+    wheelIdle = setTimeout(function () { wheelIdle = 0; snapToNearest(false); }, 150);
+  }, { passive: true });
 }
 function renderDeck() {
   const view = $('deckView'); if (!view) return;
   const n = state.archive.length;
-  deckSlots = null; deckN = -1;
+  deckItems = null; deckCards = null; deckN = -1;
   if (!n) {
     view.innerHTML = '';
     const emp = document.createElement('div'); emp.className = 'arch-empty deck-empty';
-    emp.textContent = '아직 카드가 없어요.\n문장을 따라 쓰고 카드를 만들면 이곳에서 좌우로 넘겨 볼 수 있어요.';
+    emp.textContent = '아직 카드가 없어요.\n문장을 따라 쓰고 카드를 만들면 이곳에서 위아래로 겹겹이 넘겨 볼 수 있어요.';
     emp.style.whiteSpace = 'pre-line'; view.appendChild(emp);
     return;
   }
-  deckIdx = ((deckIdx % n) + n) % n;
+  deckIdx = Math.max(0, Math.min(n - 1, deckIdx));
   view.innerHTML =
-    '<div class="deck-stage" id="deckStage" aria-label="필사 카드덱"></div>' +
-    '<p class="deck-tip">← 좌우로 원형 회전 · 가운데 카드를 누르면 크게 보고 저장할 수 있어요 →</p>' +
+    '<div class="deck-stack" id="deckStack" aria-label="필사 카드덱 (위아래로 겹겹이)">' +
+      '<div class="deck-track"></div>' +
+    '</div>' +
+    '<p class="deck-tip">위아래로 부드럽게 넘겨요 · 카드를 누르면 크게 보고 저장할 수 있어요</p>' +
     '<div class="deck-nav" role="group" aria-label="카드덱 이동">' +
-      '<button id="deckPrev" type="button" aria-label="이전 카드">‹</button>' +
+      '<button id="deckPrev" type="button" aria-label="이전 카드">↑</button>' +
       '<span class="deck-idx" id="deckIdx"></span>' +
-      '<button id="deckNext" type="button" aria-label="다음 카드">›</button>' +
+      '<button id="deckNext" type="button" aria-label="다음 카드">↓</button>' +
     '</div>';
-  buildDeckSlots();
   const pv = $('deckPrev'), nx = $('deckNext');
   if (pv) pv.addEventListener('click', function () { deckGo(-1); });
   if (nx) nx.addEventListener('click', function () { deckGo(1); });
-  bindDeckSwipe($('deckStage'));
+  initDeckStack($('deckStack'));
   updateDeck();
 }
 
@@ -9973,8 +10134,8 @@ function bindUI() {
     }
     /* v6.5 : 카드덱 보기에서 좌/우 방향키로 카드 넘기기 */
     const am = $('archiveModal');
-    if (am && !am.hidden && shelfSegNow() === 'deck' && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) {
-      e.preventDefault(); deckGo(e.key === 'ArrowRight' ? 1 : -1);
+    if (am && !am.hidden && shelfSegNow() === 'deck' && (e.key === 'ArrowLeft' || e.key === 'ArrowRight' || e.key === 'ArrowUp' || e.key === 'ArrowDown')) {
+      e.preventDefault(); deckGo((e.key === 'ArrowRight' || e.key === 'ArrowDown') ? 1 : -1);
     }
   });
 
@@ -11028,7 +11189,7 @@ window.PilssaDebug = {
       outdoorSeats: Array.from(document.querySelectorAll('input[name="dd-outdoor"]')).map(function (r) { return r.value; }),
       drawerSeats: Array.from(document.querySelectorAll('.dd-seat')).map(function (b) { return b.getAttribute('data-seat'); }),
       feelChipsPresent: !!document.querySelector('.feel-chip, #drawerFeel'),
-      shelf: { archive: state.archive.length, drawer: state.drawer.length, view: shelfSegNow(), deckIdx: deckIdx, deckSlots: (deckSlots ? deckSlots.length : 0), galleryDays: Array.from(document.querySelectorAll('#archList .gal-day')).map(function (d) { return d.getAttribute('data-day'); }), notice: ($('shelfNotice') || {}).textContent || '', backupBtns: ['shelfBackupBtn', 'shelfExportBtn', 'shelfImportBtn', 'drawerPwaExportBtn'].map(function (id) { return !!$(id); }), rewards: { study: state.rewards.study || 0, willow: state.rewards.willow || 0, canola: state.rewards.canola || 0, share: state.rewards.share || 0 },
+      shelf: { archive: state.archive.length, drawer: state.drawer.length, view: shelfSegNow(), deckIdx: deckIdx, deckSlots: (deckCards ? deckCards.length : 0), galleryDays: Array.from(document.querySelectorAll('#archList .gal-day')).map(function (d) { return d.getAttribute('data-day'); }), notice: ($('shelfNotice') || {}).textContent || '', backupBtns: ['shelfBackupBtn', 'shelfExportBtn', 'shelfImportBtn', 'drawerPwaExportBtn'].map(function (id) { return !!$(id); }), rewards: { study: state.rewards.study || 0, willow: state.rewards.willow || 0, canola: state.rewards.canola || 0, share: state.rewards.share || 0 },
         selected: { archive: shelfSel.archive.size, drawer: shelfSel.drawer.size }, seg: shelfSegNow(), popupOpen: !!($('backupMask') && !$('backupMask').hidden), deleteVisible: !!($('shelfDeleteBtn') && !$('shelfDeleteBtn').hidden), selectAllText: ($('shelfSelectAllBtn') || {}).textContent || '', backupText: ($('shelfBackupBtn') || {}).textContent || '' },
       brandStory: { open: !!($('brandStory') && $('brandStory').classList.contains('open')), ariaHidden: ($('brandStory') || {}).getAttribute ? $('brandStory').getAttribute('aria-hidden') : null, expanded: ($('brandBadge') || {}).getAttribute ? $('brandBadge').getAttribute('aria-expanded') : null, text: ($('brandStory') || {}).innerText || '', lines: Array.from(document.querySelectorAll('#brandStory .brand-story-line')).map(function (p) { return p.textContent; }) },
       letterText: ($('letterModal') || {}).innerText || '',
@@ -11329,7 +11490,7 @@ window.PilssaDebug = {
       previewEntryColor: (state.previewEntry && state.previewEntry.color) || null,
       handColorRow: Array.from(document.querySelectorAll('#handColorRow .card-swatch')).map(function (b) { return (b.getAttribute('data-color') || 'cycle') + ':' + b.getAttribute('aria-pressed'); }),
       previewColorRow: Array.from(document.querySelectorAll('#previewColorRow .card-swatch')).map(function (b) { return (b.getAttribute('data-color') || 'cycle') + ':' + b.getAttribute('aria-pressed'); }),
-      deck: { stageClass: ($('deckStage') || {}).className || '', idx: deckIdx, n: state.archive.length, slotTransforms: Array.from(document.querySelectorAll('.deck-slot')).map(function (el) { return { k: el.getAttribute('data-k'), op: el.style.opacity, tr: el.style.transform }; }) },
+      deck: { stackClass: ($('deckStack') || {}).className || '', idx: deckIdx, n: state.archive.length, step: deckStep, card: deckCardPx, h: deckH, scrollTop: (function () { const s = $('deckStack'); return s ? Math.round(s.scrollTop) : null; })(), cards: Array.from(document.querySelectorAll('.deck-card')).map(function (el) { const it = el.parentNode; return { i: el.getAttribute('data-idx'), cls: el.className, op: el.style.opacity, tr: el.style.transform, z: it ? it.style.zIndex : '' }; }) },
       otherSeats: Array.from(document.querySelectorAll('#seatOther .seat-other')).map(function (el) { return { seat: el.getAttribute('data-seat'), nick: el.getAttribute('data-nick'), status: el.getAttribute('data-status'), text: el.innerText.replace(/\s+/g, ' ').trim(), steam: !!el.querySelector('.seat-other-steam') }; }),
       fontFaces: Array.from((document.fonts && document.fonts.forEach) ? (function () { const a = []; document.fonts.forEach(function (ff) { a.push(ff); }); return a; })() : []).filter(function (ff) { return /Hahmlet|Gowun Batang|Playfair Display/.test(ff.family); }).map(function (ff) { return ff.family + ' ' + ff.weight + ' ' + ff.status; }),
       toastText: toastEl ? toastEl.textContent : '',

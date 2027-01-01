@@ -1,4 +1,4 @@
-# 또똣모먼트 (DDODDOT MOMENT) v6.6
+# 또똣모먼트 (DDODDOT MOMENT) v6.6.3
 
 또똣 = 제주어로 ‘따뜻함’ · 따로 또 같이, 온라인 필사관
 
@@ -22,6 +22,14 @@
 - `assets/outdoor_willow.jpg` + `assets/outdoor_willow.mp4`, `assets/outdoor_canola.jpg` + `assets/outdoor_canola.mp4` — 야외 필사 자리 2곳 (**v5.6: 버들가지·유채꽃과 풀잎이 바람에 살랑이는 4.417초 무음 루프 영상** · `오름 정상`은 v5.1에서 제거, `숲속 전망(window_F)`은 v5.2에서 제거)
 - `assets/pilssa-piano-jeju.mp3` — 배경음악 1 `따뜻한 펠트 피아노` (HTML5 `<audio loop>`, 무한 반복 · 기본값)
 - `assets/pilssa-meditation-pure.mp3` — 배경음악 2 `순수 치유 명상` (2분 54초 · 새소리/자연음 없는 순수 치유 명상 · `<audio loop preload="none">`)
+
+## v6.6.3 변경 사항 (헤더 로고 안 B · 세로 스택 카드덱 · 연한 하단 카피라이트 · 주인장 전용 `오늘 방문 N명`)
+
+- **헤더 로고 안 B(왼쪽 3줄 통합 로고)**: 좌상단 `.brand-badge` 왼쪽에 앱 아이콘(`icon-512.png` — `D`를 안고 있는 귤)을 144×144로 줄인 `assets/logo-badge.png`(약 29KB · `?v=663`) 타일을 넣어 3줄 높이를 감쌌다. 오른쪽에는 `또똣모먼트 DDODDOT MOMENT ▾` / `현재 N명` / `내 별칭 : … + 위치 배지` 세 줄이 정렬된다. 배지의 소개 줄(`또똣 = 제주어로 …`)은 시안과 같이 접어 3줄로 통일했다. 폭별 로고 타일 62px(PC) → 40px(≤760) → 34px(≤400) → 30px(≤360), 숫자가 길어 한 줄을 넘치면 `.presence-tight` 로 자동 축소.
+- **삼성 브라우저 탭 목록식 세로 스택 카드덱**: `내 마음 서랍 → 카드덱`을 좌우 회전 캐러셀에서 세로로 겹겹이 쌓인 스택(`.deck-stack` · `scroll-snap-type: y mandatory`)으로 개편했다. 카드는 한 변의 42% 간격으로 겹치고(겹침 58%), 스크롤 위치에 따라 가운데 카드 1 → 이웃 카드 0.86배·투명도·z-index·그림자가 바뀐다(rAF · transform/opacity 위주). 터치는 네이티브 드래그·관성 + 스냅, 마우스는 포인터 드래그 + 관성 감속 후 스냅, 휠·트랙패드는 자유 스크롤 뒤 스냅, 키보드 ↑↓←→·`↑`/`↓` 버튼으로 한 장씩 이동. 카드를 누르면 가운데 카드는 기존과 같이 1080×1080 미리보기 모달, 옆 카드는 그 카드로 이동. 파스텔 코튼지 6색 그대로.
+- **하단 카피라이트 연하게**: `.site-foot` `rgba(255,255,255,.52)` · `font-weight: 500` · `text-shadow: 0 1px 2px rgba(0,0,0,.28)`, `인트로 다시 보기`(`.site-foot-link`)도 같은 톤에 옅은 밑줄.
+- **`오늘 방문 N명` → 주인장 전용 링크**: 기본 방문자 화면에는 `현재 N명`만 보이고 `· 오늘 방문 N명`은 숨긴다. 주인장 링크 `https://ddoddot-moment.github.io/ddoddot-moment/?owner=ddoddot-muning`(또는 `?owner=ddoddot2026`)으로 한 번 접속하면 `localStorage ddoddot_owner_view=1` 로 기억해 재접속에도 계속 보인다. `?owner=0` 으로 해제. 주소창의 `owner` 파라미터는 접속 직후 `history.replaceState` 로 지운다.
+- **캐시·버전**: footer `v6.6.3` · `APP_VERSION='v6.6.3'` · `sw.js` 캐시 `ddoddot-moment-v663`(로고 프리캐시 + 캐시 우선) · `assets/logo-badge.png`.
 
 ## v6.6 변경 사항 (입장 전환·또각또각 발소리 복구 · Smart Skip · 쉐어 테이블 세로 실사 구도 · 카드덱 파스텔 6색·실시간 스와이프 · 손글씨 카드 · 대문 웹폰트 자체 호스팅)
 
