@@ -13,8 +13,9 @@
 
 <!--
   ============================================================
-  또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.4
+  또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.5
   "설정은 숨기고, 오직 머뭄만!"
+  · v6.6.5: 입장 영상(walk_in.mp4 7초 POV) 복구 — 첫 방문·재방문·`인트로 다시 보기` 모두 처음부터 끝까지 재생(또각또각 5걸음·건너뛰기/Esc·로딩 알약·실패 시에만 폴백) · 창가·야외 영상 10종 = 원본(v6.4)의 순방향 구간만 사용한 한 방향 루프(반전·핑퐁 없음 · 꼬리→머리 정방향 크로스페이드) · 청보리 닫힘 왼쪽 창 띠 잔차 보정 + 네이티브 1344×756 CRF16 · 쉐어 테이블 가로 = 새 v13 fountain 6석 구도(assets/window_share.jpg 교체) + 분리 커튼 레이어(닫힘 잔잔·열림 강한 살랑임 · 세로·가로 동일) + 정적 바다(바다 영상 미재생) + 자리별 찻잔 바로 위 온기 광원·김(내 자리·타인 자리 · 세로/가로 좌표) · 필사 완료 카드 하단 중복 `내 마음 서랍` 버튼 제거 · 밝은 바닥 위 footer 가독성 보정 · footer·APP_VERSION·ROOM_BASE_TITLE v6.6.5 · sw 캐시 ddoddot-moment-v665
   · v6.6.4: 공간 설정 드로어 — 시스템 이모지 7개 + 하단 3버튼 → 면 채움 2px 베이지 브라운 벡터 SVG(#5d4d3e · rgba(204,174,136,.28) · 조명·해 rgba(232,198,132,.34)) · 항목 이름·하단 버튼 대문 명조체(var(--serif)) / 현재 값·펼친 설명은 고딕체 유지 · `공간` 요약 선행 가운뎃점 제거 · `인트로 다시 보기` → 진짜 첫 대문(제목·환영 문구·지붕 마스크·`문 열고 들어가기`)부터 다시 보고 누르면 첫 방문과 같은 풀 줌인 + `또각또각` 발소리 5걸음 · 모바일 `넓게 보기` 토글(공간 설정 · 원본 구도 ↔ 넓게 보기 · 부드러운 좌우 패닝) · 창가·야외·쉐어 영상 10초 핑퐁 → 전반부 정방향 4.75s 순방향 루프(6프레임 짧은 디졸브 · 역재생·고스팅 제거) · 청보리 닫힘 = window_M 자연 청보리·나무 움직임을 유리문 창 안쪽 마스크에만 잔차 합성 · window_E/E_open 머리 크로스페이드 고스팅 제거 · 헤더 `DDODDOT MOMENT` 말줄임표 0(중간 폭 이하 깔끔한 `또똣모먼트 ▾`) · 소개 카드 맨 앞 `또똣모먼트 = 제주어 ‘또똣’(따뜻함) + ‘Moment’(순간)` · 첫 방문 팝업 마크 귤 이모지 → 로고 타일(assets/logo-badge.png) · footer v6.6.4 · sw 캐시 v664
   · v6.6.3: 헤더 로고 안 B(앱 아이콘 D를 안고 있는 귤 타일 `assets/logo-badge.png`을 좌측 3줄 높이 통합 로고로 · 배지 소개 줄 정리) · 내 마음 서랍 카드덱 → 삼성 브라우저 탭 목록식 세로 스택(겹겹이 쌓임 · 스크롤·드래그·관성·스냅 · 위치따라 scale·opacity·그림자 · 클릭 시 1080×1080 미리보기) · 하단 카피라이트 인트로처럼 연하게 · footer v6.6.3 · sw 캐시 v663
   · v6.6.2: 청보리(wM) 닫힘 영상(assets/window_M_closed.mp4)을 v6.4 잔잔한 버전으로 복구(frame step diff avg 0.069 · v6.5.1/v6.6.1 0.269 과한 울렁거림 제거) · 캐시 버스터 ?v=651 → ?v=662 · sw 캐시 v662
@@ -61,7 +62,7 @@
 <meta name="theme-color" content="#FAF6F0">
 <link rel="preload" as="image" href="assets/window_W.jpg">
 <link rel="preload" as="image" href="assets/entrance_door.jpg">
-<title>또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.4</title>
+<title>또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.5</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <!-- v6.6 : 대문 웹폰트 3종(Playfair Display · Hahmlet · Gowun Batang)은 assets/fonts/*.woff2 로 자체 호스팅 (외부 CDN 지연·차단에도 글꼴 유지). 본문·카드용 Noto 폰트만 Google Fonts 사용 -->
@@ -1726,8 +1727,31 @@ body.mood-settle #panelToday .mood-gate { margin-bottom: 4px; }
 /* v6.6.1 : v13 fountain(756×1344)에서 잘라 낸 커튼 레이어(왼 0~48px · 오른 711~756px, y 436~906) — 정확히 같은 위치·비율 */
 .art-slide .share-vert-curtain.cl { left: 0%; top: 32.440%; width: 6.349%; height: 35.045%; }
 .art-slide .share-vert-curtain.cr { left: 94.048%; top: 32.440%; width: 5.952%; height: 35.045%; }
-body.window-open .share-vert-curtain.cl { animation: shareCurtainL 6.2s ease-in-out infinite; }
-body.window-open .share-vert-curtain.cr { animation: shareCurtainR 5.4s ease-in-out infinite; }
+/* v6.6.5 : 창문 닫힘 = 잔잔한 살랑임(기존 열림 수준) · 창문 열림 = 더 확실한 비대칭 살랑임 (세로·가로 공통) */
+body:not(.window-open) .share-vert-curtain.cl { animation: shareCurtainL 6.8s ease-in-out infinite; }
+body:not(.window-open) .share-vert-curtain.cr { animation: shareCurtainR 6.0s ease-in-out infinite; }
+body.window-open .share-vert-curtain.cl { animation: shareCurtainLStrong 4.7s ease-in-out infinite; }
+body.window-open .share-vert-curtain.cr { animation: shareCurtainRStrong 4.2s ease-in-out infinite; }
+@keyframes shareCurtainLStrong {
+  0%, 100% { transform: rotate(0deg) skewX(0deg) scaleX(1); }
+  11% { transform: rotate(-1.75deg) skewX(-0.72deg) scaleX(1.030); }
+  26% { transform: rotate(1.45deg) skewX(0.62deg) scaleX(1.020) translateX(-1.0px); }
+  41% { transform: rotate(-2.05deg) skewX(-0.84deg) scaleX(1.042) translateX(-1.4px); }
+  55% { transform: rotate(0.85deg) skewX(0.44deg) scaleX(1.014); }
+  68% { transform: rotate(-1.35deg) skewX(-0.56deg) scaleX(1.026) translateX(-0.7px); }
+  82% { transform: rotate(1.85deg) skewX(0.78deg) scaleX(1.034) translateX(-1.1px); }
+  92% { transform: rotate(-0.6deg) skewX(-0.28deg) scaleX(1.008); }
+}
+@keyframes shareCurtainRStrong {
+  0%, 100% { transform: rotate(0deg) skewX(0deg) scaleX(1); }
+  13% { transform: rotate(1.80deg) skewX(0.74deg) scaleX(1.030); }
+  29% { transform: rotate(-1.35deg) skewX(-0.58deg) scaleX(1.018) translateX(1.0px); }
+  43% { transform: rotate(2.05deg) skewX(0.86deg) scaleX(1.042) translateX(1.4px); }
+  57% { transform: rotate(-0.85deg) skewX(-0.42deg) scaleX(1.014); }
+  71% { transform: rotate(1.50deg) skewX(0.60deg) scaleX(1.026) translateX(0.8px); }
+  84% { transform: rotate(-1.70deg) skewX(-0.70deg) scaleX(1.032) translateX(1.1px); }
+  93% { transform: rotate(0.65deg) skewX(0.30deg) scaleX(1.010); }
+}
 @keyframes shareCurtainL {
   0%, 100% { transform: rotate(0deg) skewX(0deg) scaleX(1); }
   16% { transform: rotate(-0.85deg) skewX(-0.35deg) scaleX(1.012); }
@@ -2675,9 +2699,9 @@ body.wx-night.lamp-on-3 .lamp-tint { opacity: .82; }
 @media (max-width: 640px) { .deck-tip { font-size: 10.5px; } .deck-idx { font-size: 11.5px; } }
 @media (min-width: 900px) { .deck-view { height: clamp(380px, 64dvh, 640px); } }
 /* 2) 하단 카피라이트 — 인트로처럼 연하고 부드럽게 */
-.site-foot { color: rgba(255,255,255,.52); font-weight: 500; text-shadow: 0 1px 2px rgba(0,0,0,.28); }
-.site-foot-link { color: rgba(255,255,255,.52); font-weight: 500; text-shadow: 0 1px 2px rgba(0,0,0,.28); opacity: 1; }
-.site-foot-link span { text-decoration-color: rgba(255,255,255,.30); }
+.site-foot { color: rgba(255,251,243,.84); font-weight: 600; text-shadow: 0 1px 2px rgba(70,48,26,.52), 0 0 10px rgba(70,48,26,.26); }
+.site-foot-link { color: rgba(255,251,243,.86); font-weight: 600; text-shadow: 0 1px 2px rgba(70,48,26,.52), 0 0 10px rgba(70,48,26,.26); opacity: 1; }
+.site-foot-link span { text-decoration-color: rgba(255,251,243,.52); }
 .site-foot-link:active { opacity: .7; }
 /* 3) `오늘 방문 N명` — 주인장 전용 링크에서만 보이고, 일반 방문자에게는 숨김 */
 .presence-visits[hidden] { display: none !important; }
@@ -2729,6 +2753,49 @@ body.wide-view .art-wide-bg { opacity: 1; }
 @media (min-width: 521px) { .brand-badge .brand-sub { overflow: visible !important; text-overflow: clip !important; flex: 0 0 auto !important; } }
 /* v6.6.4 : 입장 후에도 대문 DOM 을 남겨 두고(인트로 다시 보기용) 숨김 처리 */
 #ddGate.dd-gate-away { display: none !important; }
+
+
+/* ============================================================
+ * v6.6.5 — 쉐어 테이블 가로 v13(1344×756) + 커튼 분리 레이어 + 자리별 찻잔 김·온기
+ * ============================================================ */
+.art-slide .share-wide-curtain { position: absolute; inset: auto; display: block; object-fit: fill; pointer-events: none; user-select: none; -webkit-user-drag: none; transform-origin: 50% 8%; will-change: transform; z-index: 2; }
+.art-slide .share-wide-curtain.cl { left: 1.19%; top: 18.0%; width: 13.02%; height: 63.0%; }
+.art-slide .share-wide-curtain.cr { left: 85.19%; top: 18.0%; width: 13.47%; height: 63.0%; }
+body:not(.share-portrait):not(.window-open) .share-wide-curtain.cl { animation: shareCurtainL 6.8s ease-in-out infinite; }
+body:not(.share-portrait):not(.window-open) .share-wide-curtain.cr { animation: shareCurtainR 6.0s ease-in-out infinite; }
+body:not(.share-portrait).window-open .share-wide-curtain.cl { animation: shareCurtainLStrong 4.7s ease-in-out infinite; }
+body:not(.share-portrait).window-open .share-wide-curtain.cr { animation: shareCurtainRStrong 4.2s ease-in-out infinite; }
+body.share-portrait .share-wide-curtain { display: none !important; }
+.art-slide[data-scene="share"] > video { display: none !important; }
+
+/* v6.6.5 : 자리별 찻잔 김(스팀) + 온기 광원 — 내 자리(seat-warm) · 다른 자리(seat-other-cup) 공통 */
+.cup-steam { position: absolute; left: 50%; bottom: 50%; width: 32px; height: 58px; transform: translate(-50%, 2px); pointer-events: none; z-index: 3; }
+.cup-steam i {
+  position: absolute; bottom: 0; width: 34%; height: 78%; border-radius: 50%;
+  background: linear-gradient(to top, rgba(255,253,248,0), rgba(255,249,239,.90) 38%, rgba(255,246,232,.55) 68%, rgba(255,246,232,0));
+  filter: blur(1.5px) drop-shadow(0 0 1.5px rgba(92,66,40,.42));
+  opacity: 0; animation: cupSteamRise 4.6s ease-in-out infinite;
+}
+.cup-steam i:nth-child(1) { left: 12%; animation-delay: 0s; }
+.cup-steam i:nth-child(2) { left: 38%; width: 28%; animation-delay: 1.45s; }
+.cup-steam i:nth-child(3) { left: 58%; width: 24%; animation-delay: 2.9s; }
+@keyframes cupSteamRise {
+  0% { transform: translate(-50%, 20%) scale(.45, .30) rotate(0deg); opacity: 0; }
+  18% { opacity: .85; }
+  55% { transform: translate(calc(-50% + 5px), -42%) scale(.72, .70) rotate(6deg); opacity: .62; }
+  100% { transform: translate(calc(-50% - 6px), -112%) scale(1.0, 1.02) rotate(-6deg); opacity: 0; }
+}
+.seat-other-cup { position: absolute; width: 74px; aspect-ratio: 1; transform: translate(-50%, -50%); pointer-events: none; z-index: 6; }
+.seat-other-cup .oc-glow {
+  position: absolute; inset: 0; border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,196,120,.52) 0%, rgba(255,170,90,.30) 36%, rgba(255,160,80,.10) 60%, rgba(255,160,80,0) 76%);
+  filter: blur(1.2px); animation: seatWarmPulse 4.6s ease-in-out infinite alternate;
+}
+.seat-other-steam { display: none !important; }
+body.share-portrait .seat-other-cup, body.space-share .seat-other-cup { width: 74px; }
+/* 온기 광원 — 햇빛 아래에서도 은은히 구분되도록 농도 보강 */
+.seat-warm-glow { background: radial-gradient(circle, rgba(255,198,124,.56) 0%, rgba(255,172,92,.32) 36%, rgba(255,160,80,.12) 60%, rgba(255,160,80,0) 78%); }
+.seat-warm-glow.ring { background: radial-gradient(circle, rgba(255,252,244,0) 56%, rgba(255,244,220,.44) 71%, rgba(255,236,200,0) 86%); }
 
 </style>
 </head>
@@ -2828,50 +2895,51 @@ body.wide-view .art-wide-bg { opacity: 1; }
         <!-- v5.3 : 5개 창가 테마 모두 5초 살랑임 루프 영상 — 창문 열림/닫힘과 무관하게 늘 재생 (지연 로딩: 지금 보는 테마 1개만 src 부착) -->
         <div class="art-slide active" data-scene="wW">
           <img src="assets/window_W.jpg" alt="" decoding="async" fetchpriority="high" draggable="false">
-          <video id="videoW" class="art-video" muted loop playsinline preload="none" poster="assets/window_W.jpg" data-src="assets/window_W.mp4?v=664" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoW" class="art-video" muted loop playsinline preload="none" poster="assets/window_W.jpg" data-src="assets/window_W.mp4?v=665" aria-hidden="true" tabindex="-1"></video>
           <!-- v5.5 : 창문 열림 전용 — 실사 커튼 살랑임 5초 루프 (닫힘 = 커튼 정지 / 열림 = 커튼 살랑임) -->
-          <video id="videoWOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_W.jpg" data-src="assets/window_W_open.mp4?v=664" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoWOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_W.jpg" data-src="assets/window_W_open.mp4?v=665" aria-hidden="true" tabindex="-1"></video>
         </div>
         <div class="art-slide" data-scene="wN">
           <img src="assets/window_N.jpg" alt="" decoding="async" draggable="false">
-          <video id="videoN" class="art-video" muted loop playsinline preload="none" poster="assets/window_N.jpg" data-src="assets/window_N.mp4?v=664" aria-hidden="true" tabindex="-1"></video>
-          <video id="videoNOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_N.jpg" data-src="assets/window_N_open.mp4?v=664" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoN" class="art-video" muted loop playsinline preload="none" poster="assets/window_N.jpg" data-src="assets/window_N.mp4?v=665" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoNOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_N.jpg" data-src="assets/window_N_open.mp4?v=665" aria-hidden="true" tabindex="-1"></video>
         </div>
         <div class="art-slide" data-scene="wE">
           <img src="assets/window_E.jpg" alt="" decoding="async" draggable="false">
-          <video id="videoE" class="art-video" muted loop playsinline preload="none" poster="assets/window_E.jpg" data-src="assets/window_E.mp4?v=664" aria-hidden="true" tabindex="-1"></video>
-          <video id="videoEOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_E.jpg" data-src="assets/window_E_open.mp4?v=664" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoE" class="art-video" muted loop playsinline preload="none" poster="assets/window_E.jpg" data-src="assets/window_E.mp4?v=665" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoEOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_E.jpg" data-src="assets/window_E_open.mp4?v=665" aria-hidden="true" tabindex="-1"></video>
         </div>
         <div class="art-slide" data-scene="wS">
           <!-- v5.7.1 : 에셋 URL에 `?v=58` 캐시 버스터 — 옛 v4/v5 캐시 이미지·영상이 남지 않게 -->
           <img src="assets/window_S.jpg?v=58" alt="" decoding="async" draggable="false">
-          <video id="videoS" class="art-video" muted loop playsinline preload="none" poster="assets/window_S.jpg?v=58" data-src="assets/window_S.mp4?v=664" aria-hidden="true" tabindex="-1"></video>
-          <video id="videoSOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_S.jpg?v=58" data-src="assets/window_S_open.mp4?v=664" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoS" class="art-video" muted loop playsinline preload="none" poster="assets/window_S.jpg?v=58" data-src="assets/window_S.mp4?v=665" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoSOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_S.jpg?v=58" data-src="assets/window_S_open.mp4?v=665" aria-hidden="true" tabindex="-1"></video>
         </div>
         <div class="art-slide" data-scene="wM">
           <!-- v5.8 : 닫힘 = window_M_closed.jpg + window_M_closed.mp4(바깥 풍경이 계속 살아 움직임) / 열림 = window_M.jpg + window_M.mp4 -->
           <img class="wm-img wm-closed" src="assets/window_M_closed.jpg?v=58" alt="" decoding="async" draggable="false">
-          <video id="videoMClosed" class="art-video wm-video-closed" muted loop playsinline preload="none" poster="assets/window_M_closed.jpg?v=64" data-src="assets/window_M_closed.mp4?v=664" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoMClosed" class="art-video wm-video-closed" muted loop playsinline preload="none" poster="assets/window_M_closed.jpg?v=64" data-src="assets/window_M_closed.mp4?v=665" aria-hidden="true" tabindex="-1"></video>
           <img class="wm-img wm-open" src="assets/window_M.jpg?v=58" alt="" decoding="async" draggable="false">
-          <video id="videoM" class="art-video wm-video-open" muted loop playsinline preload="none" poster="assets/window_M.jpg?v=64" data-src="assets/window_M.mp4?v=664" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoM" class="art-video wm-video-open" muted loop playsinline preload="none" poster="assets/window_M.jpg?v=64" data-src="assets/window_M.mp4?v=665" aria-hidden="true" tabindex="-1"></video>
         </div>
-        <div class="art-slide" data-scene="share"><img src="assets/window_share.jpg" alt="" decoding="async" draggable="false"><video id="videoShare" class="art-video" muted loop playsinline preload="none" poster="assets/window_share.jpg" data-src="assets/window_share.mp4?v=664" aria-hidden="true" tabindex="-1"></video><video id="videoShareOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_share.jpg" data-src="assets/window_share_open.mp4?v=664" aria-hidden="true" tabindex="-1"></video><div id="shareVertLayer" class="share-vert-layer" aria-hidden="true"><img class="share-vert-base" src="assets/window_share_vert.jpg" alt="" decoding="async" draggable="false"><img class="share-vert-curtain cl" src="assets/window_share_vert_curtain_l.png" alt="" draggable="false"><img class="share-vert-curtain cr" src="assets/window_share_vert_curtain_r.png" alt="" draggable="false"></div></div>
-        <div class="art-slide" data-scene="willow"><img src="assets/outdoor_willow.jpg" alt="" decoding="async" draggable="false"><video id="videoWillow" class="art-video" muted loop playsinline preload="none" poster="assets/outdoor_willow.jpg" data-src="assets/outdoor_willow.mp4?v=664" aria-hidden="true" tabindex="-1"></video></div>
+        <div class="art-slide" data-scene="share"><img src="assets/window_share.jpg?v=665" alt="" decoding="async" draggable="false"><img class="share-wide-curtain cl" src="assets/window_share_wide_curtain_l.png?v=665" alt="" draggable="false" aria-hidden="true"><img class="share-wide-curtain cr" src="assets/window_share_wide_curtain_r.png?v=665" alt="" draggable="false" aria-hidden="true"><video id="videoShare" class="art-video" muted loop playsinline preload="none" poster="assets/window_share.jpg?v=665" aria-hidden="true" tabindex="-1"></video><video id="videoShareOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_share.jpg?v=665" aria-hidden="true" tabindex="-1"></video><div id="shareVertLayer" class="share-vert-layer" aria-hidden="true"><img class="share-vert-base" src="assets/window_share_vert.jpg" alt="" decoding="async" draggable="false"><img class="share-vert-curtain cl" src="assets/window_share_vert_curtain_l.png" alt="" draggable="false"><img class="share-vert-curtain cr" src="assets/window_share_vert_curtain_r.png" alt="" draggable="false"></div></div>
+        <div class="art-slide" data-scene="willow"><img src="assets/outdoor_willow.jpg" alt="" decoding="async" draggable="false"><video id="videoWillow" class="art-video" muted loop playsinline preload="none" poster="assets/outdoor_willow.jpg" data-src="assets/outdoor_willow.mp4?v=665" aria-hidden="true" tabindex="-1"></video></div>
         <!-- v6.6.1 : 야외 유채꽃밭 — 둥근 원목 의자가 담긴 새 실사 구도(정지 이미지) + 은은한 바람·꽃가루(.canola-ambient). 옛 영상(의자 없음)은 재생하지 않는다 -->
         <div class="art-slide" data-scene="canola"><img src="assets/outdoor_canola.jpg?v=661" alt="" decoding="async" draggable="false"><div class="canola-ambient" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="petal"></i><i></i><i></i><i class="petal"></i><i></i><i></i><i class="petal"></i><i></i></div></div>
         <div id="seatLayer" class="seat-layer" hidden aria-label="쉐어 테이블 자리 선택">
-          <button class="seat-btn" type="button" data-seat="1" style="left:35.57%;top:65.87%" aria-label="1번 자리" aria-pressed="false"><span class="seat-num">1</span><span class="seat-mine">내 자리</span></button>
-          <button class="seat-btn" type="button" data-seat="2" style="left:31.55%;top:73.81%" aria-label="2번 자리" aria-pressed="false"><span class="seat-num">2</span><span class="seat-mine">내 자리</span></button>
-          <button class="seat-btn" type="button" data-seat="3" style="left:31.25%;top:89.15%" aria-label="3번 자리" aria-pressed="false"><span class="seat-num">3</span><span class="seat-mine">내 자리</span></button>
-          <button class="seat-btn" type="button" data-seat="4" style="left:64.43%;top:66.14%" aria-label="4번 자리" aria-pressed="false"><span class="seat-num">4</span><span class="seat-mine">내 자리</span></button>
-          <button class="seat-btn" type="button" data-seat="5" style="left:68.15%;top:71.16%" aria-label="5번 자리" aria-pressed="false"><span class="seat-num">5</span><span class="seat-mine">내 자리</span></button>
-          <button class="seat-btn" type="button" data-seat="6" style="left:66.22%;top:89.42%" aria-label="6번 자리" aria-pressed="false"><span class="seat-num">6</span><span class="seat-mine">내 자리</span></button>
+          <button class="seat-btn" type="button" data-seat="1" style="left:37.20%;top:66.50%" aria-label="1번 자리" aria-pressed="false"><span class="seat-num">1</span><span class="seat-mine">내 자리</span></button>
+          <button class="seat-btn" type="button" data-seat="2" style="left:33.40%;top:70.80%" aria-label="2번 자리" aria-pressed="false"><span class="seat-num">2</span><span class="seat-mine">내 자리</span></button>
+          <button class="seat-btn" type="button" data-seat="3" style="left:30.30%;top:77.50%" aria-label="3번 자리" aria-pressed="false"><span class="seat-num">3</span><span class="seat-mine">내 자리</span></button>
+          <button class="seat-btn" type="button" data-seat="4" style="left:62.80%;top:66.50%" aria-label="4번 자리" aria-pressed="false"><span class="seat-num">4</span><span class="seat-mine">내 자리</span></button>
+          <button class="seat-btn" type="button" data-seat="5" style="left:66.80%;top:70.80%" aria-label="5번 자리" aria-pressed="false"><span class="seat-num">5</span><span class="seat-mine">내 자리</span></button>
+          <button class="seat-btn" type="button" data-seat="6" style="left:71.00%;top:77.00%" aria-label="6번 자리" aria-pressed="false"><span class="seat-num">6</span><span class="seat-mine">내 자리</span></button>
         </div>
         <!-- v5.2 : 내 자리 표시 — 실사 사진과 어우러지는 부드러운 따뜻한 원형 온기 헤일로만 (그림 없음) -->
         <div id="seatWarm" class="seat-warm" hidden aria-hidden="true" data-seat="0">
           <span class="seat-warm-glow"></span>
           <span class="seat-warm-glow ring"></span>
           <span class="seat-warm-ring-once"></span>
+          <span class="cup-steam seat-warm-steam" aria-hidden="true"><i></i><i></i><i></i></span>
         </div>
         <!-- v5.2 : 다른 실제 접속자가 머무는 자리 — 은은한 작은 따뜻한 빛 점만 -->
         <div id="seatOther" class="seat-other-layer" hidden aria-hidden="true"></div>
@@ -2927,8 +2995,8 @@ body.wide-view .art-wide-bg { opacity: 1; }
 
   <!-- v5.6 안내 배너 (새 버전 첫 접속 시에만 · 닫으면 기억) -->
   <div id="v4Banner" class="v4-banner" hidden role="status">
-    <span class="v4-banner-txt">또똣모먼트 v6.6.4 — 새 아이콘·넓게 보기·자연스러운 바람 영상이 도착했어요!</span>
-    <button id="v4BannerClose" class="v4-banner-close" type="button" aria-label="v6.6.4 안내 닫기">✕</button>
+    <span class="v4-banner-txt">또똣모먼트 v6.6.5 — 입장 영상 복구·한 방향 바다 루프·새 쉐어 테이블이 도착했어요!</span>
+    <button id="v4BannerClose" class="v4-banner-close" type="button" aria-label="v6.6.5 안내 닫기">✕</button>
   </div>
 
   <!-- v5.2 : 첫 입장 직후 ⋯ 버튼 옆 작은 온보딩 말풍선 (누르거나 6.5초 뒤 사라짐) -->
@@ -3269,7 +3337,6 @@ body.wide-view .art-wide-bg { opacity: 1; }
             <p class="done-src" id="doneSrc"></p>
             <div class="done-actions">
               <button class="btn primary" id="saveCardBtn" type="button"><i class="dd-ico ico-camera" aria-hidden="true"></i> 이미지 저장</button>
-              <button class="btn ghost" id="doneArchiveBtn" type="button"><i class="dd-ico ico-drawer" aria-hidden="true"></i> 내 마음 서랍</button>
               <button class="btn ghost" id="nextBtn" type="button"><i class="dd-ico ico-pen" aria-hidden="true"></i> 다음 문장</button>
             </div>
           </div>
@@ -3440,7 +3507,7 @@ body.wide-view .art-wide-bg { opacity: 1; }
   </div>
 
   <footer id="siteFoot" class="site-foot" aria-label="저작권 및 버전">
-    <span class="site-foot-copy">© 2026 무늬셜 · v6.6.4 · 풍경·음악 AI 활용</span>
+    <span class="site-foot-copy">© 2026 무늬셜 · v6.6.5 · 풍경·음악 AI 활용</span>
     <button id="introReplayBtn" class="site-foot-link" type="button" aria-label="입장 인트로 다시 보기"><span>인트로 다시 보기</span></button>
   </footer>
 
@@ -4829,7 +4896,23 @@ const ART_SCENES = {
 
 /* v6.6.1 : 쉐어 테이블 자리 좌표 — 넓은 화면(16:9 원본 1344×756) / 모바일 세로 실사 구도(v13 fountain 756×1344)
  *   · 세로 6석: 1·4 먼쪽 의자 등받이, 2·5 가운데 의자 등받이, 3·6 가까운 의자 좌석 중앙에 정렬 */
-const SHARE_WIDE_SEATS = { 1: [35.57, 65.87], 2: [31.55, 73.81], 3: [31.25, 89.15], 4: [64.43, 66.14], 5: [68.15, 71.16], 6: [66.22, 89.42] };
+/* v6.6.5 : 가로 v13 fountain(1344×756 · 의자 6개·잔 6개) 기준 — 1·2·3 왼쪽 먼→가까운 의자 등받이, 4·5·6 오른쪽 먼→가까운 의자 등받이 */
+const SHARE_WIDE_SEATS = { 1: [37.2, 66.5], 2: [33.4, 70.8], 3: [30.3, 77.5], 4: [62.8, 66.5], 5: [66.8, 70.8], 6: [71.0, 77.0] };
+/* v6.6.5 : 자리별 찻잔 입구(김 시작점) 좌표 — 가로(1344×756) / 세로(756×1344), 각 이미지 안 비율(0~100) */
+const SHARE_WIDE_CUPS = { 1: [46.1, 63.0], 2: [43.2, 67.3], 3: [42.0, 73.6], 4: [54.4, 62.3], 5: [56.3, 66.4], 6: [57.2, 71.9] };
+const SHARE_PORTRAIT_CUPS = { 1: [44.4, 58.6], 2: [42.4, 61.2], 3: [40.2, 64.5], 4: [59.6, 58.0], 5: [60.9, 60.8], 6: [62.3, 63.5] };
+/* 자리별 찻잔 좌표를 현재 프레임 기준 %로 변환 (세로는 v13 세로 레이어 배치를 반영) */
+function shareCupPointPct(seat, portrait) {
+  const map = portrait ? SHARE_PORTRAIT_CUPS : SHARE_WIDE_CUPS;
+  const p = map[seat]; if (!p) return null;
+  if (!portrait) return [p[0], p[1]];
+  const w = window.innerWidth || 390, h = window.innerHeight || 844;
+  let sc = Math.max(w / SHARE_VERT_IW, h / SHARE_VERT_IH);
+  if (state.wideView) sc = sc * 0.72;
+  const dw = SHARE_VERT_IW * sc, dh = SHARE_VERT_IH * sc;
+  const ox = (w - dw) / 2, oy = (h - dh) / 2;
+  return [(ox + p[0] / 100 * dw) / w * 100, (oy + p[1] / 100 * dh) / h * 100];
+}
 const SHARE_PORTRAIT_SEATS = { 1: [30.69, 58.78], 2: [25.13, 62.05], 3: [21.83, 73.66], 4: [71.96, 58.78], 5: [76.98, 62.05], 6: [80.95, 73.66] };
 /* v6.6.1 : 세로 실사 구도는 v13 한 장(756×1344 · 천장 ~30% 균형)만 사용 — 상하 확장(tall) 없이 cover 로 390×844·긴 폰 모두 대응 */
 const SHARE_VERT_IW = 756, SHARE_VERT_IH = 1344;
@@ -5162,7 +5245,7 @@ function createArtStage() {
       const key = ks[i];
       const v = windowOpenVideoMap[key];
       if (!v) continue;
-      if (key === 'share' && isNarrowSharePortrait()) { try { v.pause(); } catch (e) {} v.classList.remove('playing'); continue; }
+      if (key === 'share') { try { v.pause(); } catch (e) {} v.classList.remove('playing'); continue; }
       const want = (S.windowOpen && key === sceneId);
       if (want) {
         if (windowOpenFailed[key]) { v.classList.remove('playing'); continue; }
@@ -5223,8 +5306,8 @@ function createArtStage() {
       const key = windowVideoKeys[i];
       const v = windowVideoMap[key];
       if (!v) continue;
-      /* v6.6 : 모바일 세로 쉐어 테이블은 실사 세로 구도+커튼 레이어(정적/살랑임 CSS)로 처리 — 16:9 영상은 쉬어 둔다 */
-      if (key === 'share' && isNarrowSharePortrait()) { try { v.pause(); } catch (e) {} v.classList.remove('playing'); continue; }
+      /* v6.6.5 : 쉐어 테이블은 세로·가로 모두 새 v13 실사 구도 + CSS 커튼 살랑임 — 바다 영상은 재생하지 않는다(정적 바다) */
+      if (key === 'share') { try { v.pause(); } catch (e) {} v.classList.remove('playing'); continue; }
       /* v6.6.1 : 야외 유채꽃밭은 새 둥근 의자가 담긴 정지 실사 구도만 — 옛 영상(의자 없음)은 재생하지 않는다 */
       if (key === 'canola') { try { v.pause(); } catch (e) {} v.classList.remove('playing'); continue; }
       if (key === sceneId) {
@@ -5423,6 +5506,7 @@ function createArtStage() {
         vl.style.width = lay.dw.toFixed(1) + 'px'; vl.style.height = lay.dh.toFixed(1) + 'px';
       }
       shareSeatCoords(true);
+      try { syncShareWarmCup(); syncShareOtherCups(); } catch (e) {}
       const meta = shareVertMeta();
       steamBox.style.left = ((lay.ox + meta.steam[0] * lay.dw) / w * 100).toFixed(2) + '%';
       steamBox.style.top = ((lay.oy + meta.steam[1] * lay.dh) / h * 100).toFixed(2) + '%';
@@ -5434,6 +5518,7 @@ function createArtStage() {
       return;
     }
     shareSeatCoords(false);
+    try { syncShareWarmCup(); syncShareOtherCups(); } catch (e) {}
     frame.style.transform = '';
     frame.style.transformOrigin = '50% 50%';
     const s = Math.max(w / ART_IW, h / ART_IH);
@@ -5533,7 +5618,7 @@ window.DDODDOT_FIREBASE_CONFIG = window.DDODDOT_FIREBASE_CONFIG || {
 };
 
 const ROOM = { NAME: 'main', MAX_SEATED: 70, MAX_QUEUE: 10, STALE_MS: 10 * 60 * 1000, HEARTBEAT_MS: 20000, SDK: 'https://www.gstatic.com/firebasejs/10.12.0/' };
-const ROOM_BASE_TITLE = '또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.4';
+const ROOM_BASE_TITLE = '또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.5';
 const ROOM_READY_TITLE = '입장 가능! — 또똣모먼트';
 
 /* v6.5 : 수동 차단 — Firebase banned/{uid} 가 true 일 때만 입장·피드백을 막는다 (자동 차단 없음 · 운영자가 콘솔에서 직접 등록) */
@@ -6188,7 +6273,7 @@ const LS_KEYS = {
   heartDay: 'ddoddot_heart_day_v1', heartLiked: 'pilssa.hall.v2.heartLiked'
 };
 const SEEN_VERSION_KEY = 'pilssa_seen_version';
-const APP_VERSION = 'v6.6.4';
+const APP_VERSION = 'v6.6.5';
 const SEAT_KEY = 'ddoddot_seat_v1';
 const WIND_RESET_KEY = 'ddoddot_wind_off_v52';
 const LAMP_HINT_KEY = 'ddoddot_lamp_hint_v58';
@@ -6788,6 +6873,20 @@ function rectOverlapArea(a, b) {
   const h = Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top);
   return (w > 0 && h > 0) ? w * h : 0;
 }
+/* v6.6.5 : 자리별 찻잔 위 온기·김 레이어 위치 동기화 (가로↔세로 전환·리사이즈 때) */
+function syncShareOtherCups() {
+  const portrait = document.body.classList.contains('share-portrait');
+  document.querySelectorAll('#seatOther .seat-other-cup').forEach(function (el) {
+    const seat = parseInt(el.getAttribute('data-seat'), 10); const pt = shareCupPointPct(seat, portrait);
+    if (pt) { el.style.left = pt[0].toFixed(2) + '%'; el.style.top = pt[1].toFixed(2) + '%'; }
+  });
+}
+function syncShareWarmCup() {
+  const warm = $('seatWarm'); if (!warm || warm.hidden) return;
+  const seat = parseInt(warm.getAttribute('data-seat'), 10) || 0; if (!seat) return;
+  const pt = shareCupPointPct(seat, document.body.classList.contains('share-portrait'));
+  if (pt) { warm.style.left = pt[0].toFixed(2) + '%'; warm.style.top = pt[1].toFixed(2) + '%'; }
+}
 function resolveSeatLabelCollisions() {
   const others = Array.from(document.querySelectorAll('#seatOther .seat-other'));
   if (!others.length) return;
@@ -6872,9 +6971,12 @@ function renderOtherSeats() {
     }
     const showLabel = !!(nick || status);
     const once = freshSeats.indexOf(seat) >= 0 ? ' once' : '';
+    /* v6.6.5 : 다른 자리도 그 자리 찻잔 바로 위에만 온기 광원 + 김 (좌석 표시·별칭은 의자 그대로) */
+    const cp2 = shareCupPointPct(seat, document.body.classList.contains('share-portrait')) || [parseFloat(left) || 50, parseFloat(top) || 50];
+    html += '<div class="seat-other-cup' + once + '" data-seat="' + seat + '" style="left:' + cp2[0].toFixed(2) + '%;top:' + cp2[1].toFixed(2) + '%" aria-hidden="true">' +
+      '<span class="oc-glow"></span><span class="cup-steam" aria-hidden="true"><i></i><i></i><i></i></span></div>';
     html += '<div class="seat-other' + (below ? ' nick-below' : '') + once + '" data-seat="' + seat + '" data-nick="' + escNick(nick) + '" data-status="' + escNick(status) + '" style="left:' + left + ';top:' + top + '" aria-hidden="true">' +
       '<span class="seat-other-halo"></span><span class="seat-other-ring"></span><span class="seat-other-dot"></span>' +
-      '<span class="seat-other-steam" aria-hidden="true"><i></i><i></i><i></i></span>' +
       (showLabel ? nickHtml(nick, status) : '') + '</div>';
   }
   layer.innerHTML = html;
@@ -7853,7 +7955,9 @@ function applySeatUI() {
     if (state.space === 'share' && seatBtn) {
       const prevSeat = parseInt(warm.getAttribute('data-seat'), 10) || 0;
       const newSeat = state.shareSeat;
-      const wl = seatBtn.style.left, wt = seatBtn.style.top;
+      /* v6.6.5 : 온기 광원·김은 의자가 아니라 내 자리 찻잔 바로 위에 — 잔 좌표 기준 */
+      const cp = shareCupPointPct(newSeat, document.body.classList.contains('share-portrait')) || [parseFloat(seatBtn.style.left) || 50, parseFloat(seatBtn.style.top) || 50];
+      const wl = cp[0].toFixed(2) + '%', wt = cp[1].toFixed(2) + '%';
       if (warm.hidden || prevSeat !== newSeat) {
         if (warmSeatTimer) { clearTimeout(warmSeatTimer); warmSeatTimer = 0; }
         if (warm.hidden || prevSeat === 0) {
@@ -7881,6 +7985,7 @@ function applySeatUI() {
   }
   try { if (api3d && api3d.shareReframe) api3d.shareReframe(); } catch (e) {}
   renderOtherSeats();
+  try { syncShareOtherCups(); } catch (e) {}
   try { syncMineSeatOffset(); } catch (e) {}
   try { renderMySeatText(); } catch (e) {}
   try { syncSeatBarVisibility(); } catch (e) {}
@@ -10204,7 +10309,6 @@ function bindUI() {
   /* v5.5 : `오늘의 문장 / 내 문장` 탭 삭제 (📖 문장 수집 단일 코너) */
   const cbb = $('cardBackBtn'); if (cbb) cbb.addEventListener('click', function () { setCardStep(1); });
   $('archiveBtn').addEventListener('click', function () { openArchive('archive'); });
-  $('doneArchiveBtn').addEventListener('click', function () { openArchive('archive'); });
   $('archClose').addEventListener('click', closeArchive);
   $('archiveModal').addEventListener('click', function (e) { if (e.target && e.target.getAttribute && e.target.getAttribute('data-close') === '1') closeArchive(); });
   $('previewClose').addEventListener('click', closePreview);
@@ -11084,6 +11188,7 @@ function initGate() {
   const walkInLoading = $('walkInLoading');
   let walkLoadingTimer = 0;
   let walkState = 'idle'; /* idle | walking | done */
+  let walkMode = 'enter'; /* v6.6.5 : 'enter' 첫 입장/재방문 | 'replay' 인트로 다시 보기 */
   let walkTimers = [];
   let walkStarted = false;
   let doorLeadTimer = 0;
@@ -11118,12 +11223,21 @@ function initGate() {
     if (!gate) return;
     setTimeout(function () { gate.classList.add('dd-gate-away'); }, delay);
   }
-  /* 기존 나무문 열림 애니메이션 — 영상 실패·자동재생 차단·모션 최소화 시 즉시 폴백 */
+  /* 기존 나무문 열림 애니메이션 — 영상 실패·자동재생 차단 시 폴백 (v6.6.5 : 재생 실패 시에만) */
   function doorFallback() {
     if (walkState === 'done') return;
     walkState = 'done'; clearWalkTimers();
     hideWalkLoading();
     hideWalkOverlay();
+    if (walkMode === 'replay') {
+      /* v6.6.5 : `인트로 다시 보기` 영상 실패 시 — 기존 Ken Burns 줌인으로 안전하게 폴백 */
+      gate.classList.add('dd-door-opening');
+      doorLeadTimer = setTimeout(function () { doorLeadTimer = 0; gate.classList.add('dd-intro-zoom'); }, 150);
+      walkTimers.push(setTimeout(function () { if (introReplayBusy) endIntroReplay(); }, 1480 + 220));
+      setTimeout(function () { if (state.entered) toast('또똣모먼트에 오신 걸 환영해요', 1800); }, 1900);
+      setTimeout(function () { try { showDrawerHint(); } catch (e) {} }, 2950);
+      return;
+    }
     gate.classList.remove('dd-gate-entering');
     gate.classList.add('dd-door-opening');
     try { enterSanctuary(); } catch (e) { console.error('[pilssa] enter failed', e); }
@@ -11134,61 +11248,115 @@ function initGate() {
     /* v5.9 : 입장 후 대기 시간 단축 (첫 방문 안내 팝업) */
     try { scheduleTourAsk(1900); } catch (e) {}
   }
-  /* v6.6 : 입장 전환 — 영상(walk_in.mp4) 대신 대문 이미지 Ken Burns 줌인 + 크로스페이드로 서재 창가에 안착
-   *   · 첫 방문: 1.45초 줌인 + 크로스페이드 + 또각또각 발소리 5걸음 + 환영 인사
-   *   · 재방문: 0.52초 빠른 입장(짧은 줌 + 3걸음 + 시간대별 짧은 한 줄)
-   *   · Esc/건너뛰기 → finishWalk() 즉시 마무리 */
+  /* v6.6.5 : 입장 전환 — 7초 POV 입장 영상(walk_in.mp4) 복구
+   *   · 문 열림 → 복도 꺾어 들어감 → 동그란 창문 → 창가 착석 7초를 처음부터 끝까지 재생
+   *   · 첫 방문·재방문 모두 재생(건너뛰기·Esc 상시) · `인트로 다시 보기` 도 같은 영상을 처음부터 다시 재생
+   *   · 클릭 제스처 안에서 오디오 언락 후 `또각또각` 발소리 5걸음 (음소거 시 무음) · walk_in.mp4 자체 오디오는 muted 고정
+   *   · 로딩 중 `문을 여는 중…` · 재생 실패/자동재생 차단 시에만 doorFallback()/Ken Burns 폴백 */
+  let walkReturning = false;
   function finishWalk() {
     if (walkState !== 'walking') return;
     walkState = 'done'; clearWalkTimers();
-    hideWalkLoading(true);
+    hideWalkLoading();
+    try { if (walkInVideo) walkInVideo.pause(); } catch (e) {}
     if (doorLeadTimer) { clearTimeout(doorLeadTimer); doorLeadTimer = 0; }
-    if (!state.entered) { try { enterSanctuary({ delayWelcome: true, doorSteps: 3 }); } catch (e) { console.error('[pilssa] enter failed', e); } }
-    gate.classList.remove('dd-door-opening');
-    gate.classList.add('dd-intro-zoom-quick');
-    removeGateLater(680);
+    if (walkMode === 'replay') {
+      /* v6.6.5 : 인트로 다시 보기 영상 끝(또는 건너뛰기) → 대문 숨기고 입장 상태 그대로 복귀 */
+      if (walkIn) {
+        walkIn.classList.add('fading');
+        setTimeout(function () { walkIn.hidden = true; walkIn.classList.remove('fading'); }, 900);
+      }
+      endIntroReplay();
+      return;
+    }
+    document.documentElement.classList.add('dd-entered');
+    gate.classList.add('dd-gate-entering');
+    if (walkIn) {
+      walkIn.classList.add('fading');
+      setTimeout(function () { walkIn.hidden = true; walkIn.classList.remove('fading'); }, 900);
+    }
+    removeGateLater(1000);
+    if (!state.entered) { try { enterSanctuary({ delayWelcome: true, skipDoorSound: true }); } catch (e) { console.error('[pilssa] enter failed', e); } }
+    setTimeout(function () { if (state.entered) toast(walkReturning ? returningGreetingLine() : '또똣모먼트에 오신 걸 환영해요', 1800); }, 1050);
+    /* v5.5 : 환영 토스트(약 2.85초까지)가 사라진 뒤 ⋯ 말풍선을 띄워 겹치지 않게 */
+    setTimeout(function () { try { showDrawerHint(); } catch (e) {} }, 2950);
+    /* v5.8 : #26 첫 방문이면 '이곳에 처음 오셨나요?' 팝업 · v5.9 대기 시간 단축 */
+    try { scheduleTourAsk(1700); } catch (e) {}
   }
   function startWalkIn() {
     walkState = 'walking'; walkStarted = false;
-    const returning = introSeenBefore();
+    walkReturning = introSeenBefore();
     markIntroSeen();
-    if (walkIn) { walkIn.hidden = true; walkIn.classList.remove('fading'); }
-    try { if (walkInVideo) walkInVideo.pause(); } catch (e) {}
-    hideWalkLoading(true);
-    /* 문 열고 들어가기 클릭 직후(사용자 제스처 언락 상태) — 창가 서재 안착 + 또각또각 발소리 복구(음소거 시 무음) */
-    try { enterSanctuary({ delayWelcome: true, doorSteps: returning ? 3 : 5 }); } catch (e) { console.error('[pilssa] enter failed', e); }
-    document.documentElement.classList.add('dd-entered');
-    const zoomCls = returning ? 'dd-intro-zoom-quick' : 'dd-intro-zoom';
-    const dur = returning ? 560 : 1480;
-    if (returning) {
-      gate.classList.add(zoomCls);
-    } else {
-      gate.classList.add('dd-door-opening');
-      doorLeadTimer = setTimeout(function () { doorLeadTimer = 0; gate.classList.add(zoomCls); }, 150);
+    walkIn.hidden = false;
+    walkIn.classList.remove('fading');
+    showWalkLoading();
+    if (!walkInVideo.getAttribute('src')) {
+      walkInVideo.setAttribute('src', walkInVideo.getAttribute('data-src') || 'assets/walk_in.mp4');
+      try { walkInVideo.load(); } catch (e) {}
     }
-    removeGateLater(dur + 260);
-    walkTimers.push(setTimeout(function () { walkState = 'done'; }, dur));
-    if (returning) {
-      /* 재방문 : 환영 토스트 대신 시간대별 짧은 한 줄 */
-      setTimeout(function () { if (state.entered) toast(returningGreetingLine(), 1600); }, 760);
-      setTimeout(function () { try { showDrawerHint(); } catch (e) {} }, dur + 1500);
-      try { scheduleTourAsk(1700); } catch (e) {}
-    } else {
-      setTimeout(function () { if (state.entered) toast('또똣모먼트에 오신 걸 환영해요', 1800); }, 1900);
-      setTimeout(function () { try { showDrawerHint(); } catch (e) {} }, 2950);
-      try { scheduleTourAsk(1700); } catch (e) {}
+    try { walkInVideo.pause(); } catch (e) {}
+    try { walkInVideo.currentTime = 0; } catch (e) {}
+    /* v5.2 : 입장 영상 자체 오디오 트랙은 항상 음소거 — AI 현장음(훅훅 바람)이 들리지 않게 muted 고정 */
+    try { walkInVideo.volume = 0; } catch (e) {}
+    walkInVideo.muted = true;
+    try { walkInVideo.setAttribute('muted', ''); } catch (e) {}
+    try { walkInVideo.setAttribute('playsinline', ''); walkInVideo.setAttribute('webkit-playsinline', ''); } catch (e) {}
+    /* 영상 뒤에서 창가 서재가 미리 안착해, 영상이 끝나면 바로 고요한 창가가 드러납니다 */
+    if (!state.entered) { try { enterSanctuary({ delayWelcome: true, skipDoorSound: true }); } catch (e) { console.error('[pilssa] enter failed', e); } }
+    /* 클릭 제스처 안에서 오디오 언락 + 또각또각 발소리 5걸음 (음소거 시 무음) */
+    try {
+      sound.ensure(); sound.resume();
+      if (state.sound.master) sound.enterDoor(5);
+    } catch (e) { console.warn('[pilssa] walk-in audio', e); }
+    if (walkMode !== 'replay') gate.classList.add('dd-gate-entering');
+    function onPlaying() { walkStarted = true; hideWalkLoading(); }
+    walkInVideo.addEventListener('playing', onPlaying, { once: true });
+    walkInVideo.addEventListener('timeupdate', function onTU() {
+      if (!walkStarted && walkInVideo.currentTime > 0.05) { walkStarted = true; hideWalkLoading(); walkInVideo.removeEventListener('timeupdate', onTU); }
+    });
+    walkInVideo.addEventListener('ended', finishWalk, { once: true });
+    walkInVideo.addEventListener('error', doorFallback, { once: true });
+    function tryPlay() {
+      walkInVideo.muted = true;
+      let p = null;
+      try { p = walkInVideo.play(); } catch (e) { p = null; }
+      if (p && typeof p.then === 'function') {
+        p.then(function () { walkStarted = true; hideWalkLoading(); }).catch(function () { doorFallback(); });
+      } else if (!p) { doorFallback(); }
     }
+    tryPlay();
+    /* 첫 프레임 버퍼링 지연 대비 재시도 → 실패 시에만 폴백 · 마지막 안전 타이머(16초) */
+    walkTimers.push(setTimeout(function () { if (walkState === 'walking' && !walkStarted) tryPlay(); }, 3500));
+    walkTimers.push(setTimeout(function () { if (walkState === 'walking' && !walkStarted) doorFallback(); }, 9000));
+    walkTimers.push(setTimeout(function () { if (walkState === 'walking') finishWalk(); }, 16000));
   }
   if (walkInSkip) walkInSkip.addEventListener('click', function () { if (walkState === 'walking') finishWalk(); });
-  document.addEventListener('keydown', function (e) { if (e.key !== 'Escape') return; if (introReplayBusy) { if (opening) endIntroReplay(); return; } if (walkState === 'walking') finishWalk(); const sh = $('ddInstallSheet'); if (sh && !sh.hidden) sh.hidden = true; });
-  /* v6.6 : 입장 영상(walk_in.mp4)은 기본 입장 동선에서 제외 — 미리 받지 않는다 (파일은 호환용으로 남겨 둠) */
-  function preloadWalkIn() { /* no-op */ }
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    if (introReplayBusy) { if (opening) finishWalk(); return; }
+    if (walkState === 'walking') finishWalk();
+    const sh = $('ddInstallSheet'); if (sh && !sh.hidden) sh.hidden = true;
+  });
+  /* v6.6.5 : 대문이 열려 있는 동안 입장 영상(7초)을 미리 준비 — 버퍼링 지연으로 동그란 창문 구간을 건너뛰지 않게 */
+  function preloadWalkIn() {
+    try {
+      if (!walkInVideo) return;
+      if (!walkInVideo.getAttribute('src')) {
+        walkInVideo.setAttribute('preload', 'auto');
+        walkInVideo.setAttribute('src', walkInVideo.getAttribute('data-src') || 'assets/walk_in.mp4');
+        try { walkInVideo.load(); } catch (e) {}
+      }
+    } catch (e) {}
+  }
   preloadWalkIn();
   /* v6.6.4 : `인트로 다시 보기` — 진짜 첫 대문으로 복귀 → `문 열고 들어가기` 클릭 시 첫 방문과 같은 풀 줌인 + 발소리 5걸음 */
   function resetGateForReplay() {
     clearWalkTimers();
     if (doorLeadTimer) { clearTimeout(doorLeadTimer); doorLeadTimer = 0; }
-    opening = false; doorChecking = false; walkState = 'idle';
+    opening = false; doorChecking = false; walkState = 'idle'; walkMode = 'enter';
+    hideWalkLoading(true);
+    if (walkIn) { walkIn.hidden = true; walkIn.classList.remove('fading'); }
+    try { if (walkInVideo) { walkInVideo.pause(); try { walkInVideo.currentTime = 0; } catch (e0) {} } } catch (e) {}
     const sh = $('ddInstallSheet'); if (sh) sh.hidden = true;
     gate.classList.remove('dd-gate-away', 'dd-gate-entering', 'dd-door-opening', 'dd-intro-zoom', 'dd-intro-zoom-quick', 'dd-gate-leaving');
     try { window.__DD_GATE_ACTIVE__ = true; } catch (e) {}
@@ -11202,19 +11370,30 @@ function initGate() {
     opening = false; doorChecking = false; walkState = 'done';
     gate.classList.remove('dd-door-opening', 'dd-intro-zoom', 'dd-intro-zoom-quick', 'dd-gate-entering', 'dd-gate-leaving');
     gate.classList.add('dd-gate-away');
+    hideWalkLoading(true);
+    if (walkIn && !walkIn.hidden) {
+      walkIn.classList.add('fading');
+      setTimeout(function () { walkIn.hidden = true; walkIn.classList.remove('fading'); }, 900);
+    }
     introReplayBusy = false;
+    walkMode = 'enter';
     try { window.__DD_GATE_ACTIVE__ = false; } catch (e) {}
   }
   function replayOpenDoor() {
     if (!introReplayBusy || opening) return;
     opening = true;
-    walkState = 'walking';
+    walkMode = 'replay';
     try { window.__DD_GATE_ACTIVE__ = false; } catch (e) {}
-    /* 사용자 클릭 제스처 안에서 오디오 언락 — 첫 방문과 같은 `또각또각` 5걸음 */
+    clearWalkTimers();
+    if (walkIn && walkInVideo) {
+      /* v6.6.5 : 인트로 다시 보기 — 첫 방문과 같은 walk_in.mp4 7초를 처음부터 끝까지 재생 (발소리 5걸음 · 음소거 시 무음) */
+      startWalkIn();
+      return;
+    }
+    /* 영상 요소가 없을 때만 기존 Ken Burns 폴백 */
     try { sound.ensure(); sound.resume(); if (state.sound.master) sound.enterDoor(5); } catch (e) { console.warn('[pilssa] replay audio', e); }
     gate.classList.add('dd-door-opening');
     doorLeadTimer = setTimeout(function () { doorLeadTimer = 0; gate.classList.add('dd-intro-zoom'); }, 150);
-    clearWalkTimers();
     walkTimers.push(setTimeout(function () { endIntroReplay(); }, 1480 + 220));
     setTimeout(function () { if (state.entered) toast('또똣모먼트에 오신 걸 환영해요', 1800); }, 1900);
     setTimeout(function () { try { showDrawerHint(); } catch (e) {} }, 2950);
@@ -11223,6 +11402,7 @@ function initGate() {
 
   function enterAndOpenDoor() {
     if (opening) return; opening = true;
+    walkMode = 'enter';
     try { window.__DD_GATE_ACTIVE__ = false; } catch (e) {}
     try { gateRoom.closePopup(); gateRoom.stop(); } catch (e) {}
     /* v6.5 : 문을 누른 시점(문 클릭 → checkDoorAndGo → 여기)에 Firebase 익명 로그인 + 접속 슬롯 등록 */
