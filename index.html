@@ -10045,6 +10045,7 @@ function initSoundUI() {
       state.sound[key] = v; if (val) val.textContent = inp.value;
       if (apply) apply(v); else sound.setVol(key, v);
       savePrefs();
+      syncSoundBoxes(); /* v6.6.6 : 볼륨 슬라이더를 움직이면 박스 안 상태 알약(58% 등)도 바로 갱신 */
     });
     inp.addEventListener('change', wake);
   }
