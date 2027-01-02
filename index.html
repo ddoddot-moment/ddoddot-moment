@@ -13,8 +13,9 @@
 
 <!--
   ============================================================
-  또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.6
+  또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.7
   "설정은 숨기고, 오직 머뭄만!"
+  · v6.6.7: 감귤밭(W) v2 영상 교체 — 유령 반사 제거 clean 첫 프레임(window_W.jpg, 1280×720 q90) + 닫힘 window_W.mp4(원본 8.0초 f1~192 그대로 + 꼬리→머리 6f 크로스페이드 · 루프 이음새 3.14→0.82) · 열림 window_W_open.mp4(자연 루프 구간 f15~173 6.625초 + 4f 크로스페이드 · 과한 고스팅 회피 · 이음새 6.85→0.80) · 머그컵 입구 위 은은한 CSS 김 3줄(컵 높이 ≤1배 · wW 전용 · 닫힘/열림·3규격·넓게 보기 동일) · 공간 설정 드로어 두들 v2 아이콘 12종(assets/icons/doodle-*.png 투명 브라운 잉크 · 싱잉볼 김 물결 제거 · 같은 소리 세부 패널 제목에도 재사용 · 나머지 항목은 기존 2px SVG 유지) · 캐시 버스터 ?v=667 · footer·APP_VERSION·ROOM_BASE_TITLE v6.6.7 · sw 캐시 ddoddot-moment-v667
   · v6.6.6: 공간 설정 드로어 전면 개편 — 헤더 `⋯` 삭제 + 고딕체(Noto Sans KR) `공간 설정` + 컴팩트 `넓게 보기` 토글 헤더 이동(하단 #ddWideSec 삭제 · localStorage ddoddot_wide_view_v664 유지) · 드로어 폭 min(304px, 100vw-20px) 통일 · 아코디언 7→5개(`공간`·`날씨/시간대`·`조명`·`소리 조절`·`머물 시간` — `분위기`·`주기적 싱잉볼` 삭제 후 통합) · `공간` = 장소 네모 아이콘 박스 3열(실내 5: 감귤밭·북쪽 바다·앞담·밭담·청보리 / 야외 2: 버드나무·유채꽃밭 / 쉐어 테이블 1) + `창문 닫기` 토글(기본 창문 열림 · OFF=열림/ON=닫힘 · 첫 방문자 windowOpen:true) + `집중 블러` 한 줄 · `소리 조절` = 3×2 네모 아이콘 박스(배경음악·바람·빗소리·새소리·필사소리·싱잉볼) · 박스 본체 터치=ON/OFF(활성 #9e7856 테두리 + #f6ecdc 배경 + 우상단 점) · 상태 알약(58%·10분·꺼짐) 터치=아래 세부 패널 1개만 펼침(배경음악=볼륨+곡 선택 / 바람·빗소리·새소리·필사소리=볼륨 / 싱잉볼=끔·5분·10분·15분+미리 듣기) · 드로어 내부 시스템 이모지 0개(전부 2px #5d4d3e + #ccae88 28% 인라인 SVG) · 드로어 열림 기본 `공간` 확장
   · v6.6.5: 입장 영상(walk_in.mp4 7초 POV) 복구 — 첫 방문·재방문·`인트로 다시 보기` 모두 처음부터 끝까지 재생(또각또각 5걸음·건너뛰기/Esc·로딩 알약·실패 시에만 폴백) · 창가·야외 영상 10종 = 원본(v6.4)의 순방향 구간만 사용한 한 방향 루프(반전·핑퐁 없음 · 꼬리→머리 정방향 크로스페이드) · 청보리 닫힘 왼쪽 창 띠 잔차 보정 + 네이티브 1344×756 CRF16 · 쉐어 테이블 가로 = 새 v13 fountain 6석 구도(assets/window_share.jpg 교체) + 분리 커튼 레이어(닫힘 잔잔·열림 강한 살랑임 · 세로·가로 동일) + 정적 바다(바다 영상 미재생) + 자리별 찻잔 바로 위 온기 광원·김(내 자리·타인 자리 · 세로/가로 좌표) · 필사 완료 카드 하단 중복 `내 마음 서랍` 버튼 제거 · 밝은 바닥 위 footer 가독성 보정 · footer·APP_VERSION·ROOM_BASE_TITLE v6.6.5 · sw 캐시 ddoddot-moment-v665
   · v6.6.4: 공간 설정 드로어 — 시스템 이모지 7개 + 하단 3버튼 → 면 채움 2px 베이지 브라운 벡터 SVG(#5d4d3e · rgba(204,174,136,.28) · 조명·해 rgba(232,198,132,.34)) · 항목 이름·하단 버튼 대문 명조체(var(--serif)) / 현재 값·펼친 설명은 고딕체 유지 · `공간` 요약 선행 가운뎃점 제거 · `인트로 다시 보기` → 진짜 첫 대문(제목·환영 문구·지붕 마스크·`문 열고 들어가기`)부터 다시 보고 누르면 첫 방문과 같은 풀 줌인 + `또각또각` 발소리 5걸음 · 모바일 `넓게 보기` 토글(공간 설정 · 원본 구도 ↔ 넓게 보기 · 부드러운 좌우 패닝) · 창가·야외·쉐어 영상 10초 핑퐁 → 전반부 정방향 4.75s 순방향 루프(6프레임 짧은 디졸브 · 역재생·고스팅 제거) · 청보리 닫힘 = window_M 자연 청보리·나무 움직임을 유리문 창 안쪽 마스크에만 잔차 합성 · window_E/E_open 머리 크로스페이드 고스팅 제거 · 헤더 `DDODDOT MOMENT` 말줄임표 0(중간 폭 이하 깔끔한 `또똣모먼트 ▾`) · 소개 카드 맨 앞 `또똣모먼트 = 제주어 ‘또똣’(따뜻함) + ‘Moment’(순간)` · 첫 방문 팝업 마크 귤 이모지 → 로고 타일(assets/logo-badge.png) · footer v6.6.4 · sw 캐시 v664
@@ -61,9 +62,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#FAF6F0">
-<link rel="preload" as="image" href="assets/window_W.jpg">
+<link rel="preload" as="image" href="assets/window_W.jpg?v=667">
 <link rel="preload" as="image" href="assets/entrance_door.jpg">
-<title>또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.6</title>
+<title>또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.7</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <!-- v6.6 : 대문 웹폰트 3종(Playfair Display · Hahmlet · Gowun Batang)은 assets/fonts/*.woff2 로 자체 호스팅 (외부 CDN 지연·차단에도 글꼴 유지). 본문·카드용 Noto 폰트만 Google Fonts 사용 -->
@@ -2875,6 +2876,34 @@ body.share-portrait .seat-other-cup, body.space-share .seat-other-cup { width: 7
 .dd-note-ico > span { min-width: 0; }
 .dd-timer-line { display: inline-flex; align-items: center; gap: 5px; min-width: 0; }
 
+/* ============================================================
+ * v6.6.7 — (1) 감귤밭(W) 머그컵 CSS 김: v2 AI 영상에 김이 0%라 화면 위로 은은한 3줄
+ *   · 앵커 = ART_SCENES.wW.steam [0.400, 0.664] (머그컵 입구 중앙)
+ *   · 컵 높이(≈76px/720 = 10.6%) 이하 → 높이 8.6% (≈62px, 0.815×) · 과한 연기 고리 금지
+ *   · 닫힘/열림·3규격·넓게 보기 모두 #artFrame 기준 % 좌표라 자동 정렬
+ *   · 좁은 세로 폰(≤600px portrait)은 머그컵이 잘리지 않게 크롭 중심 47.5% (layoutFrame)
+ * ============================================================ */
+body[data-art-scene="wW"] .steam-box { width: 4.0%; height: 8.6%; opacity: 1; filter: blur(1.8px); }
+body[data-art-scene="wW"] .steam-box i {
+  width: 22%; height: 88%; animation-name: wWSteamRise; animation-duration: 5.4s;
+  background: linear-gradient(to top, rgba(255,253,248,0), rgba(255,253,248,.72) 44%, rgba(255,253,248,0));
+}
+body[data-art-scene="wW"] .steam-box i:nth-child(1) { left: 26%; animation-delay: 0s; }
+body[data-art-scene="wW"] .steam-box i:nth-child(2) { left: 46%; width: 19%; animation-delay: 1.8s; }
+body[data-art-scene="wW"] .steam-box i:nth-child(3) { left: 62%; width: 17%; animation-delay: 3.6s; }
+body[data-art-scene="wW"] .steam-box i:nth-child(4) { display: none; }
+@keyframes wWSteamRise {
+  0% { transform: translate(-50%, 14%) scale(.40, .28) rotate(0deg); opacity: 0; }
+  22% { opacity: .82; }
+  56% { transform: translate(calc(-50% + 2px), -38%) scale(.64, .68) rotate(3deg); opacity: .48; }
+  100% { transform: translate(calc(-50% - 2px), -96%) scale(.82, .92) rotate(-3deg); opacity: 0; }
+}
+/* v6.6.7 — (2) 공간 설정 드로어 두들 v2 아이콘 12종 (사용자 확정 시안 · 투명 브라운 잉크 PNG) */
+.dd-doodle { display: block; flex: 0 0 auto; object-fit: contain; -webkit-user-drag: none; user-select: none; }
+.dd-place img.dd-svg { width: 23px; height: 23px; }
+.dd-snd-main img.dd-svg { width: 22px; height: 22px; }
+.dd-snd-detail-title img.dd-svg { width: 16px; height: 16px; }
+
 </style>
 </head>
 <body class="wx-morning space-study wdir-W">
@@ -2972,36 +3001,36 @@ body.share-portrait .seat-other-cup, body.space-share .seat-other-cup { width: 7
       <div id="artFrame" class="art-frame">
         <!-- v5.3 : 5개 창가 테마 모두 5초 살랑임 루프 영상 — 창문 열림/닫힘과 무관하게 늘 재생 (지연 로딩: 지금 보는 테마 1개만 src 부착) -->
         <div class="art-slide active" data-scene="wW">
-          <img src="assets/window_W.jpg" alt="" decoding="async" fetchpriority="high" draggable="false">
-          <video id="videoW" class="art-video" muted loop playsinline preload="none" poster="assets/window_W.jpg" data-src="assets/window_W.mp4?v=666" aria-hidden="true" tabindex="-1"></video>
+          <img src="assets/window_W.jpg?v=667" alt="" decoding="async" fetchpriority="high" draggable="false">
+          <video id="videoW" class="art-video" muted loop playsinline preload="none" poster="assets/window_W.jpg?v=667" data-src="assets/window_W.mp4?v=667" aria-hidden="true" tabindex="-1"></video>
           <!-- v5.5 : 창문 열림 전용 — 실사 커튼 살랑임 5초 루프 (닫힘 = 커튼 정지 / 열림 = 커튼 살랑임) -->
-          <video id="videoWOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_W.jpg" data-src="assets/window_W_open.mp4?v=666" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoWOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_W.jpg?v=667" data-src="assets/window_W_open.mp4?v=667" aria-hidden="true" tabindex="-1"></video>
         </div>
         <div class="art-slide" data-scene="wN">
           <img src="assets/window_N.jpg" alt="" decoding="async" draggable="false">
-          <video id="videoN" class="art-video" muted loop playsinline preload="none" poster="assets/window_N.jpg" data-src="assets/window_N.mp4?v=666" aria-hidden="true" tabindex="-1"></video>
-          <video id="videoNOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_N.jpg" data-src="assets/window_N_open.mp4?v=666" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoN" class="art-video" muted loop playsinline preload="none" poster="assets/window_N.jpg" data-src="assets/window_N.mp4?v=667" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoNOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_N.jpg" data-src="assets/window_N_open.mp4?v=667" aria-hidden="true" tabindex="-1"></video>
         </div>
         <div class="art-slide" data-scene="wE">
           <img src="assets/window_E.jpg" alt="" decoding="async" draggable="false">
-          <video id="videoE" class="art-video" muted loop playsinline preload="none" poster="assets/window_E.jpg" data-src="assets/window_E.mp4?v=666" aria-hidden="true" tabindex="-1"></video>
-          <video id="videoEOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_E.jpg" data-src="assets/window_E_open.mp4?v=666" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoE" class="art-video" muted loop playsinline preload="none" poster="assets/window_E.jpg" data-src="assets/window_E.mp4?v=667" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoEOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_E.jpg" data-src="assets/window_E_open.mp4?v=667" aria-hidden="true" tabindex="-1"></video>
         </div>
         <div class="art-slide" data-scene="wS">
           <!-- v5.7.1 : 에셋 URL에 `?v=58` 캐시 버스터 — 옛 v4/v5 캐시 이미지·영상이 남지 않게 -->
           <img src="assets/window_S.jpg?v=58" alt="" decoding="async" draggable="false">
-          <video id="videoS" class="art-video" muted loop playsinline preload="none" poster="assets/window_S.jpg?v=58" data-src="assets/window_S.mp4?v=666" aria-hidden="true" tabindex="-1"></video>
-          <video id="videoSOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_S.jpg?v=58" data-src="assets/window_S_open.mp4?v=666" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoS" class="art-video" muted loop playsinline preload="none" poster="assets/window_S.jpg?v=58" data-src="assets/window_S.mp4?v=667" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoSOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_S.jpg?v=58" data-src="assets/window_S_open.mp4?v=667" aria-hidden="true" tabindex="-1"></video>
         </div>
         <div class="art-slide" data-scene="wM">
           <!-- v5.8 : 닫힘 = window_M_closed.jpg + window_M_closed.mp4(바깥 풍경이 계속 살아 움직임) / 열림 = window_M.jpg + window_M.mp4 -->
           <img class="wm-img wm-closed" src="assets/window_M_closed.jpg?v=58" alt="" decoding="async" draggable="false">
-          <video id="videoMClosed" class="art-video wm-video-closed" muted loop playsinline preload="none" poster="assets/window_M_closed.jpg?v=64" data-src="assets/window_M_closed.mp4?v=666" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoMClosed" class="art-video wm-video-closed" muted loop playsinline preload="none" poster="assets/window_M_closed.jpg?v=64" data-src="assets/window_M_closed.mp4?v=667" aria-hidden="true" tabindex="-1"></video>
           <img class="wm-img wm-open" src="assets/window_M.jpg?v=58" alt="" decoding="async" draggable="false">
-          <video id="videoM" class="art-video wm-video-open" muted loop playsinline preload="none" poster="assets/window_M.jpg?v=64" data-src="assets/window_M.mp4?v=666" aria-hidden="true" tabindex="-1"></video>
+          <video id="videoM" class="art-video wm-video-open" muted loop playsinline preload="none" poster="assets/window_M.jpg?v=64" data-src="assets/window_M.mp4?v=667" aria-hidden="true" tabindex="-1"></video>
         </div>
-        <div class="art-slide" data-scene="share"><img src="assets/window_share.jpg?v=666" alt="" decoding="async" draggable="false"><img class="share-wide-curtain cl" src="assets/window_share_wide_curtain_l.png?v=666" alt="" draggable="false" aria-hidden="true"><img class="share-wide-curtain cr" src="assets/window_share_wide_curtain_r.png?v=666" alt="" draggable="false" aria-hidden="true"><video id="videoShare" class="art-video" muted loop playsinline preload="none" poster="assets/window_share.jpg?v=666" aria-hidden="true" tabindex="-1"></video><video id="videoShareOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_share.jpg?v=666" aria-hidden="true" tabindex="-1"></video><div id="shareVertLayer" class="share-vert-layer" aria-hidden="true"><img class="share-vert-base" src="assets/window_share_vert.jpg" alt="" decoding="async" draggable="false"><img class="share-vert-curtain cl" src="assets/window_share_vert_curtain_l.png" alt="" draggable="false"><img class="share-vert-curtain cr" src="assets/window_share_vert_curtain_r.png" alt="" draggable="false"></div></div>
-        <div class="art-slide" data-scene="willow"><img src="assets/outdoor_willow.jpg" alt="" decoding="async" draggable="false"><video id="videoWillow" class="art-video" muted loop playsinline preload="none" poster="assets/outdoor_willow.jpg" data-src="assets/outdoor_willow.mp4?v=666" aria-hidden="true" tabindex="-1"></video></div>
+        <div class="art-slide" data-scene="share"><img src="assets/window_share.jpg?v=667" alt="" decoding="async" draggable="false"><img class="share-wide-curtain cl" src="assets/window_share_wide_curtain_l.png?v=667" alt="" draggable="false" aria-hidden="true"><img class="share-wide-curtain cr" src="assets/window_share_wide_curtain_r.png?v=667" alt="" draggable="false" aria-hidden="true"><video id="videoShare" class="art-video" muted loop playsinline preload="none" poster="assets/window_share.jpg?v=667" aria-hidden="true" tabindex="-1"></video><video id="videoShareOpen" class="art-video art-video-open" muted loop playsinline preload="none" poster="assets/window_share.jpg?v=667" aria-hidden="true" tabindex="-1"></video><div id="shareVertLayer" class="share-vert-layer" aria-hidden="true"><img class="share-vert-base" src="assets/window_share_vert.jpg" alt="" decoding="async" draggable="false"><img class="share-vert-curtain cl" src="assets/window_share_vert_curtain_l.png" alt="" draggable="false"><img class="share-vert-curtain cr" src="assets/window_share_vert_curtain_r.png" alt="" draggable="false"></div></div>
+        <div class="art-slide" data-scene="willow"><img src="assets/outdoor_willow.jpg" alt="" decoding="async" draggable="false"><video id="videoWillow" class="art-video" muted loop playsinline preload="none" poster="assets/outdoor_willow.jpg" data-src="assets/outdoor_willow.mp4?v=667" aria-hidden="true" tabindex="-1"></video></div>
         <!-- v6.6.1 : 야외 유채꽃밭 — 둥근 원목 의자가 담긴 새 실사 구도(정지 이미지) + 은은한 바람·꽃가루(.canola-ambient). 옛 영상(의자 없음)은 재생하지 않는다 -->
         <div class="art-slide" data-scene="canola"><img src="assets/outdoor_canola.jpg?v=661" alt="" decoding="async" draggable="false"><div class="canola-ambient" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="petal"></i><i></i><i></i><i class="petal"></i><i></i><i></i><i class="petal"></i><i></i></div></div>
         <div id="seatLayer" class="seat-layer" hidden aria-label="쉐어 테이블 자리 선택">
@@ -3073,8 +3102,8 @@ body.share-portrait .seat-other-cup, body.space-share .seat-other-cup { width: 7
 
   <!-- v5.6 안내 배너 (새 버전 첫 접속 시에만 · 닫으면 기억) -->
   <div id="v4Banner" class="v4-banner" hidden role="status">
-    <span class="v4-banner-txt">또똣모먼트 v6.6.6 — 공간 설정이 깔끔해졌어요! 장소·소리 네모 박스 · 창문 열림 기본</span>
-    <button id="v4BannerClose" class="v4-banner-close" type="button" aria-label="v6.6.6 안내 닫기">✕</button>
+    <span class="v4-banner-txt">또똣모먼트 v6.6.7 — 감귤밭이 더 깨끗해졌어요! 새 영상 · 머그컵 김 · 손그림 아이콘</span>
+    <button id="v4BannerClose" class="v4-banner-close" type="button" aria-label="v6.6.7 안내 닫기">✕</button>
   </div>
 
   <!-- v5.2 : 첫 입장 직후 ⋯ 버튼 옆 작은 온보딩 말풍선 (누르거나 6.5초 뒤 사라짐) -->
@@ -3100,20 +3129,20 @@ body.share-portrait .seat-other-cup, body.space-share .seat-other-cup { width: 7
           <div class="dd-space-stack" role="group" aria-label="공간">
             <div class="dd-sub-title">실내 (창가)</div>
             <div class="dd-place-grid" role="radiogroup" aria-label="실내 (창가) 테마">
-                <label class="dd-place"><input type="radio" name="dd-wdir" value="W" checked><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="13.8" r="5.4" fill="#ccae88" fill-opacity=".28"/><path d="M12 8.4V6"/><path d="M12.4 6.8c1.8-2 4.2-1.8 5.2-1.2-.8 2-3 2.6-5.2 1.2Z" fill="#ccae88" fill-opacity=".28"/></svg><span class="dd-place-name">감귤밭</span></label>
-                <label class="dd-place"><input type="radio" name="dd-wdir" value="N"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="17.4" cy="6.4" r="2.3" fill="#e8c684" fill-opacity=".34"/><path d="M3.4 10.8c1.5-1.4 3-1.4 4.6 0s3.1 1.4 4.6 0 3.1-1.4 4.6 0 2.1 1.2 2.8.6"/><path d="M3.4 15c1.5-1.4 3-1.4 4.6 0s3.1 1.4 4.6 0 3.1-1.4 4.6 0 2.1 1.2 2.8.6"/><path d="M3.4 19.2c1.5-1.4 3-1.4 4.6 0s3.1 1.4 4.6 0 3.1-1.4 4.6 0 2.1 1.2 2.8.6"/></svg><span class="dd-place-name">북쪽 바다</span></label>
+                <label class="dd-place"><input type="radio" name="dd-wdir" value="W" checked><img class="dd-svg dd-doodle" src="assets/icons/doodle-tangerine.png?v=667" alt="" width="23" height="23" draggable="false" decoding="async" aria-hidden="true" focusable="false"><span class="dd-place-name">감귤밭</span></label>
+                <label class="dd-place"><input type="radio" name="dd-wdir" value="N"><img class="dd-svg dd-doodle" src="assets/icons/doodle-sea.png?v=667" alt="" width="23" height="23" draggable="false" decoding="async" aria-hidden="true" focusable="false"><span class="dd-place-name">북쪽 바다</span></label>
                 <label class="dd-place"><input type="radio" name="dd-wdir" value="E"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 19.2h17.2"/><rect x="4.2" y="13.8" width="5.4" height="5.4" rx="2.2" fill="#ccae88" fill-opacity=".28"/><rect x="9.8" y="13.8" width="5.4" height="5.4" rx="2.2" fill="#ccae88" fill-opacity=".28"/><rect x="15.4" y="14.4" width="4.4" height="4.8" rx="2" fill="#ccae88" fill-opacity=".28"/><circle cx="12" cy="6.8" r="2.3" fill="#e8c684" fill-opacity=".34"/><path d="M12 9.2v4.6"/><path d="M12 11.4c-1.9 0-3.1-.8-3.7-2 1.7-.2 3 .6 3.7 2Z" fill="#ccae88" fill-opacity=".28"/></svg><span class="dd-place-name">앞담</span></label>
-                <label class="dd-place"><input type="radio" name="dd-wdir" value="S"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 19.6h17.2"/><rect x="4" y="13.4" width="5" height="6.2" rx="2.1" fill="#ccae88" fill-opacity=".28"/><rect x="9.5" y="13.4" width="5" height="6.2" rx="2.1" fill="#ccae88" fill-opacity=".28"/><rect x="15" y="13.4" width="5" height="6.2" rx="2.1" fill="#ccae88" fill-opacity=".28"/><rect x="6.8" y="9.2" width="4.6" height="4.2" rx="1.9" fill="#ccae88" fill-opacity=".28"/><rect x="12.2" y="9.2" width="4.6" height="4.2" rx="1.9" fill="#ccae88" fill-opacity=".28"/></svg><span class="dd-place-name">밭담</span></label>
-                <label class="dd-place"><input type="radio" name="dd-wdir" value="M"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20.6V7"/><path d="M12 10.4c-2-1.3-3-2.8-3.2-4.7 2.1.4 3.2 1.9 3.2 4.7Z" fill="#ccae88" fill-opacity=".28"/><path d="M12 10.4c2-1.3 3-2.8 3.2-4.7-2.1.4-3.2 1.9-3.2 4.7Z" fill="#ccae88" fill-opacity=".28"/><path d="M12 14.6c-2-1.3-3-2.8-3.2-4.7 2.1.4 3.2 1.9 3.2 4.7Z" fill="#ccae88" fill-opacity=".28"/><path d="M12 14.6c2-1.3 3-2.8 3.2-4.7-2.1.4-3.2 1.9-3.2 4.7Z" fill="#ccae88" fill-opacity=".28"/><path d="M12 18.8c-2-1.3-3-2.8-3.2-4.7 2.1.4 3.2 1.9 3.2 4.7Z" fill="#ccae88" fill-opacity=".28"/><path d="M12 18.8c2-1.3 3-2.8 3.2-4.7-2.1.4-3.2 1.9-3.2 4.7Z" fill="#ccae88" fill-opacity=".28"/></svg><span class="dd-place-name">청보리</span></label>
+                <label class="dd-place"><input type="radio" name="dd-wdir" value="S"><img class="dd-svg dd-doodle" src="assets/icons/doodle-stonewall.png?v=667" alt="" width="23" height="23" draggable="false" decoding="async" aria-hidden="true" focusable="false"><span class="dd-place-name">밭담</span></label>
+                <label class="dd-place"><input type="radio" name="dd-wdir" value="M"><img class="dd-svg dd-doodle" src="assets/icons/doodle-barley.png?v=667" alt="" width="23" height="23" draggable="false" decoding="async" aria-hidden="true" focusable="false"><span class="dd-place-name">청보리</span></label>
             </div>
             <div class="dd-sub-title">야외</div>
             <div class="dd-place-grid" role="radiogroup" aria-label="야외 자리">
                 <label class="dd-place"><input type="radio" name="dd-outdoor" value="willow"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.4 9.2c2.2-3.1 5-4.6 7.6-4.6s5.4 1.5 7.6 4.6Z" fill="#ccae88" fill-opacity=".28"/><path d="M4.4 9.2c2.2-3.1 5-4.6 7.6-4.6s5.4 1.5 7.6 4.6"/><path d="M7.4 9.5c-.9 1.7-1.2 3.5-.8 5.5"/><path d="M12 9.8c-.9 1.9-1 4-.4 6"/><path d="M16.6 9.5c.9 1.7 1.2 3.5.8 5.5"/><path d="M12 15.8v4.8"/></svg><span class="dd-place-name">버드나무</span></label>
-                <label class="dd-place"><input type="radio" name="dd-outdoor" value="canola"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20.6v-7.2"/><circle cx="12" cy="11" r="1.8" fill="#e8c684" fill-opacity=".34"/><path d="M12 9.2c-2.3-1.5-2.4-3.5-.2-4.6 2.3 1.1 2.3 3.1.2 4.6Z" fill="#ccae88" fill-opacity=".28"/><path d="M12.4 10.8c1.4-2.4 3.4-2.7 4.9-.9-.8 2.4-2.8 2.9-4.9.9Z" fill="#ccae88" fill-opacity=".28"/><path d="M11.6 10.8c-1.4-2.4-3.4-2.7-4.9-.9.8 2.4 2.8 2.9 4.9.9Z" fill="#ccae88" fill-opacity=".28"/><path d="M12 14.6c-2.1 0-3.6-1-4.4-2.4 2-.2 3.6.7 4.4 2.4Z" fill="#ccae88" fill-opacity=".28"/></svg><span class="dd-place-name">유채꽃밭</span></label>
+                <label class="dd-place"><input type="radio" name="dd-outdoor" value="canola"><img class="dd-svg dd-doodle" src="assets/icons/doodle-canola.png?v=667" alt="" width="23" height="23" draggable="false" decoding="async" aria-hidden="true" focusable="false"><span class="dd-place-name">유채꽃밭</span></label>
             </div>
             <div class="dd-sub-title">쉐어 테이블</div>
             <div class="dd-place-grid" role="radiogroup" aria-label="쉐어 테이블">
-              <button class="dd-place dd-place-btn" id="placeShareBtn" type="button" data-space="share" aria-pressed="false"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.6 12.2h16.8"/><path d="M6.6 12.2v7.6"/><path d="M17.4 12.2v7.6"/><circle cx="9.2" cy="8.6" r="2" fill="#ccae88" fill-opacity=".28"/><circle cx="14.8" cy="8.6" r="2" fill="#ccae88" fill-opacity=".28"/></svg><span class="dd-place-name">쉐어 테이블</span></button>
+              <button class="dd-place dd-place-btn" id="placeShareBtn" type="button" data-space="share" aria-pressed="false"><img class="dd-svg dd-doodle" src="assets/icons/doodle-mug.png?v=667" alt="" width="23" height="23" draggable="false" decoding="async" aria-hidden="true" focusable="false"><span class="dd-place-name">쉐어 테이블</span></button>
             </div>
             <div class="dd-seat-grid" id="shareSeatGrid" role="group" aria-label="쉐어 테이블 자리 선택" hidden>
                 <button class="seat-chip dd-seat" type="button" data-seat="1" aria-label="1번 자리" aria-pressed="false">1</button>
@@ -3168,37 +3197,37 @@ body.share-portrait .seat-other-cup, body.space-share .seat-other-cup { width: 7
           <div class="dd-snd-grid" role="group" aria-label="소리 조절">
             <div class="dd-snd-box on" id="sndBoxPiano" data-snd="piano">
               <span class="dd-snd-dot" aria-hidden="true"></span>
-              <button class="dd-snd-main" type="button" id="sndMainPiano" aria-pressed="true" aria-label="배경음악 켜기 또는 끄기"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.6 17.8V6.4l7.8-1.6v11.4"/><ellipse cx="7.2" cy="17.9" rx="2.4" ry="1.8" fill="#ccae88" fill-opacity=".28"/><ellipse cx="15" cy="16.3" rx="2.4" ry="1.8" fill="#ccae88" fill-opacity=".28"/></svg><span class="dd-snd-name">배경음악</span></button>
+              <button class="dd-snd-main" type="button" id="sndMainPiano" aria-pressed="true" aria-label="배경음악 켜기 또는 끄기"><img class="dd-svg dd-doodle" src="assets/icons/doodle-bgm.png?v=667" alt="" width="24" height="24" draggable="false" decoding="async" aria-hidden="true" focusable="false"><span class="dd-snd-name">배경음악</span></button>
               <button class="dd-snd-pill" type="button" id="sndPillPiano" aria-expanded="false" aria-controls="sndDetailPiano">65%</button>
             </div>
             <div class="dd-snd-box on" id="sndBoxWind" data-snd="wind">
               <span class="dd-snd-dot" aria-hidden="true"></span>
-              <button class="dd-snd-main" type="button" id="sndMainWind" aria-pressed="true" aria-label="바람 켜기 또는 끄기"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 9h8.8a2.5 2.5 0 1 0-2.5-2.5"/><path d="M3.4 13.2h12.8a2.7 2.7 0 1 1-2.7 2.7"/><path d="M3.4 17.4h6.8"/></svg><span class="dd-snd-name">바람</span></button>
+              <button class="dd-snd-main" type="button" id="sndMainWind" aria-pressed="true" aria-label="바람 켜기 또는 끄기"><img class="dd-svg dd-doodle" src="assets/icons/doodle-wind.png?v=667" alt="" width="24" height="24" draggable="false" decoding="async" aria-hidden="true" focusable="false"><span class="dd-snd-name">바람</span></button>
               <button class="dd-snd-pill" type="button" id="sndPillWind" aria-expanded="false" aria-controls="sndDetailWind">45%</button>
             </div>
             <div class="dd-snd-box" id="sndBoxRain" data-snd="rain">
               <span class="dd-snd-dot" aria-hidden="true"></span>
-              <button class="dd-snd-main" type="button" id="sndMainRain" aria-pressed="false" aria-label="빗소리 켜기 또는 끄기"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.4 14.2h9.4a3.2 3.2 0 1 0-.7-6.3 4.8 4.8 0 0 0-9.2 1.3 2.6 2.6 0 0 0 .5 5Z" fill="#ccae88" fill-opacity=".28"/><path d="M8.6 17.2l-.7 2.2"/><path d="M12.4 17.2l-.7 2.2"/><path d="M16.2 17.2l-.7 2.2"/></svg><span class="dd-snd-name">빗소리</span></button>
+              <button class="dd-snd-main" type="button" id="sndMainRain" aria-pressed="false" aria-label="빗소리 켜기 또는 끄기"><img class="dd-svg dd-doodle" src="assets/icons/doodle-rain.png?v=667" alt="" width="24" height="24" draggable="false" decoding="async" aria-hidden="true" focusable="false"><span class="dd-snd-name">빗소리</span></button>
               <button class="dd-snd-pill" type="button" id="sndPillRain" aria-expanded="false" aria-controls="sndDetailRain">꺼짐</button>
             </div>
             <div class="dd-snd-box on" id="sndBoxBirds" data-snd="birds">
               <span class="dd-snd-dot" aria-hidden="true"></span>
-              <button class="dd-snd-main" type="button" id="sndMainBirds" aria-pressed="true" aria-label="새소리 켜기 또는 끄기"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 7h.01"/><path d="M3.4 18h8.6a8 8 0 0 0 8-8V7a4 4 0 0 0-7.28-2.3L2 20"/><path d="m20 7 2 .5-2 .5"/><path d="M10 18v3"/><path d="M14 17.75V21"/><path d="M7 18a6 6 0 0 0 3.84-10.61"/><ellipse cx="10.2" cy="14.6" rx="2.7" ry="1.8" fill="#ccae88" fill-opacity=".28" stroke="none" transform="rotate(-38 10.2 14.6)"/></svg><span class="dd-snd-name">새소리</span></button>
+              <button class="dd-snd-main" type="button" id="sndMainBirds" aria-pressed="true" aria-label="새소리 켜기 또는 끄기"><img class="dd-svg dd-doodle" src="assets/icons/doodle-birds.png?v=667" alt="" width="24" height="24" draggable="false" decoding="async" aria-hidden="true" focusable="false"><span class="dd-snd-name">새소리</span></button>
               <button class="dd-snd-pill" type="button" id="sndPillBirds" aria-expanded="false" aria-controls="sndDetailBirds">50%</button>
             </div>
             <div class="dd-snd-box" id="sndBoxPencil" data-snd="pencil">
               <span class="dd-snd-dot" aria-hidden="true"></span>
-              <button class="dd-snd-main" type="button" id="sndMainPencil" aria-pressed="false" aria-label="필사소리 켜기 또는 끄기"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.6 19.4l1.1-4.3L15.6 5.2a1.5 1.5 0 0 1 2.2 0l1 1a1.5 1.5 0 0 1 0 2.2L8.9 18.3l-4.3 1.1Z" fill="#ccae88" fill-opacity=".28"/><path d="M14.4 6.4l3.2 3.2"/></svg><span class="dd-snd-name">필사소리</span></button>
+              <button class="dd-snd-main" type="button" id="sndMainPencil" aria-pressed="false" aria-label="필사소리 켜기 또는 끄기"><img class="dd-svg dd-doodle" src="assets/icons/doodle-pencil.png?v=667" alt="" width="24" height="24" draggable="false" decoding="async" aria-hidden="true" focusable="false"><span class="dd-snd-name">필사소리</span></button>
               <button class="dd-snd-pill" type="button" id="sndPillPencil" aria-expanded="false" aria-controls="sndDetailPencil">꺼짐</button>
             </div>
             <div class="dd-snd-box" id="sndBoxBowl" data-snd="bowl">
               <span class="dd-snd-dot" aria-hidden="true"></span>
-              <button class="dd-snd-main" type="button" id="sndMainBowl" aria-pressed="false" aria-label="싱잉볼 주기 켜기 또는 끄기"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.2 12.6h15.6a7.8 7.8 0 0 1-15.6 0Z" fill="#ccae88" fill-opacity=".28"/><path d="M3 12.6h18"/><path d="M9.4 9c-.9-1 .7-1.9 0-3.1"/><path d="M14.4 8.9l1.9-3.2"/></svg><span class="dd-snd-name">싱잉볼</span></button>
+              <button class="dd-snd-main" type="button" id="sndMainBowl" aria-pressed="false" aria-label="싱잉볼 주기 켜기 또는 끄기"><img class="dd-svg dd-doodle" src="assets/icons/doodle-bowl.png?v=667" alt="" width="24" height="24" draggable="false" decoding="async" aria-hidden="true" focusable="false"><span class="dd-snd-name">싱잉볼</span></button>
               <button class="dd-snd-pill" type="button" id="sndPillBowl" aria-expanded="false" aria-controls="sndDetailBowl">꺼짐</button>
             </div>
           </div>
           <div class="dd-snd-detail" id="sndDetailPiano" hidden>
-            <p class="dd-snd-detail-title"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.6 17.8V6.4l7.8-1.6v11.4"/><ellipse cx="7.2" cy="17.9" rx="2.4" ry="1.8" fill="#ccae88" fill-opacity=".28"/><ellipse cx="15" cy="16.3" rx="2.4" ry="1.8" fill="#ccae88" fill-opacity=".28"/></svg>배경음악 세부 조절</p>
+            <p class="dd-snd-detail-title"><img class="dd-svg dd-doodle dd-doodle-detail" src="assets/icons/doodle-bgm.png?v=667" alt="" width="16" height="16" draggable="false" decoding="async" aria-hidden="true" focusable="false">배경음악 세부 조절</p>
             <div class="dd-snd-detail-row"><input id="volPiano" type="range" min="0" max="100" step="1" value="65" aria-label="배경음악 볼륨"><span class="dd-vol-val" id="valPiano">65</span></div>
             <div class="dd-bgm-title">음악 고르기</div>
             <div class="dd-bgm-opts" role="radiogroup" aria-label="배경음악 선택">
@@ -3207,23 +3236,23 @@ body.share-portrait .seat-other-cup, body.space-share .seat-other-cup { width: 7
             </div>
           </div>
           <div class="dd-snd-detail" id="sndDetailWind" hidden>
-            <p class="dd-snd-detail-title"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 9h8.8a2.5 2.5 0 1 0-2.5-2.5"/><path d="M3.4 13.2h12.8a2.7 2.7 0 1 1-2.7 2.7"/><path d="M3.4 17.4h6.8"/></svg>바람 세부 조절</p>
+            <p class="dd-snd-detail-title"><img class="dd-svg dd-doodle dd-doodle-detail" src="assets/icons/doodle-wind.png?v=667" alt="" width="16" height="16" draggable="false" decoding="async" aria-hidden="true" focusable="false">바람 세부 조절</p>
             <div class="dd-snd-detail-row"><input id="volWind" type="range" min="0" max="100" step="1" value="45" aria-label="바람 볼륨"><span class="dd-vol-val" id="valWind">45</span></div>
           </div>
           <div class="dd-snd-detail" id="sndDetailRain" hidden>
-            <p class="dd-snd-detail-title"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.4 14.2h9.4a3.2 3.2 0 1 0-.7-6.3 4.8 4.8 0 0 0-9.2 1.3 2.6 2.6 0 0 0 .5 5Z" fill="#ccae88" fill-opacity=".28"/><path d="M8.6 17.2l-.7 2.2"/><path d="M12.4 17.2l-.7 2.2"/><path d="M16.2 17.2l-.7 2.2"/></svg>빗소리 세부 조절</p>
+            <p class="dd-snd-detail-title"><img class="dd-svg dd-doodle dd-doodle-detail" src="assets/icons/doodle-rain.png?v=667" alt="" width="16" height="16" draggable="false" decoding="async" aria-hidden="true" focusable="false">빗소리 세부 조절</p>
             <div class="dd-snd-detail-row"><input id="volRain" type="range" min="0" max="100" step="1" value="55" aria-label="빗소리 볼륨"><span class="dd-vol-val" id="valRain">55</span></div>
           </div>
           <div class="dd-snd-detail" id="sndDetailBirds" hidden>
-            <p class="dd-snd-detail-title"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 7h.01"/><path d="M3.4 18h8.6a8 8 0 0 0 8-8V7a4 4 0 0 0-7.28-2.3L2 20"/><path d="m20 7 2 .5-2 .5"/><path d="M10 18v3"/><path d="M14 17.75V21"/><path d="M7 18a6 6 0 0 0 3.84-10.61"/><ellipse cx="10.2" cy="14.6" rx="2.7" ry="1.8" fill="#ccae88" fill-opacity=".28" stroke="none" transform="rotate(-38 10.2 14.6)"/></svg>새소리 세부 조절</p>
+            <p class="dd-snd-detail-title"><img class="dd-svg dd-doodle dd-doodle-detail" src="assets/icons/doodle-birds.png?v=667" alt="" width="16" height="16" draggable="false" decoding="async" aria-hidden="true" focusable="false">새소리 세부 조절</p>
             <div class="dd-snd-detail-row"><input id="volBirds" type="range" min="0" max="100" step="1" value="50" aria-label="새소리 볼륨"><span class="dd-vol-val" id="valBirds">50</span></div>
           </div>
           <div class="dd-snd-detail" id="sndDetailPencil" hidden>
-            <p class="dd-snd-detail-title"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.6 19.4l1.1-4.3L15.6 5.2a1.5 1.5 0 0 1 2.2 0l1 1a1.5 1.5 0 0 1 0 2.2L8.9 18.3l-4.3 1.1Z" fill="#ccae88" fill-opacity=".28"/><path d="M14.4 6.4l3.2 3.2"/></svg>필사소리 세부 조절</p>
+            <p class="dd-snd-detail-title"><img class="dd-svg dd-doodle dd-doodle-detail" src="assets/icons/doodle-pencil.png?v=667" alt="" width="16" height="16" draggable="false" decoding="async" aria-hidden="true" focusable="false">필사소리 세부 조절</p>
             <div class="dd-snd-detail-row"><input id="volPencil" type="range" min="0" max="100" step="1" value="55" aria-label="필사 소리 볼륨"><span class="dd-vol-val" id="valPencil">55</span></div>
           </div>
           <div class="dd-snd-detail" id="sndDetailBowl" hidden>
-            <p class="dd-snd-detail-title"><svg class="dd-svg" viewBox="0 0 24 24" fill="none" stroke="#5d4d3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.2 12.6h15.6a7.8 7.8 0 0 1-15.6 0Z" fill="#ccae88" fill-opacity=".28"/><path d="M3 12.6h18"/><path d="M9.4 9c-.9-1 .7-1.9 0-3.1"/><path d="M14.4 8.9l1.9-3.2"/></svg>싱잉볼 세부 조절</p>
+            <p class="dd-snd-detail-title"><img class="dd-svg dd-doodle dd-doodle-detail" src="assets/icons/doodle-bowl.png?v=667" alt="" width="16" height="16" draggable="false" decoding="async" aria-hidden="true" focusable="false">싱잉볼 세부 조절</p>
             <div class="dd-radio-grid dd-bowl-grid" role="radiogroup" aria-label="주기적 싱잉볼">
               <label class="dd-radio"><input type="radio" name="dd-bowl" value="0" checked><span>끔</span></label>
               <label class="dd-radio"><input type="radio" name="dd-bowl" value="5"><span>5분</span></label>
@@ -3607,7 +3636,7 @@ body.share-portrait .seat-other-cup, body.space-share .seat-other-cup { width: 7
   </div>
 
   <footer id="siteFoot" class="site-foot" aria-label="저작권 및 버전">
-    <span class="site-foot-copy">© 2026 무늬셜 · v6.6.6 · 풍경·음악 AI 활용</span>
+    <span class="site-foot-copy">© 2026 무늬셜 · v6.6.7 · 풍경·음악 AI 활용</span>
     <button id="introReplayBtn" class="site-foot-link" type="button" aria-label="입장 인트로 다시 보기"><span>인트로 다시 보기</span></button>
   </footer>
 
@@ -4961,11 +4990,11 @@ const LAMP_LEVELS = [
  *           rects: [[x0,y0,x1,y1], ...] (유리창), holes: [[x0,y0,x1,y1], ...] (실내 물체 가림), r: 모서리 둥글기(프레임 높이 대비 비율)
  *           null 이면 야외 — 기존처럼 화면 전체 배경에 표시 */
 const ART_SCENES = {
-  /* v5.3 : wW(감귤 밭) — 입장 영상 마지막 프레임(1280×720) 그대로.
-   *     steam = 찻잔 윗면(입구) 중앙 (509, 486) / 1280×720 → [0.398, 0.675]
+  /* v6.6.7 : wW(감귤밭) — v2 clean 이미지·영상(1280×720 · 유령 반사 제거).
+   *     steam = 머그컵 입구(커피 윗면) 중앙 (512, 478) / 1280×720 → [0.400, 0.664]
    *     lamp  = 스탠드 갓 아래 가장자리 중심 (932, 378) / 1280×720 → [0.728, 0.525]
    * v5.4 glass = 통유리 밖 풍경 영역(x 0.4~91.8%, y 0~66% = 책상 위) — 스탠드 갓·기둥(x 64.5~81%, y 30~66.5%)은 실내라 제외 */
-  wW: { space: 'study', windowDir: 'W', steam: [0.398, 0.675], lamp: [0.728, 0.525],
+  wW: { space: 'study', windowDir: 'W', steam: [0.400, 0.664], lamp: [0.728, 0.525],
         glass: { rects: [[0.004, 0.0, 0.918, 0.66]], holes: [[0.645, 0.30, 0.81, 0.66]], r: 0 } },
   /* v5.4 glass = 커튼(좌 ~13.8% / 우 85.6%~) 사이 유리창 (창틀 위 11.5% ~ 책상·창턱 79.5%) */
   wN: { space: 'study', windowDir: 'N', steam: [0.590, 0.785], lamp: [0.925, 0.715],
@@ -5630,7 +5659,8 @@ function createArtStage() {
     frame.style.height = fh.toFixed(1) + 'px';
     let left = (w - fw) / 2;
     try {
-      if (!state.wideView && curKey === 'wW' && fw > w && window.matchMedia && window.matchMedia('(max-width: 600px) and (orientation: portrait)').matches) left -= fw * 0.04;
+      /* v6.6.7 : 감귤밭(W) 새 실사 구도(머그컵 왼쪽·스탠드 오른쪽) — 좁은 세로 폰에서 머그컵이 화면 밖으로 잘리지 않게 크롭을 프레임 47.5% 중심으로 (머그컵 입구 40%가 화면 왼쪽 안쪽에 들어와 CSS 김까지 함께 보인다) */
+      if (!state.wideView && curKey === 'wW' && fw > w && window.matchMedia && window.matchMedia('(max-width: 600px) and (orientation: portrait)').matches) left = w / 2 - 0.475 * fw;
       /* v5.7.1 : 청보리(wM) 좁은 세로 모바일 — 가운데 크롭에선 오른쪽 큰 나무가 잘렸다.
        *          크롭 기준점을 이미지 가로 67% 지점으로 옮겨 붉은 지붕 + 노란 차 + 큰 나무가 함께 보이게 한다. */
       if (!state.wideView && curKey === 'wM' && fw > w && window.matchMedia && window.matchMedia('(max-width: 640px) and (orientation: portrait)').matches) {
@@ -5718,7 +5748,7 @@ window.DDODDOT_FIREBASE_CONFIG = window.DDODDOT_FIREBASE_CONFIG || {
 };
 
 const ROOM = { NAME: 'main', MAX_SEATED: 70, MAX_QUEUE: 10, STALE_MS: 10 * 60 * 1000, HEARTBEAT_MS: 20000, SDK: 'https://www.gstatic.com/firebasejs/10.12.0/' };
-const ROOM_BASE_TITLE = '또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.6';
+const ROOM_BASE_TITLE = '또똣모먼트 (DDODDOT MOMENT) · 따로 또 같이, 온라인 필사관 v6.6.7';
 const ROOM_READY_TITLE = '입장 가능! — 또똣모먼트';
 
 /* v6.5 : 수동 차단 — Firebase banned/{uid} 가 true 일 때만 입장·피드백을 막는다 (자동 차단 없음 · 운영자가 콘솔에서 직접 등록) */
@@ -6373,7 +6403,7 @@ const LS_KEYS = {
   heartDay: 'ddoddot_heart_day_v1', heartLiked: 'pilssa.hall.v2.heartLiked'
 };
 const SEEN_VERSION_KEY = 'pilssa_seen_version';
-const APP_VERSION = 'v6.6.6';
+const APP_VERSION = 'v6.6.7';
 const SEAT_KEY = 'ddoddot_seat_v1';
 const WIND_RESET_KEY = 'ddoddot_wind_off_v52';
 const LAMP_HINT_KEY = 'ddoddot_lamp_hint_v58';
@@ -12062,6 +12092,42 @@ window.PilssaDebug = {
       rasterIcoInDrawer: document.querySelectorAll('#ddDrawer .dd-ico').length,
       overflowing: over.slice(0, 10),
       foot: ($('siteFoot') || {}).innerText || ''
+    };
+  },
+  /* v6.6.7 : 감귤밭(W) v2 영상·머그컵 CSS 김 좌표 · 드로어 두들 v2 아이콘 점검 */
+  v667: function () {
+    const f = $('artFrame'); const fr = f ? f.getBoundingClientRect() : null;
+    const sb = $('steamBox'); const sr = sb ? sb.getBoundingClientRect() : null;
+    const cs = sb ? getComputedStyle(sb) : null;
+    const dood = Array.from(document.querySelectorAll('#ddDrawer img.dd-doodle')).map(function (im) {
+      const r = im.getBoundingClientRect();
+      return { src: (im.getAttribute('src') || '').replace(/\?.*$/, ''), ok: !!(im.complete && im.naturalWidth > 0), nw: im.naturalWidth, nh: im.naturalHeight, w: Math.round(r.width), h: Math.round(r.height),
+        box: (im.closest('.dd-place') || im.closest('.dd-snd-box') || im.closest('.dd-snd-detail') || {}).id || (im.closest('.dd-place') ? (im.closest('.dd-place').innerText || '').trim() : '') };
+    });
+    const wv = $('videoW'), wvo = $('videoWOpen');
+    return {
+      version: APP_VERSION, scene: document.body.getAttribute('data-art-scene'),
+      windowOpen: state.windowOpen, bodyWindowOpen: document.body.classList.contains('window-open'),
+      frame: fr ? { l: Math.round(fr.left), t: Math.round(fr.top), w: Math.round(fr.width), h: Math.round(fr.height) } : null,
+      steam: (sb && sr && fr && fr.width) ? {
+        left: sb.style.left, top: sb.style.top, w: Math.round(sr.width), h: Math.round(sr.height),
+        animName: cs.animationName, lineAnim: getComputedStyle(sb.children[0]).animationName, lineDur: getComputedStyle(sb.children[0]).animationDuration, display4: getComputedStyle(sb.children[3]).display,
+        visibleLines: Array.from(sb.children).filter(function (c) { return getComputedStyle(c).display !== 'none'; }).length,
+        anchorX: +(((sr.left + sr.width / 2) - fr.left) / fr.width).toFixed(4),
+        anchorY: +((sr.bottom - fr.top) / fr.height).toFixed(4),
+        hRatioToCup: +((sr.height / fr.height) / (76 / 720)).toFixed(3),
+        wRatioToMug: +((sr.width / fr.width) / (61 / 1280)).toFixed(3),
+        insideFrame: sr.left >= fr.left - 1 && sr.right <= fr.right + 1 && sr.top >= fr.top - 1 && sr.bottom <= fr.bottom + 1
+      } : null,
+      artSceneMeta: ART_SCENES.wW.steam,
+      wVideos: { closed: wv ? { src: wv.getAttribute('src'), dataSrc: wv.getAttribute('data-src'), playing: wv.classList.contains('playing'), dur: +((wv.duration || 0).toFixed(3)), rs: wv.readyState, w: wv.videoWidth, h: wv.videoHeight } : null,
+                 open: wvo ? { src: wvo.getAttribute('src'), dataSrc: wvo.getAttribute('data-src'), playing: wvo.classList.contains('playing'), dur: +((wvo.duration || 0).toFixed(3)), rs: wvo.readyState, w: wvo.videoWidth, h: wvo.videoHeight } : null },
+      posterW: (document.querySelector('.art-slide[data-scene="wW"] img') || {}).getAttribute ? document.querySelector('.art-slide[data-scene="wW"] img').getAttribute('src') : null,
+      doodles: dood, doodleCount: dood.length, doodleAllOk: dood.length === 18 && dood.every(function (d) { return d.ok; }),
+      svgCount: document.querySelectorAll('#ddDrawer svg.dd-svg').length,
+      placeDoodleSrcs: Array.from(document.querySelectorAll('#ddDrawer .dd-place img.dd-doodle')).map(function (i) { return i.getAttribute('src').replace(/\?.*$/, ''); }),
+      sndDoodleSrcs: Array.from(document.querySelectorAll('#ddDrawer .dd-snd-main img.dd-doodle')).map(function (i) { return i.getAttribute('src').replace(/\?.*$/, ''); }),
+      accentW: (document.querySelector('.art-slide[data-scene="wW"]') || {}).getAttribute ? document.querySelector('.art-slide[data-scene="wW"]').querySelector('img').getAttribute('src') : null
     };
   }
 };
