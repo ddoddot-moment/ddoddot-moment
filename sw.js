@@ -1,6 +1,7 @@
-/* 또똣모먼트(DDODDOT MOMENT) v6.6.9 — 최소 Service Worker
+/* 또똣모먼트(DDODDOT MOMENT) v6.6.10 — 최소 Service Worker
  * · 홈 화면에 추가(PWA standalone) 가능하게 하는 최소 구성
  * · HTML 내비게이션만 네트워크 우선 + 오프라인 폴백 (영상·음악·이미지는 브라우저 기본 처리)
+ * · v6.6.10: 캐시 키 ddoddot-moment-v6610 — 하단 1단계 메뉴바 A안(한 줄 반투명 유리 바 · 문구 숨김 · 3칩+▾ 한 줄 · 모바일/패드/PC 동시) 반영 · 구버전 캐시 잔존 방지
  * · v6.6.9: 캐시 키 ddoddot-moment-v669 — 감귤밭(W) 머그컵 김을 v6.6.8 SVG에서 이전 공통 `.steam-box` 4줄 CSS 형태로 복구(blur 4px · 크림 .68 · width 5.2% · height 13.2%) · 구버전 캐시 잔존 방지
  * · v6.6.8: 캐시 키 ddoddot-moment-v668 — 감귤밭(W) 파도 독립 레이어(assets/wave_W_loop.mp4 · assets/wave_W_mask.png) + 머그컵 김 B(SVG) 반영 · 구버전 캐시 잔존 방지
  * · v6.6.7: 캐시 키 ddoddot-moment-v667 — 감귤밭(W) v2 clean 영상·첫 프레임 + 머그컵 CSS 김 + 드로어 두들 v2 아이콘 12종(assets/icons/doodle-*.png) 반영 · 구버전 캐시 잔존 방지
@@ -10,7 +11,7 @@
  * · v6.6.3: 캐시 키 ddoddot-moment-v663 — 헤더 통합 로고(assets/logo-badge.png) · 세로 스택 카드덱 · 연한 하단 카피라이트 반영 · 구버전 캐시 잔존 방지
  * · v6.6.2: 캐시 키 ddoddot-moment-v662 — 청보리(wM) 닫힘 영상 v6.4 잔잔한 버전 복구 반영
  * · v6.6.1: 쉐어 테이블 세로 v13 fountain(756×1344) 한 장 + 깨끗한 좌우 커튼 레이어(상하 확장 tall 제거) · 대문 자체 호스팅 폰트(assets/fonts/*.woff2 4종) 프리캐시 */
-const CACHE = 'ddoddot-moment-v669';
+const CACHE = 'ddoddot-moment-v6610';
 const APP_SCOPE = './';
 const PRECACHE = [
   APP_SCOPE,
@@ -26,23 +27,23 @@ const PRECACHE = [
   'assets/window_share_vert.jpg',
   'assets/window_share_vert_curtain_l.png',
   'assets/window_share_vert_curtain_r.png',
-  'assets/window_share.jpg?v=669',
-  'assets/window_share_wide_curtain_l.png?v=669',
-  'assets/window_share_wide_curtain_r.png?v=669',
-  'assets/icons/doodle-bgm.png?v=669',
-  'assets/icons/doodle-wind.png?v=669',
-  'assets/icons/doodle-rain.png?v=669',
-  'assets/icons/doodle-birds.png?v=669',
-  'assets/icons/doodle-pencil.png?v=669',
-  'assets/icons/doodle-bowl.png?v=669',
-  'assets/icons/doodle-tangerine.png?v=669',
-  'assets/icons/doodle-sea.png?v=669',
-  'assets/icons/doodle-stonewall.png?v=669',
-  'assets/icons/doodle-barley.png?v=669',
-  'assets/icons/doodle-canola.png?v=669',
-  'assets/icons/doodle-mug.png?v=669',
-  'assets/wave_W_loop.mp4?v=669',
-  'assets/wave_W_mask.png?v=669',
+  'assets/window_share.jpg?v=6610',
+  'assets/window_share_wide_curtain_l.png?v=6610',
+  'assets/window_share_wide_curtain_r.png?v=6610',
+  'assets/icons/doodle-bgm.png?v=6610',
+  'assets/icons/doodle-wind.png?v=6610',
+  'assets/icons/doodle-rain.png?v=6610',
+  'assets/icons/doodle-birds.png?v=6610',
+  'assets/icons/doodle-pencil.png?v=6610',
+  'assets/icons/doodle-bowl.png?v=6610',
+  'assets/icons/doodle-tangerine.png?v=6610',
+  'assets/icons/doodle-sea.png?v=6610',
+  'assets/icons/doodle-stonewall.png?v=6610',
+  'assets/icons/doodle-barley.png?v=6610',
+  'assets/icons/doodle-canola.png?v=6610',
+  'assets/icons/doodle-mug.png?v=6610',
+  'assets/wave_W_loop.mp4?v=6610',
+  'assets/wave_W_mask.png?v=6610',
   'assets/fonts/hahmlet-300.woff2',
   'assets/fonts/gowun-batang-400.woff2',
   'assets/fonts/gowun-batang-700.woff2',
